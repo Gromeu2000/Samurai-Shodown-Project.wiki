@@ -1,4 +1,4 @@
-![dcx](https://cdn.pixabay.com/photo/2016/06/18/17/42/image-1465348_960_720.jpg)
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Logo%20Crunch%20Babies%201.pdf)
 
 #  Samurai Shodown Wiki
 

@@ -1,5 +1,3 @@
-![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Logo%20Crunch%20Babies%201.pdf)
-
 #  Samurai Shodown Wiki
 
 **Testing**

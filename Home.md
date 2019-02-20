@@ -1,4 +1,4 @@
-#CrunchBabies Project 1: Samurai Shodown
+# CrunchBabies Project 1: Samurai Shodown
 ![ssss](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/logobabies.PNG)
 
 #  Samurai Shodown Wiki

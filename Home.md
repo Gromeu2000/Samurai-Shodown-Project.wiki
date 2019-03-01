@@ -27,3 +27,8 @@ The history of the game is set in the feudal-era Japan, it drives us into a batt
 
 * QA: Marc San José Martínez [https://github.com/marcsjm19](https://github.com/marcsjm19)
 
+
+# Team photo
+
+
+#Index to rexulon

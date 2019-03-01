@@ -31,4 +31,4 @@ The history of the game is set in the feudal-era Japan, it drives us into a batt
 # Team photo
 
 
-#Index to rexulon
+# Index to rexulón

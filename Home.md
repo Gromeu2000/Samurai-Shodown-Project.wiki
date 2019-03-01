@@ -16,3 +16,18 @@ Samurai Shodown (known as Samurai Spirits in Japan) is the first entry of a seri
 
 The history of the game is set in the feudal-era Japan, it drives us into a battle between good and evil with some fictional some real characters from the old Japan.
 
+
+# Members
+
+Management: Marc Gallardo Quesada
+Github: 
+
+Art/Design: Gerard Romeu Vidal
+Github: 
+
+Programmer: Albert Espinosa Castillo
+Github: [https://github.com/albertec1](https://github.com/albertec1)
+
+QA: Marc San José Martínez
+Github: 
+

@@ -30,5 +30,7 @@ The history of the game is set in the feudal-era Japan, it drives us into a batt
 
 # Team photo
 ![https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Group%20Photo.jpeg](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Group%20Photo.jpeg)
+*Group members*
+
 
 # Index to rexulón

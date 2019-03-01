@@ -1,1 +1,5 @@
-Bla bla bla
+# Genre
+
+# Technical Profile
+
+# History of the game

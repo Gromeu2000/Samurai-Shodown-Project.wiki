@@ -10,7 +10,7 @@
 
 *Samurai Shodown Logo*
 
-# Game description
+# Game description
 
 Samurai Shodown (known as Samurai Spirits in Japan) is the first entry of a series of competitive fighting games of the same name, it was created for the NEO GEO arcade and home platform, the game was developed and published by the studio SNK and it's release took place in July 7 of 1993.
 

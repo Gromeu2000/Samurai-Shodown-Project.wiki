@@ -34,7 +34,7 @@ The history of the game is set in the feudal-era Japan, it drives us into a batt
 
 
 # Index to rexulón
-### - [General Analysis](https://github.com/albertec1/Samurai-Shodown-Project/wiki/General_Analysis)
+### - [General Analysis](https://github.com/albertec1/Samurai-Shodown-Project/wiki/General-Analysis)
 ### - [Design](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design)
 ### - [UI](https://github.com/albertec1/Samurai-Shodown-Project/wiki/UI)
 ### - [Audio](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Audio)

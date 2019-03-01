@@ -19,15 +19,11 @@ The history of the game is set in the feudal-era Japan, it drives us into a batt
 
 # Members
 
-* Management: Marc Gallardo Quesada
-Github: 
+* Management: Marc Gallardo Quesada [https://github.com/Marchusky](https://github.com/Marchusky)
 
-* Art/Design: Gerard Romeu Vidal
-Github: 
+* Art/Design: Gerard Romeu Vidal [https://github.com/Gromeu2000](https://github.com/Gromeu2000)
 
-* Programmer: Albert Espinosa Castillo
-Github: [https://github.com/albertec1](https://github.com/albertec1)
+* Programmer: Albert Espinosa Castillo [https://github.com/albertec1](https://github.com/albertec1)
 
-* QA: Marc San José Martínez
-Github: 
+* QA: Marc San José Martínez [https://github.com/marcsjm19](https://github.com/marcsjm19)
 

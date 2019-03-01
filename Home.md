@@ -3,3 +3,6 @@
 
 *CrunchBabies Logo*
 
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Shodownlogo.png)
+
+*Samurai Shodown Logo*

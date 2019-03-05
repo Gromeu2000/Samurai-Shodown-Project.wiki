@@ -104,7 +104,7 @@ The fight takes place inside a green cave that serves as Genan's lair. On the to
 Typical scenario of desolation and destruction that brings to mind the civil wars during feudal Japan. This is the main theme here. Crows, red sky and destructed villages at the end help to get into this atmosphere.
 
 #### Stage 6 - Gariryu Isle
-![Day](https://vignette.wikia.nocookie.net/snk/images/3/37/Sshaohmarubg.gif/revision/latest/scale-to-width-down/150?cb=20100721093648) ![Night](https://vignette.wikia.nocookie.net/snk/images/5/52/Ssukyobg.gif/revision/latest/scale-to-width-down/150?cb=20100721093524)
+![](https://vignette.wikia.nocookie.net/snk/images/3/37/Sshaohmarubg.gif/revision/latest/scale-to-width-down/150?cb=20100721093648) ![](https://vignette.wikia.nocookie.net/snk/images/5/52/Ssukyobg.gif/revision/latest/scale-to-width-down/150?cb=20100721093524)
 
 In this stage, it predominates seaside. The battle with Haohmaru's in Gairyu Isle takes place during daylight. When you play Ukyo's version, this one takes place during night.
 
@@ -146,3 +146,23 @@ If the player betas Amakusa in one round, an earthquake occurs. After that, the 
 ![](https://vignette.wikia.nocookie.net/snk/images/0/0e/Ssamakusa3bg.gif/revision/latest/scale-to-width-down/150?cb=20100721093424)
 
 As mentioned before, if you complete the game with the character Kyoshiro, a new stage is unlocked. In this case, the only difference is the four musicians.
+
+
+### Gameplay
+1. Description
+2. Items
+3. Playable Characters combos
+* 
+  * Haohmaru
+  * Nakaroru
+  * Ukyo Tachibana
+  * Galford D.Weller
+  * Hanzo Hattori
+  * Jubei Yagyu
+  * Charlotte Christine de Colde
+  * Wan-f
+  * Tam Tam
+  * Kyoshiro Senryo
+  * Earthquake
+  * Ge-An Shiranui
+4. Game's Stats

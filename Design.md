@@ -145,7 +145,7 @@ If the player betas Amakusa in one round, an earthquake occurs. After that, the 
 #### Stage 12.5 - Shimbara(Kyoshiro's ending)
 ![](https://vignette.wikia.nocookie.net/snk/images/0/0e/Ssamakusa3bg.gif/revision/latest/scale-to-width-down/150?cb=20100721093424)
 
-As mentioned before, if you complete the game with the character Kyoshiro, a new stage is unlocked. In this case, the only difference is the four musicians.
+As mentioned before, if you complete the game with the character Kyoshiro, a new stage is unlocked. In this case, the only difference are the four musicians.
 
 
 ### Gameplay

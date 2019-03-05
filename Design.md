@@ -8,6 +8,8 @@ Amakusa’s malefic plan consists of using the spiritual energy of “Palenque�
 
 ![](http://www.vgmuseum.com/end/neogeo/c/sshohao-1.png)
 
+*Fight between Amakusa & Haohmaru*
+
 ### Playable Characters
 
 |  Sprites  |  Name  |  Birthplace  |  Weapon  |  Information  |
@@ -132,7 +134,9 @@ Green Hell stage is inspired by pre hispanic civilizations like Aztecs, Mayans, 
 The setting of this stage is inside a Chinese palace of the Dynasties Era. It is open to the outside, where a strong storm strikes the town in the distance. On each side of the stage there are two big gold statues of Chinese demons of war.
 
 #### Stage 12 - Shimbara
-![Starting state](https://vignette.wikia.nocookie.net/snk/images/f/f1/Ssamakusa1bg.gif/revision/latest/scale-to-width-down/150?cb=20100721093453) ![After Amakusa loses one round](https://vignette.wikia.nocookie.net/snk/images/2/2c/Ssamakusa2bg.gif/revision/latest/scale-to-width-down/150?cb=20100721093440)
+![](https://vignette.wikia.nocookie.net/snk/images/f/f1/Ssamakusa1bg.gif/revision/latest/scale-to-width-down/150?cb=20100721093453) ![](https://vignette.wikia.nocookie.net/snk/images/2/2c/Ssamakusa2bg.gif/revision/latest/scale-to-width-down/150?cb=20100721093440)
+
+*Starting state* ·······|······· *After Amakusa loses one round*      
 
 It is divided in two forms (before and after defeat Amakusa one round). The final battle takes place inside a courtyard. In the center, there is big stone with numerous engraved symbols.
 If the player betas Amakusa in one round, an earthquake occurs. After that, the place obtains a chaotic appearance. The sky shows waves that change color, and the big stone is broken into two parts, from which emerges the demon Ambrosia who seeks to return to the human world. A series of yellow lights rotate surrounding the demon.

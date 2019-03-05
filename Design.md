@@ -35,16 +35,39 @@ In this case, the plot line changes when the character defeats Amakusa (the fina
 
 ### Endings
 
-1.  Haohmaru’s ending
-2.  Nakoruru ‘s ending
-3.  Ukyo Tachibana’s ending
-4.  Galford D. Weller ‘s ending
-5.  Hanzo Hattori’s ending
-6.  Jubei Yagyu’s ending
-7.  Charlotte Christine de Colde’s ending
-8.  Wan - Fu’s ending
-9.  Tam Tam’s ending
-10. Kyoshiro Senryo’s ending
-11. Earthquake’s ending
-12. Ge-An Shiranui’s ending
+#### 1.  Haohmaru’s ending
+When Haohmaru beats Amakusa, Oshizu appears. Oshizu is the lover of Haohmaru. She tells Haohmaru to stay with her, he dismisses her, telling her that he can't choose between his sword and his woman and leaves. After that, he appears fighting against a unknown woman.
 
+#### 2.  Nakoruru ‘s endingç
+Once Nakoruru has defeat Amakusa. All her animals come together to meet her. Now that everything is done, she decides to go back to home, Kamui - Kotan. Once there, she jumps to possibly hug her family.
+
+#### 3.  Ukyo Tachibana’s ending
+When Ukyo wins the final fight. Some young girls appear celebrating and calling Ukyo, he totally ignores them and goes with Kei Odagiri, his lover and gives her the most beautiful flower. In this process, he cuts the flower with his katana and puts the flower crown on his lover’s head.  So, finally his plan was fulfilled.
+
+
+#### 4.  Galford D. Weller ‘s ending
+After a tough battle, Galford finally ends with everything. Immediately, “Palenque” appears from the sky. Galford decides to destroy it, so spell brokens. After that, Galford and Poppy with three more puppies leave the scene.
+
+#### 5.  Hanzo Hattori’s ending
+As we know, Shinzo, Hanzo’s son, is inside Amakusa. After Hanzo kills him, he decides to kill himself and to perform the “Anakiri”. In that moment, some ninjas from his clan appear, stop and beg him to be their teacher to show them his skills. After Hanzo accepts we can see another scene where a Hanzo’s student completes successfully a combo teached by Hanzo.
+
+#### 6.  Jubei Yagyu’s ending
+After Amakusa is defeated by Jubei, this one starts to make fun of Amakusa remarking that it was too easy. After that, Hyhyiaku, the guy that drops the items, comes into the scene and makes Jubei read a note. On this note, it is said that Yuki Shosetu terrorizes Rozeki Castle. Jubei, with the hope of finding somebody worthy to fight against, starts his journey.
+
+#### 7.  Charlotte Christine de Colde’s ending
+When Charlotte gets the victory, Pierre, her messenger pigeon, brings her the message that the French Revolution has started. Rapidly, Charlotte goes to Paris. When the scene is changed, there a few farmers against a monarch. Until Charlotte does not appear into the scene, the three farmers are in trouble. Once Charlotte enters with an heroic form she leads the revolution.
+
+#### 8.  Wan - Fu’s ending
+After Wan - Fu overcomes Amakusa, he declares that in Japan the only worthy thing is sushi, as he is from China. After that, he goes back to China and in the next scene, two warriors from the temple tell him that the defenses had fallen and the enemy is winning. Finally, Wan - Fu decides to fight, consequently a sign appears making reference that Wan - Fu lost the battle.
+
+#### 9.  Tam Tam’s ending
+When Tam - Tam gets over Amakusa, he takes back the stone “Palenque”. Once he has it, he goes back to his village and leaves the magic stone there. The next scenes are proves that “Palenque” was really needed in Tam - Tam’s village. As it cures a kid’s legs and an ill elder. Finally, as everything is done Tam - Tam realizes that he won’t need his mask, so he takes it out and reveals his real face.
+
+#### 10. Kyoshiro Senryo’s ending
+This is the only ending where a new stage is placed as mentioned before. At the beginning, Kyoshiro realizes that this a good place to practice Kabuki, so, as his goal is to be a Kabuki master he calls all the people to do a performance while everyone cheers him.
+
+#### 11. Earthquake’s ending
+When Earthquake defeats Amakusa, decides to steal all the treasures as this was the main objective that took him to Japan, so he calls his henchmen to take everything out.
+
+#### 12. Ge-An Shiranui’s ending
+Once Gen - An has defeat Amakusa a woman appears into the scene. It is Azami, Gen - An’s wife. She begs him to stay with her, but he leaves her anyway. Consequently, Azami gets killed by the same girl that Haohmaru’s fought against in his end. The last scene is placed inside Gen - An’s stage. Where fighting against this unknown girl, he dies.

@@ -71,3 +71,21 @@ When Earthquake defeats Amakusa, decides to steal all the treasures as this was 
 
 #### 12. Ge-An Shiranui’s ending
 Once Gen - An has defeat Amakusa a woman appears into the scene. It is Azami, Gen - An’s wife. She begs him to stay with her, but he leaves her anyway. Consequently, Azami gets killed by the same girl that Haohmaru’s fought against in his end. The last scene is placed inside Gen - An’s stage. Where fighting against this unknown girl, he dies.
+
+
+### Level Analysis
+During all the game, there are 12 stages before the final boss. In each stage you fight against one of the 12 different playable characters in the game. This process is totally random, the stages don’t follow any order, except the level of difficulty. As you pass the levels, the AI will be smarter and more difficult to beat. Once you have reached to the final boss, there will be 2 more stages against him. So, from here on, there are 14 stages. Anyway, If you play with Kyoshiro, one of the characters, and you defeat the final boss, there is an extra stages. So counting all of these there are a total of 15 stages in the game.
+
+#### Stage 1 - Versailles
+
+As the name implies, this stage is based on the famous Château de Versailles, whose construction was started by Louis XIII during seventeenth century. The battle is set inside an elegant palace hall.
+
+#### Stage 2 - Texas
+
+The background of this place is among the mountains, which closely resembles Monumental Valley located in Arizona
+
+#### Stage 3 - San Francisco
+#### Stage
+#### Stage
+#### Stage
+#### Stage

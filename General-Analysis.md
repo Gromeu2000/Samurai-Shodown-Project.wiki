@@ -87,5 +87,5 @@ Console storage
 
 Arcade storage
 * Removable memory card: 68-pin. Cartridge is composed of 2 PCBs.
-![Neo Geo memory card](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/SD_GAn.jpg)
+
 # History of the game

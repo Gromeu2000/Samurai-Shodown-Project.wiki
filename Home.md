@@ -14,7 +14,7 @@
 
 Samurai Shodown (known as Samurai Spirits in Japan) is the first entry of a series of competitive fighting games of the same name, it was created for the NEO GEO arcade and home platform, the game was developed and published by the studio SNK and it's release took place in July 7 of 1993.
 
-The history of the game is set in the feudal-era Japan, it drives us into a battle between good and evil with some fictional some real characters from the old Japan.
+The history of the game is set in the feudal-era Japan, it drives us into a battle between good and evil, with some fictional and some real characters from the old Japan.
 
 
 # Members

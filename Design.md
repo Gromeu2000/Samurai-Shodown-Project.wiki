@@ -6,7 +6,8 @@ The story of the video game takes place in the 18th century Japan, during the Sa
 
 Amakusa’s malefic plan consists of using the spiritual energy of “Palenque”, a very powerful stone that can take Ambrosia to the world of mortals. To make this happen, through a tournament of combats with swords, Amakusa called the most powerful warriors around the planet, where, once they are defeated, he will absorb their energy with “Palenque” and give it to Ambrosia so she gets stronger to finally rule the world.
 
-![Fight between Amakusa & Haohmaru](http://www.vgmuseum.com/end/neogeo/c/sshohao-1.png)
+![](http://www.vgmuseum.com/end/neogeo/c/sshohao-1.png)
+
 ### Playable Characters
 
 |  Sprites  |  Name  |  Birthplace  |  Weapon  |  Information  |

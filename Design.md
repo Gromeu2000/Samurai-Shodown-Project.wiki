@@ -24,3 +24,27 @@ Amakusa’s malefic plan consists of using the spiritual energy of “Palenque�
 |![](http://www.arcade-fighter.com/images/samurai-shodown-gifs/ss-kyoshiro.gif)|Kyoshiro Senryo|Edo, Japan|“Caring Wife”, Naginata|Master of the traditional Japanese theater "Kabuki", who tries to improve, entertain and make the art known to the world. His goal is to surpass his father, the legend of the Kabuki: Nao Itsu Oba.|
 |![](http://www.arcade-fighter.com/images/samurai-shodown-gifs/ss-earthquake.gif)|Earthquake|Texas, U.S.A|“Fujiyama”, Sickle chained|An obese ninja of incredible agility trained by Ayame, Hanzo's wife. Taking advantage of the chaos in which the world has sunk, he plans to steal his treasures.|
 |![](http://www.arcade-fighter.com/images/samurai-shodown-gifs/ss-genan.gif)|Gen-An Shiranui|Japan, Onigami Isle|“Azami”, a claw|Member of the dark Shiranui clan, whose greatest satisfaction is killing people.|
+
+
+### Game's plotline
+
+The game’s plot line is different depending on the character, with the exception, as mentioned before, of Kyoshiro that has his own stage besides his own ending. As there are a total of 12 characters,12 endings are contemplated in the game. 
+
+In this case, the plot line changes when the character defeats Amakusa (the final boss) and sends Ambrosia to the underworld. After that combat a new scene appears, where the character that has been chosen previously has to pass through a different situation.
+
+
+### Endings
+
+1.  Haohmaru’s ending
+2.  Nakoruru ‘s ending
+3.  Ukyo Tachibana’s ending
+4.  Galford D. Weller ‘s ending
+5.  Hanzo Hattori’s ending
+6.  Jubei Yagyu’s ending
+7.  Charlotte Christine de Colde’s ending
+8.  Wan - Fu’s ending
+9.  Tam Tam’s ending
+10. Kyoshiro Senryo’s ending
+11. Earthquake’s ending
+12. Ge-An Shiranui’s ending
+

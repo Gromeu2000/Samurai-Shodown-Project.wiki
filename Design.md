@@ -16,11 +16,11 @@ Amakusa’s malefic plan consists of using the spiritual energy of “Palenque�
 |   	|Nakoruru|Ainu Moshiri, Kamui Kotan, Japan|Chichi - ushi, her short sword|Priestess Ainu linked to nature, trying to discover what are the causes of disorder in the cycle of nature. She fights with Mamahaha, a hawk.|
 |   	|   Ukyo Tachibana	|Umasugi Village, Ōmi Province, Japan|“Narcis”, a self-made sword|Affected by tuberculosis, Ukyo's body loses strength progressively. His main goal is to find the most beautiful flower for his lover Kei Odagiri and get her love.|
 |   	|Galford D. Weller|Hero City, San Francisco, California|Justice Sword|His father, an old Sheriff, shared with him the ideals of justice before he died. After this, he became a sailor and his curiosity about the ninja world made him embark on a trip to Japan, where he was trained by Ayame, Hanzo's wife. With a strong sense of justice for his father's teachings, Galford fights against any evil force.|
-|---	|---	|---	|---	|---	|
-|   	|   	|   	|   	|   	|
-|   	|   	|   	|   	|   	|
-|   	|   	|   	|   	|   	|
-|   	|   	|   	|   	|   	|
-|---	|---	|---	|---	|---	|
+|---	|Hanzo Hattori|In the Mountains of Dewa, Japan|Unnamed Ninjato|The most powerful ninja of the IGA clan, known for its cold character and professionalism. Hanzo tries to recover the soul of his son, in possession of Amakusa, so he goes out on his search.|
+|   	|Jubei Yagyu|Tosa, Japan|Steel Tiger & Sukehiro (twin katana)|One of the great samurai of Japan, whose only desire is to face powerful rivals.|
+|   	|Charlotte Christine de Colde|Paris, France|La Roche|A French noblewoman who tries to discover the causes of the natural disasters that took place in France. This leads her to travel to Japan and face Amakusa|
+|   	|Wan-Fu|China|Pillar of Stone, Scimitar|Member of the army of a powerful Chinese family, known for its military skill and power. He travels to Japan to find future candidates for his army.|
+|   	|Tam-Tam|Green Hell|“Henge Hange Zenge, Scimitar|Mayan warrior who seeks recognition. For this, Tam Tam looks for the stone ”Palenque”, which protects his village and that has disappeared in strange circumstances. That will lead him to Amakusa.|
+|---	|Kyoshiro Senryo|Edo, Japan|“Caring Wife”, Naginata|Master of the traditional Japanese theater "Kabuki", who tries to improve, entertain and make the art known to the world. His goal is to surpass his father, the legend of the Kabuki: Nao Itsu Oba.|
 |   	|   	|   	|   	|   	|
 |   	|   	|   	|   	|   	|

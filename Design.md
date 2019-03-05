@@ -22,5 +22,5 @@ Amakusa’s malefic plan consists of using the spiritual energy of “Palenque�
 |   	|Wan-Fu|China|Pillar of Stone, Scimitar|Member of the army of a powerful Chinese family, known for its military skill and power. He travels to Japan to find future candidates for his army.|
 |   	|Tam-Tam|Green Hell|“Henge Hange Zenge, Scimitar|Mayan warrior who seeks recognition. For this, Tam Tam looks for the stone ”Palenque”, which protects his village and that has disappeared in strange circumstances. That will lead him to Amakusa.|
 |---	|Kyoshiro Senryo|Edo, Japan|“Caring Wife”, Naginata|Master of the traditional Japanese theater "Kabuki", who tries to improve, entertain and make the art known to the world. His goal is to surpass his father, the legend of the Kabuki: Nao Itsu Oba.|
-|   	|   	|   	|   	|   	|
-|   	|   	|   	|   	|   	|
+|   	|Earthquake|Texas, U.S.A|“Fujiyama”, Sickle chained|An obese ninja of incredible agility trained by Ayame, Hanzo's wife. Taking advantage of the chaos in which the world has sunk, he plans to steal his treasures.|
+|   	|Gen-An Shiranui|Japan, Onigami Isle|“Azami”, a claw|Member of the dark Shiranui clan, whose greatest satisfaction is killing people.|

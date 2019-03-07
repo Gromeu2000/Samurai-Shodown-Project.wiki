@@ -7,6 +7,12 @@
 
 ## Narrative Structure
 
+1. [https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#background-story](Background Story)
+2. [https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#playable-characters](Playable Characters)
+3. [https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#non-playable-characters](Non - Playable Characters)
+4. [https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#games-plotline](Game's Plotline)
+4. [https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#endings](Endings)
+
 ### Background Story
 
 The story of the video game takes place in the 18th century Japan, during the Sakoku period. During this age, Tokisada Amakusa is the leader of a rebellion that took place in Shimabara. Unfortunately, Amakusa was defeated by Shogun Tokugawa’s army and consequently executed. Anyway, his soul remained wandering in the darkness. One hundred and fifty years after, Amakusa is resurrected by Ambrosia, darkness god.
@@ -43,12 +49,11 @@ Amakusa’s malefic plan consists of using the spiritual energy of “Palenque�
 |   |“Kuroko” Sukihiro|Kawachi, Japan|Two flags|Not much is known about him or from where he comes from. He was forced to judge matches as a servant of Amakusa in Samurai Shodown|
 |   |Shiro Tokisada Amakusa|Unknown|Gadamer Gem, a magical orb|He is the final boss of the game. His plan is to steal the energy of all the fighters and resurrect Ambrosia from the underworld.|
 
-### Game's plotline
+### Game's Plotline
 
 The game’s plot line is different depending on the character, with the exception, as mentioned before, of Kyoshiro that has his own stage besides his own ending. As there are a total of 12 characters,12 endings are contemplated in the game. 
 
 In this case, the plot line changes when the character defeats Amakusa (the final boss) and sends Ambrosia to the underworld. After that combat a new scene appears, where the character that has been chosen previously has to pass through a different situation.
-
 
 ### Endings
 

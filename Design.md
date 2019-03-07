@@ -40,6 +40,8 @@ In this case, the plot line changes when the character defeats Amakusa (the fina
 #### 1.  Haohmaru’s ending
 When Haohmaru beats Amakusa, Oshizu appears. Oshizu is the lover of Haohmaru. She tells Haohmaru to stay with her, he dismisses her, telling her that he can't choose between his sword and his woman and leaves. After that, he appears fighting against a unknown woman.
 
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Endings/Haohmaru.gif)
+
 #### 2.  Nakorur's ending
 Once Nakoruru has defeat Amakusa. All her animals come together to meet her. Now that everything is done, she decides to go back to home, Kamui - Kotan. Once there, she jumps to possibly hug her family.
 

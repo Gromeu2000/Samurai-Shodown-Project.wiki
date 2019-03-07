@@ -7,7 +7,7 @@ This games were one of the most popular genres in the arcade
 consoles, Street Fighter II, Fatal Fury and Mortal Kombat would be
 some other games of this genre.
 
-![Screenshot of Samurai Shodown](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Photos%20Chusky/Screenshot_GAn.jpg)
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/General/Screenshot_GAn.jpg)
 
 # Technical Profile
 ### System

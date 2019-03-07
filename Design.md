@@ -44,8 +44,8 @@ Amakusa’s malefic plan consists of using the spiritual energy of “Palenque�
 
 | Sprites  | Name  | Birthplace  |  Weapon | Information  |
 |---|---|---|---|---|
-|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Character%20Sprites/Nakorurussbird.gif)|Mamahaha|Unknown|-|One of Nakoruru's animal companions. Mamahaha is always looking out for Nakoruru. It is Mamahaha who first tells Nakoruru of her father's disappearance|
-|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Character%20Sprites/Poppyss.gif)|Poppy|Unknown|-|Poppy is a dog Galford adopted before he departed for Japan. She grew up during Galford's training and became his constant companion.|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Character%20Sprites/Nakorurussbird.gif)|Mamahaha|Unknown|None|One of Nakoruru's animal companions. Mamahaha is always looking out for Nakoruru. It is Mamahaha who first tells Nakoruru of her father's disappearance|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Character%20Sprites/Poppyss.gif)|Poppy|Unknown|None|Poppy is a dog Galford adopted before he departed for Japan. She grew up during Galford's training and became his constant companion.|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Character%20Sprites/kuroko-fix.gif)|“Kuroko” Sukihiro|Kawachi, Japan|Two flags|Not much is known about him or from where he comes from. He was forced to judge matches as a servant of Amakusa in Samurai Shodown|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Character%20Sprites/amakusa-ss1-stnd.gif)|Shiro Tokisada Amakusa|Unknown|Gadamer Gem, a magical orb|He is the final boss of the game. His plan is to steal the energy of all the fighters and resurrect Ambrosia from the underworld.|
 

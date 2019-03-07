@@ -60,41 +60,62 @@ In this case, the plot line changes when the character defeats Amakusa (the fina
 #### 1.  Haohmaru’s ending
 When Haohmaru beats Amakusa, Oshizu appears. Oshizu is the lover of Haohmaru. She tells Haohmaru to stay with her, he dismisses her, telling her that he can't choose between his sword and his woman and leaves. After that, he appears fighting against a unknown woman.
 
-![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Endings/Haohmaru.gif)
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Endings/Haohmaru.gif)
 
-#### 2.  Nakorur's ending
+#### 2.  Nakoruru's ending
 Once Nakoruru has defeat Amakusa. All her animals come together to meet her. Now that everything is done, she decides to go back to home, Kamui - Kotan. Once there, she jumps to possibly hug her family.
+
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Endings/Nakorurur.gif)
 
 #### 3.  Ukyo Tachibana’s ending
 When Ukyo wins the final fight. Some young girls appear celebrating and calling Ukyo, he totally ignores them and goes with Kei Odagiri, his lover and gives her the most beautiful flower. In this process, he cuts the flower with his katana and puts the flower crown on his lover’s head.  So, finally his plan was fulfilled.
 
-#### 4.  Galford D. Weller ‘s ending
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Endings/Ukyo.gif)
+
+#### 4.  Galford D. Weller‘s ending
 After a tough battle, Galford finally ends with everything. Immediately, “Palenque” appears from the sky. Galford decides to destroy it, so spell brokens. After that, Galford and Poppy with three more puppies leave the scene.
+
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Endings/Galdford.gif)
 
 #### 5.  Hanzo Hattori’s ending
 As we know, Shinzo, Hanzo’s son, is inside Amakusa. After Hanzo kills him, he decides to kill himself and to perform the “Anakiri”. In that moment, some ninjas from his clan appear, stop and beg him to be their teacher to show them his skills. After Hanzo accepts we can see another scene where a Hanzo’s student completes successfully a combo teached by Hanzo.
 
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Endings/Hanzo.gif)
+
 #### 6.  Jubei Yagyu’s ending
 After Amakusa is defeated by Jubei, this one starts to make fun of Amakusa remarking that it was too easy. After that, Hyhyiaku, the guy that drops the items, comes into the scene and makes Jubei read a note. On this note, it is said that Yuki Shosetu terrorizes Rozeki Castle. Jubei, with the hope of finding somebody worthy to fight against, starts his journey.
+
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Endings/Jubei.gif)
 
 #### 7.  Charlotte Christine de Colde’s ending
 When Charlotte gets the victory, Pierre, her messenger pigeon, brings her the message that the French Revolution has started. Rapidly, Charlotte goes to Paris. When the scene is changed, there a few farmers against a monarch. Until Charlotte does not appear into the scene, the three farmers are in trouble. Once Charlotte enters with an heroic form she leads the revolution.
 
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Endings/Charlotte.gif)
+
 #### 8.  Wan - Fu’s ending
 After Wan - Fu overcomes Amakusa, he declares that in Japan the only worthy thing is sushi, as he is from China. After that, he goes back to China and in the next scene, two warriors from the temple tell him that the defenses had fallen and the enemy is winning. Finally, Wan - Fu decides to fight, consequently a sign appears making reference that Wan - Fu lost the battle.
+
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Endings/Wan%20Fu.gif)
 
 #### 9.  Tam Tam’s ending
 When Tam - Tam gets over Amakusa, he takes back the stone “Palenque”. Once he has it, he goes back to his village and leaves the magic stone there. The next scenes are proves that “Palenque” was really needed in Tam - Tam’s village. As it cures a kid’s legs and an ill elder. Finally, as everything is done Tam - Tam realizes that he won’t need his mask, so he takes it out and reveals his real face.
 
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Endings/Tam%20Tam.gif)
+
 #### 10. Kyoshiro Senryo’s ending
 This is the only ending where a new stage is placed as mentioned before. At the beginning, Kyoshiro realizes that this a good place to practice Kabuki, so, as his goal is to be a Kabuki master he calls all the people to do a performance while everyone cheers him.
+
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Endings/Kyoshiro.gif)
 
 #### 11. Earthquake’s ending
 When Earthquake defeats Amakusa, decides to steal all the treasures as this was the main objective that took him to Japan, so he calls his henchmen to take everything out.
 
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Endings/Earthquake.gif)
+
 #### 12. Ge-An Shiranui’s ending
 Once Gen - An has defeat Amakusa a woman appears into the scene. It is Azami, Gen - An’s wife. She begs him to stay with her, but he leaves her anyway. Consequently, Azami gets killed by the same girl that Haohmaru’s fought against in his end. The last scene is placed inside Gen - An’s stage. Where fighting against this unknown girl, he dies.
 
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Endings/Gen%20An.gif)
 
 ## Level Analysis
 During all the game, there are 12 stages before the final boss. In each stage you fight against one of the 12 different playable characters in the game. This process is totally random, the stages don’t follow any order, except the level of difficulty. As you pass the levels, the AI will be smarter and more difficult to beat. Once you have reached to the final boss, there will be 2 more stages against him. So, from here on, there are 14 stages. Anyway, If you play with Kyoshiro, one of the characters, and you defeat the final boss, there is an extra stages. So counting all of these there are a total of 15 stages in the game.

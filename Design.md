@@ -81,62 +81,62 @@ Once Gen - An has defeat Amakusa a woman appears into the scene. It is Azami, Ge
 During all the game, there are 12 stages before the final boss. In each stage you fight against one of the 12 different playable characters in the game. This process is totally random, the stages don’t follow any order, except the level of difficulty. As you pass the levels, the AI will be smarter and more difficult to beat. Once you have reached to the final boss, there will be 2 more stages against him. So, from here on, there are 14 stages. Anyway, If you play with Kyoshiro, one of the characters, and you defeat the final boss, there is an extra stages. So counting all of these there are a total of 15 stages in the game.
 
 #### Stage 1 - Versailles
-![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Samsho1_bg_charlotte.gif)
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Stages/Samsho1_bg_charlotte.gif)
 
 As the name implies, this stage is based on the famous Château de Versailles, whose construction was started by Louis XIII during seventeenth century. The battle is set inside an elegant palace hall.
 
 #### Stage 2 - Texas
-![](https://vignette.wikia.nocookie.net/snk/images/b/b8/Ssearthquakebg.gif/revision/latest/scale-to-width-down/150?cb=20100721093805)
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Stages/Samsho1_bg_earthquake.gif)
 
 The background of this place is among the mountains, which closely resembles Monumental Valley located in Arizona
 
 #### Stage 3 - San Francisco
-![](https://vignette.wikia.nocookie.net/snk/images/2/24/Ssgalfordbg.gif/revision/latest/scale-to-width-down/150?cb=20100721093744)
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Stages/Samsho1_bg_galford.gif)
 
 As the name suggest, it takes place on an eighteenth century version of Port of San Francisco during the sunset. In the right side of the stage, we can find an anchored ship called Tomamu. On the left side there is a black ship named APC Azumi Pacific.
 
 #### Stage 4 - Onigami Isle
-![](https://vignette.wikia.nocookie.net/snk/images/a/a4/Ssgenanbg.gif/revision/latest/scale-to-width-down/150?cb=20100721093718)
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Stages/Samsho1_bg_genan.gif)
 
 The fight takes place inside a green cave that serves as Genan's lair. On the top, there are some stalactites of which the water drips and form small puddles on the floor. In the middle, there are human skulls.
 
 #### Stage 5 - Yamagata
-![](https://vignette.wikia.nocookie.net/snk/images/b/b3/Sshanzobg.gif/revision/latest/scale-to-width-down/150?cb=20100721093702)
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Stages/Samsho1_bg_hatori.gif)
 
 Typical scenario of desolation and destruction that brings to mind the civil wars during feudal Japan. This is the main theme here. Crows, red sky and destructed villages at the end help to get into this atmosphere.
 
 #### Stage 6 - Gariryu Isle
-![](https://vignette.wikia.nocookie.net/snk/images/3/37/Sshaohmarubg.gif/revision/latest/scale-to-width-down/150?cb=20100721093648) ![](https://vignette.wikia.nocookie.net/snk/images/5/52/Ssukyobg.gif/revision/latest/scale-to-width-down/150?cb=20100721093524)
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Stages/Samsho1_bg_haohmaru.gif) ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Stages/Samsho1_bg_ukyo.gif)
 
 In this stage, it predominates seaside. The battle with Haohmaru's in Gairyu Isle takes place during daylight. When you play Ukyo's version, this one takes place during night.
 
 #### Stage 7 - Kochi
-![](https://vignette.wikia.nocookie.net/snk/images/c/cf/Ssjubeibg.gif/revision/latest/scale-to-width-down/150?cb=20100721093622)
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Stages/Samsho1_bg_jubei.gif)
 
 The battle takes place in the middle of a bamboo forest. Each time a Round is about to begin some dry leaves appear through the air as this is classic from old Samurai movies when two swordsmen are about to have a duel.
 
 #### Stage 8 - Tokyo
-![](https://vignette.wikia.nocookie.net/snk/images/5/50/Sskyoshirobg.gif/revision/latest/scale-to-width-down/150?cb=20100721093609)
+![](https://vignette.wikia.nocookie.net/snk/images/5/50/Sskyoshirobg.gif/revision/latest?cb=20100721093609)
 
 Action takes place inside a Kabuki Theater, which recreates many aspects from classic Kabuki scenography.
 
 #### Stage 9 - Hokkaido
-![](https://vignette.wikia.nocookie.net/snk/images/0/01/Ssnakorurubg.gif/revision/latest/scale-to-width-down/150?cb=20100721093555)
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Stages/Samsho1_bg_nakoruru.gif)
 
 This place, located at the northern tip of Japan, is surrounded by a snowy forest and a varied wildlife. Breathing of most of the animals is visible with fog because the cold weather.
 
 #### Stage 10 - Green Hell
-![](https://vignette.wikia.nocookie.net/snk/images/4/4d/Sstamtambg.gif/revision/latest/scale-to-width-down/150?cb=20100721093540)
+![](https://vignette.wikia.nocookie.net/snk/images/4/4d/Sstamtambg.gif/revision/latest?cb=20100721093540)
 
 Green Hell stage is inspired by pre hispanic civilizations like Aztecs, Mayans, Incas, among others. We find something curious between the waterfall. There are four stone statues decorated with red and green colors, and each face of the statues has different design; (from left to right) the first statue has covered his eyes with the hands, the second one the ears, the third statue covers its mouth, and the fourth has a pose that resembles covers the groin with both arms.
 
 #### Stage 11 - Seian
-![](https://vignette.wikia.nocookie.net/snk/images/a/ae/Sswanfubg.gif/revision/latest/scale-to-width-down/150?cb=20100721093509)
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Stages/Samsho1_bg_wanfu.gif)
 
 The setting of this stage is inside a Chinese palace of the Dynasties Era. It is open to the outside, where a strong storm strikes the town in the distance. On each side of the stage there are two big gold statues of Chinese demons of war.
 
 #### Stage 12 - Shimbara
-![](https://vignette.wikia.nocookie.net/snk/images/f/f1/Ssamakusa1bg.gif/revision/latest/scale-to-width-down/150?cb=20100721093453) ![](https://vignette.wikia.nocookie.net/snk/images/2/2c/Ssamakusa2bg.gif/revision/latest/scale-to-width-down/150?cb=20100721093440)
+![](https://vignette.wikia.nocookie.net/snk/images/f/f1/Ssamakusa1bg.gif/revision/latest?cb=20100721093453) ![](https://vignette.wikia.nocookie.net/snk/images/2/2c/Ssamakusa2bg.gif/revision/latest?cb=20100721093440)
 
 *Starting state* ·······|······· *After Amakusa loses one round*      
 
@@ -144,8 +144,8 @@ It is divided in two forms (before and after defeat Amakusa one round). The fina
 If the player betas Amakusa in one round, an earthquake occurs. After that, the place obtains a chaotic appearance. The sky shows waves that change color, and the big stone is broken into two parts, from which emerges the demon Ambrosia who seeks to return to the human world. A series of yellow lights rotate surrounding the demon.
 
 
-#### Stage 12.5 - Shimbara(Kyoshiro's ending)
-![](https://vignette.wikia.nocookie.net/snk/images/0/0e/Ssamakusa3bg.gif/revision/latest/scale-to-width-down/150?cb=20100721093424)
+#### Stage 12.5 - Shimabara(Kyoshiro's ending)
+![](https://vignette.wikia.nocookie.net/snk/images/0/0e/Ssamakusa3bg.gif/revision/latest?cb=20100721093424)
 
 As mentioned before, if you complete the game with the character Kyoshiro, a new stage is unlocked. In this case, the only difference are the four musicians.
 

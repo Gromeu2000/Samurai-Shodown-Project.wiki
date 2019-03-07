@@ -38,10 +38,10 @@ Amakusa’s malefic plan consists of using the spiritual energy of “Palenque�
 
 | Sprites  | Name  | Birthplace  |  Weapon | Information  |
 |---|---|---|---|---|
-|   | Mamahaha  | Unknown  | -  | One of Nakoruru's animal companions. Mamahaha is always looking out for Nakoruru. It is Mamahaha who first tells Nakoruru of her father's disappearance  |
-|   |  Poppy | Unknown  | -  |  Poppy is a dog Galford adopted before he departed for Japan. She grew up during Galford's training and became his constant companion. |
-|   |  “Kuroko” Sukihiro | Kawachi, Japan  | Two flags  |  Not much is known about him or from where he comes from. He was forced to judge matches as a servant of Amakusa in Samurai Shodown|
-|   | Shiro Tokisada Amakusa  | Unknown  | Gadamer Gem, a magical orb  |  He is the final boss of the game. His plan is to steal the energy of all the fighters and resurrect Ambrosia from the underworld. |
+|   |Mamahaha|Unknown|-|One of Nakoruru's animal companions. Mamahaha is always looking out for Nakoruru. It is Mamahaha who first tells Nakoruru of her father's disappearance|
+|   |Poppy|Unknown|-|Poppy is a dog Galford adopted before he departed for Japan. She grew up during Galford's training and became his constant companion.|
+|   |“Kuroko” Sukihiro|Kawachi, Japan|Two flags|Not much is known about him or from where he comes from. He was forced to judge matches as a servant of Amakusa in Samurai Shodown|
+|   |Shiro Tokisada Amakusa|Unknown|Gadamer Gem, a magical orb|He is the final boss of the game. His plan is to steal the energy of all the fighters and resurrect Ambrosia from the underworld.|
 
 ### Game's plotline
 

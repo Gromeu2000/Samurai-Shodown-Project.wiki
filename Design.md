@@ -7,11 +7,11 @@
 
 ## Narrative Structure
 
-1. [https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#background-story](Background Story)
-2. [https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#playable-characters](Playable Characters)
-3. [https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#non-playable-characters](Non - Playable Characters)
-4. [https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#games-plotline](Game's Plotline)
-4. [https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#endings](Endings)
+1. [Background Story](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#background-story)
+2. [Playable Characters](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#playable-characters)
+3. [Non - Playable Characters](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#non-playable-characters)
+4. [Game’s Plotline](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#games-plotline)
+5. [Endings](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#endings)
 
 ### Background Story
 

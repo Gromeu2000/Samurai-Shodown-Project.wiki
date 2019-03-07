@@ -26,7 +26,6 @@ The history of the game is set in the feudal-era Japan, it drives us into a batt
 
 * QA: Marc San José Martínez [https://github.com/marcsjm19](https://github.com/marcsjm19)
 
-
 # Team photo
 ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/General/Group%20Photo.jpeg)
 
@@ -36,7 +35,6 @@ The history of the game is set in the feudal-era Japan, it drives us into a batt
 #### - [UI](https://github.com/albertec1/Samurai-Shodown-Project/wiki/UI)
 #### - [Audio](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Audio)
 #### - [Art](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Art)
-
 
 # References
 (TO DO)

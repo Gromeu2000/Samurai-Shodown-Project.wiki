@@ -1,12 +1,11 @@
 # CrunchBabies Project 1: Samurai Shodown
-![ssss](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/logobabies.PNG)
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/General/logobabies.PNG)
 
 *CrunchBabies Logo*
 
-
 # Game Title
 
-![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Shodownlogo.png)
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/General/Shodownlogo.png)
 
 *Samurai Shodown Logo*
 
@@ -29,9 +28,7 @@ The history of the game is set in the feudal-era Japan, it drives us into a batt
 
 
 # Team photo
-![https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Group%20Photo.jpeg](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Group%20Photo.jpeg)
-*Group members*
-
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/General/Group%20Photo.jpeg)
 
 # Index
 #### - [General Analysis](https://github.com/albertec1/Samurai-Shodown-Project/wiki/General-Analysis)

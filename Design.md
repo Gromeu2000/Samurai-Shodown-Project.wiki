@@ -121,39 +121,38 @@ Once Gen - An has defeat Amakusa a woman appears into the scene. It is Azami, Ge
 During all the game, there are 12 stages before the final boss. In each stage you fight against one of the 12 different playable characters in the game. This process is totally random, the stages don’t follow any order, except the level of difficulty. As you pass the levels, the AI will be smarter and more difficult to beat. Once you have reached to the final boss, there will be 2 more stages against him. So, from here on, there are 14 stages. Anyway, If you play with Kyoshiro, one of the characters, and you defeat the final boss, there is an extra stages. So counting all of these there are a total of 15 stages in the game.
 
 #### Stage 1 - Versailles
-![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Stages/Samsho1_bg_charlotte.gif)
+![](https://vignette.wikia.nocookie.net/snk/images/6/63/Sscharlottebg.gif/revision/latest?cb=20100721093831)
 
 
 #### Stage 2 - Texas
-![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Stages/Samsho1_bg_earthquake.gif)
+![](https://vignette.wikia.nocookie.net/snk/images/b/b8/Ssearthquakebg.gif/revision/latest?cb=20100721093805)
 
 
 #### Stage 3 - San Francisco
-![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Stages/Samsho1_bg_galford.gif)
+![](https://vignette.wikia.nocookie.net/snk/images/2/24/Ssgalfordbg.gif/revision/latest?cb=20100721093744)
 
 
 #### Stage 4 - Onigami Isle
-![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Stages/Samsho1_bg_genan.gif)
+![](https://vignette.wikia.nocookie.net/snk/images/a/a4/Ssgenanbg.gif/revision/latest?cb=20100721093718)
 
 
 #### Stage 5 - Yamagata
-![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Stages/Samsho1_bg_hatori.gif)
+![](https://vignette.wikia.nocookie.net/snk/images/b/b3/Sshanzobg.gif/revision/latest?cb=20100721093702)
 
 
 #### Stage 6 - Gariryu Isle
-![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Stages/Samsho1_bg_haohmaru.gif) ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Stages/Samsho1_bg_ukyo.gif)
+![](https://vignette.wikia.nocookie.net/snk/images/3/37/Sshaohmarubg.gif/revision/latest?cb=20100721093648)![](https://vignette.wikia.nocookie.net/snk/images/5/52/Ssukyobg.gif/revision/latest?cb=20100721093524)
 
 
 #### Stage 7 - Kochi
-![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Stages/Samsho1_bg_jubei.gif)
-
+![](https://vignette.wikia.nocookie.net/snk/images/c/cf/Ssjubeibg.gif/revision/latest?cb=20100721093622)
 
 #### Stage 8 - Tokyo
 ![](https://vignette.wikia.nocookie.net/snk/images/5/50/Sskyoshirobg.gif/revision/latest?cb=20100721093609)
 
 
 #### Stage 9 - Hokkaido
-![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Stages/Samsho1_bg_nakoruru.gif)
+![](https://vignette.wikia.nocookie.net/snk/images/0/01/Ssnakorurubg.gif/revision/latest?cb=20100721093555)
 
 
 #### Stage 10 - Green Hell
@@ -161,7 +160,7 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 
 #### Stage 11 - Seian
-![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Stages/Samsho1_bg_wanfu.gif)
+![](https://vignette.wikia.nocookie.net/snk/images/a/ae/Sswanfubg.gif/revision/latest?cb=20100721093509)
 
 
 #### Stage 12 - Shimbara

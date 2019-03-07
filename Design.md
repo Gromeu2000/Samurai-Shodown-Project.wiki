@@ -1,4 +1,11 @@
-# Narrative Structure
+# Design
+
+1. [Narrative Structure](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#narrative-structure)
+2. [Level Analysis](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#level-analysis)
+3. [Gameplay](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#gameplay)
+4. Controls
+
+## Narrative Structure
 
 ### Background Story
 
@@ -76,7 +83,7 @@ When Earthquake defeats Amakusa, decides to steal all the treasures as this was 
 Once Gen - An has defeat Amakusa a woman appears into the scene. It is Azami, Gen - An’s wife. She begs him to stay with her, but he leaves her anyway. Consequently, Azami gets killed by the same girl that Haohmaru’s fought against in his end. The last scene is placed inside Gen - An’s stage. Where fighting against this unknown girl, he dies.
 
 
-### Level Analysis
+## Level Analysis
 During all the game, there are 12 stages before the final boss. In each stage you fight against one of the 12 different playable characters in the game. This process is totally random, the stages don’t follow any order, except the level of difficulty. As you pass the levels, the AI will be smarter and more difficult to beat. Once you have reached to the final boss, there will be 2 more stages against him. So, from here on, there are 14 stages. Anyway, If you play with Kyoshiro, one of the characters, and you defeat the final boss, there is an extra stages. So counting all of these there are a total of 15 stages in the game.
 
 #### Stage 1 - Versailles
@@ -138,7 +145,7 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 ![](https://vignette.wikia.nocookie.net/snk/images/0/0e/Ssamakusa3bg.gif/revision/latest?cb=20100721093424)
 
 
-### Gameplay
+## Gameplay
 1. Description
 2. Items
 3. Playable Characters combos

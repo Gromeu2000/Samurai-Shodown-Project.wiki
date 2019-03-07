@@ -34,6 +34,14 @@ Amakusa’s malefic plan consists of using the spiritual energy of “Palenque�
 |![](http://www.arcade-fighter.com/images/samurai-shodown-gifs/ss-earthquake.gif)|Earthquake|Texas, U.S.A|“Fujiyama”, Sickle chained|An obese ninja of incredible agility trained by Ayame, Hanzo's wife. Taking advantage of the chaos in which the world has sunk, he plans to steal his treasures.|
 |![](http://www.arcade-fighter.com/images/samurai-shodown-gifs/ss-genan.gif)|Gen-An Shiranui|Japan, Onigami Isle|“Azami”, a claw|Member of the dark Shiranui clan, whose greatest satisfaction is killing people.|
 
+### Non-Playable Characters
+
+| Sprites  | Name  | Birthplace  |  Weapon | Information  |
+|---|---|---|---|---|
+|   | Mamahaha  | Unknown  | -  | One of Nakoruru's animal companions. Mamahaha is always looking out for Nakoruru. It is Mamahaha who first tells Nakoruru of her father's disappearance  |
+|   |  Poppy | Unknown  | -  |  Poppy is a dog Galford adopted before he departed for Japan. She grew up during Galford's training and became his constant companion. |
+|   |  “Kuroko” Sukihiro | Kawachi, Japan  | Two flags  |  Not much is known about him or from where he comes from. He was forced to judge matches as a servant of Amakusa in Samurai Shodown|
+|   | Shiro Tokisada Amakusa  | Unknown  | Gadamer Gem, a magical orb  |  He is the final boss of the game. His plan is to steal the energy of all the fighters and resurrect Ambrosia from the underworld. |
 
 ### Game's plotline
 

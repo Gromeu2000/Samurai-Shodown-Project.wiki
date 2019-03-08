@@ -1,5 +1,5 @@
 # Page Content
-* [Genre](https://github.com/albertec1/Samurai-Shodown-Project/wiki/General-Analysis/_edit#genre)
+* [Genre](https://github.com/albertec1/Samurai-Shodown-Project/wiki/General-Analysis#genre)
 * [Technical Profile](https://github.com/albertec1/Samurai-Shodown-Project/wiki/General-Analysis/_edit#technical-profile)
 * [History of the Game](https://github.com/albertec1/Samurai-Shodown-Project/wiki/General-Analysis/_edit#history-of-the-game)
 

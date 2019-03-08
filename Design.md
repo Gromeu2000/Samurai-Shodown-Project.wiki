@@ -345,7 +345,7 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 (gif)
 
-## Gameplay
+### Gameplay
 1. Description
 
 Samurai Shodown is a competitive 2D fighting game with weapons. It has the same style as most of arcade fighting games as Street Fighter II or fatal Fury among others. There are a total of 12 playable characters and 14 stages where all the fights take part. As all fighting games, Samurai Shodown is not an exception so, all its characters have their own special movements and combos. Besides all this, there are a bunch of items that appear randomly during the fight.
@@ -394,14 +394,6 @@ Something that is curious about Samurai Shodown is that there is a POW meter. A 
 |Earthquake|3|10|3|8|5|3|1|6|2|3|4|8|2|
 |Gen An|5|8|4|3|6|7|5|6|4|5|5|6|5|
 
+### Controls
 
-
-
-
-
-
-
-
-
-
-## Controls
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Controls.PNG)

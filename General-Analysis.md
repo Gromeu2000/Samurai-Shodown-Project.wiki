@@ -1,9 +1,9 @@
 # Genre
-Samurai shodown is a fighting game, this kind of games are based
+Samurai Shodown is a fighting game, this kind of games are based
 on a duel between two characters, the player controls one and the
-IA or another player controls the other one. All character have basic
+IA or another player controls the other one. All characters have basic
 moves and different combos to use to win the match.
-This games were one of the most popular genres in the arcade
+These games were one of the most popular genres in the arcade
 consoles, Street Fighter II, Fatal Fury and Mortal Kombat would be
 some other games of this genre.
 
@@ -43,7 +43,7 @@ On-board ROM: 512 KB[26]
 
 The Neo Geo uses a custom video chipset that allows the system to draw sprites in vertical strips which are 16 pixels wide, and can be 16 to 512 pixels tall; it can draw up to 96 sprites per scanline for a total of 380 sprites on screen at the same time. 
 
-Where the Neo Geo stands out is in the method used in the backgrounds. Unlike most other video game consoles at that time, the Neo Geo does not use scrolling tilemap background layers, instead, it has a single-nonscrolling tilemap layer called the fix layer while any scrolling layers realy exclusively on drawing sprites to create scrolling backgrounds. But Neo Geo uses the technique of laying multiple sprites side by side with what the system stimulates a tilemap background layer.
+Where the Neo Geo stands out is in the method used in the backgrounds. Unlike most other video game consoles at that time, the Neo Geo does not use scrolling tilemap background layers, instead, it has a single-nonscrolling tilemap one called the fix layer, while many other scrolling layers relay exclusively on drawing sprites to create scrolling backgrounds. But Neo Geo uses the technique of laying multiple sprites side by side with what the system simulates a tilemap background layer.
 
 * GPU chipset:[27]
   * SNK LSPC2-A2 (line sprite generator & VRAM interface) @ 24 MHz[26]
@@ -92,9 +92,9 @@ Arcade storage
 
 ### Release & Creators
 
-Samurai Shodown was developed and published by SNK, a Japanese video game hardware and software Company. The programming team for the game consisted of a combination of veteran SNK programmers and former Capcom employees, charachters were designed by Eiji Shiroi and the soundtrack was composed by Tate Norio.
+Samurai Shodown was developed and published by SNK, a Japanese video game hardware and software company. The programming team for the game consisted on a combination of veteran SNK programmers and former Capcom employees; characters were designed by Eiji Shiroi and the soundtrack was composed by Tate Norio.
 
-The game was first released on July 7th in 1993 for the Neo Geo arcade and home versions. Later on it was released in different platforms that we specify below (see versions).
+The game was first released on July 7th in 1993 for the Neo Geo arcade and home versions. Later on, it was released in different platforms that we specify below.
 
 ### Versions
 
@@ -146,6 +146,6 @@ The Genesis and Sega CD versions omits the character Earthquake and his stage. B
 
 Another change would be that the final boss is playable in two-player mode without the use of a cheat-code. The Mega Drive/Genesis version lacks the arcade introduction, displaying instead the arcade version's text with no background graphics or speech. Also, the character artwork shown after beating an opponent is missing, and portions of some characters' endings are missing. The announcer no longer says the names of the characters before a fight or after winning a fight. The Sega CD version retains the arcade introduction and is only missing portions of some characters' endings. The Sega CD version also includes the attacks that were removed or altered in the Mega Drive/Genesis version, and the music remained the same as the arcade version.
 
-The SNES version has the character line-up intact, but has the game zoomed-out, which makes the character sprites smaller compared to the other ports. This version has all of the stages from the arcade version, and they are less restricted compared to the Mega Drive/Genesis and Sega CD ports. This version also supports Dolby Surround sound. The SNES version includes the arcade intro sequence, although the voice accompanying the text is missing, the character artwork shown after beating an opponent is present, as are the arcade endings. The announcer, like the Sega CD version, says the names of the characters before a fight and after winning a fight. Additionally, an exclusive mode, count down, is included in this port. Players can also use the final boss in two-player mode this time with a secret code.
+The SNES version has the character line-up intact, but has the game zoomed-out, which makes the character sprites smaller compared to the other ports. It has all of the stages from the arcade version, and they are less restricted compared to the Mega Drive/Genesis and Sega CD ports. This version also supports Dolby Surround sound. The SNES port includes the arcade intro sequence, although the voice accompanying the text is missing, the character artwork shown after beating an opponent is present, as are the arcade endings. The announcer, like the Sega CD version, announces the names of the characters before a fight and after winning a fight. Additionally, an exclusive mode, count down, is included in this port. Players can also use the final boss in two-player mode this time with a secret code.
 
-The Game Boy version includes all the characters, stages, and most of the special moves, but has no combos, fatalities, or voices. All the music tracks are included, albeit in scaled-down form.
+The Game Boy version includes all the characters, stages, and most of the special moves, but has no combos, fatalities, or voices. All the music tracks are included, although in scaled-down form.

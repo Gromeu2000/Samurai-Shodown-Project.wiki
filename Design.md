@@ -222,7 +222,7 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 |||Falling Ninja Cicada Larva|None|None|
 
 #### Stage 6 - Gariryu Isle
-![](https://vignette.wikia.nocookie.net/snk/images/3/37/Sshaohmarubg.gif/revision/latest?cb=20100721093648)![](https://vignette.wikia.nocookie.net/snk/images/5/52/Ssukyobg.gif/revision/latest?cb=20100721093524)
+![](https://vignette.wikia.nocookie.net/snk/images/3/37/Sshaohmarubg.gif/revision/latest?cb=20100721093648)
 
 **Enemy: Haohmaru**
 
@@ -232,6 +232,8 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 |---|:---:|:---:|:---:|:---:|
 |||Cyclone Slash|650|1650|
 |||Crescent Moon Slash|1650|2550|
+
+![](https://vignette.wikia.nocookie.net/snk/images/5/52/Ssukyobg.gif/revision/latest?cb=20100721093524)
 
 **Enemy: Ukyo Tachibana**
 

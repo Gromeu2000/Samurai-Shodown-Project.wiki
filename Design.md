@@ -356,9 +356,9 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 ## Gameplay
 
-1. 
-2. 
-3. 
+1. [Description](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#description)
+2. [Items](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#items)
+3. [Character Stats](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#character-stats)
 
 ### Description
 

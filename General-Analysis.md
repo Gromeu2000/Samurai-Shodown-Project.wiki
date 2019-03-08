@@ -1,7 +1,7 @@
 # Page Content
 * [Genre](https://github.com/albertec1/Samurai-Shodown-Project/wiki/General-Analysis#genre)
-* [Technical Profile](https://github.com/albertec1/Samurai-Shodown-Project/wiki/General-Analysis/_edit#technical-profile)
-* [History of the Game](https://github.com/albertec1/Samurai-Shodown-Project/wiki/General-Analysis/_edit#history-of-the-game)
+* [Technical Profile](https://github.com/albertec1/Samurai-Shodown-Project/wiki/General-Analysis#technical-profile)
+* [History of the Game](https://github.com/albertec1/Samurai-Shodown-Project/wiki/General-Analysis#history-of-the-game)
 
 # Genre
 Samurai Shodown is a fighting game, this kind of games are based

@@ -259,10 +259,10 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 #### Stage 11 - Seian
 ![](https://vignette.wikia.nocookie.net/snk/images/a/ae/Sswanfubg.gif/revision/latest?cb=20100721093509)
 
-|Movements|Min Damage|Max damage|
-|:---:|:---:|:---:|
-|Splash Fount|650|1200|
-|Power Gradiation|250|550|
+|Sprites|Movements|Combo|Min Damage|Max damage|
+|---|:---:|:---:|:---:|:---:|
+|||Splash Fount|650|1200|
+|||Power Gradiation|250|550|
 
 #### Stage 12 - Shimbara
 ![](https://vignette.wikia.nocookie.net/snk/images/f/f1/Ssamakusa1bg.gif/revision/latest?cb=20100721093453)
@@ -273,18 +273,18 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 *After Amakusa loses one round*   
    
-|Movements|Min Damage|Max damage|
-|:---:|:---:|:---:|
-|Splash Fount|650|1200|
-|Power Gradiation|250|550|
+|Sprites|Movements|Combo|Min Damage|Max damage|
+|---|:---:|:---:|:---:|:---:|
+|||Splash Fount|650|1200|
+|||Power Gradiation|250|550|
 
 #### Stage 12.5 - Shimabara(Kyoshiro's ending)
 ![](https://vignette.wikia.nocookie.net/snk/images/0/0e/Ssamakusa3bg.gif/revision/latest?cb=20100721093424)
 
-|Movements|Min Damage|Max damage|
-|:---:|:---:|:---:|
-|Splash Fount|650|1200|
-|Power Gradiation|250|550|
+|Sprites|Movements|Combo|Min Damage|Max damage|
+|---|:---:|:---:|:---:|:---:|
+|||Splash Fount|650|1200|
+|||Power Gradiation|250|550|
 
 ## Gameplay
 1. Description

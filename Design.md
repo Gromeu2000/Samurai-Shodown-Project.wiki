@@ -71,7 +71,7 @@ In this case, the plot line changes when the character defeats Amakusa (the fina
 12. [Gen An's Ending](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#12-ge-an-shiranuis-ending)
 
 #### 1.  Haohmaru’s ending
-When Haohmaru beats Amakusa, Oshizu appears. Oshizu is the lover of Haohmaru. She tells Haohmaru to stay with her, he dismisses her, telling her that he can't choose between his sword and his woman and leaves. After that, he appears fighting against a unknown woman.
+When Haohmaru beats Amakusa, Oshizu appears. Oshizu is the lover of Haohmaru. She tells Haohmaru to stay with her, he dismisses Oshizu, saying that he can't choose between his sword and his woman and leaves. After that, he appears fighting against a unknown woman.
 
 ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Endings/Haohmaru.gif)
 

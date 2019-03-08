@@ -57,17 +57,17 @@ In this case, the plot line changes when the character defeats Amakusa (the fina
 
 ### Endings
 
-1. [Haohmaru's Ending](![](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#1--haohmarus-ending))
-2. [Nakoruru's Ending](![](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#2--nakorurus-ending))
-3. [Ukyo's Ending](![](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#3--ukyo-tachibanas-ending))
-4. [Galford's Ending](![](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#4--galford-d-wellers-ending))
-5. [Hanzo's Ending](![](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#5--hanzo-hattoris-ending))
+1. [Haohmaru's Ending](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#1--haohmarus-ending)
+2. [Nakoruru's Ending](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#2--nakorurus-ending)
+3. [Ukyo's Ending](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#3--ukyo-tachibanas-ending)
+4. [Galford's Ending](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#4--galford-d-wellers-ending)
+5. [Hanzo's Ending](![](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#5--hanzo-hattoris-ending)
 6. [Jubei's Ending](![](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#6--jubei-yagyus-ending))
 7. [Charlotte's Ending](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#7--charlotte-christine-de-coldes-ending)
-8. [Wan Fu's Ending](![](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#8--wan---fus-ending))
-9. [Tam Tam's Ending](![](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#9--tam-tams-ending))
-10. [Kyoshiro's Ending](![](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#10-kyoshiro-senryos-ending))
-11. [Earthquake's Ending](![](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#11-earthquakes-ending))
+8. [Wan Fu's Ending](![](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#8--wan---fus-ending)
+9. [Tam Tam's Ending](![](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#9--tam-tams-ending)
+10. [Kyoshiro's Ending](![](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#10-kyoshiro-senryos-ending)
+11. [Earthquake's Ending](![](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#11-earthquakes-ending)
 12. [Gen An's Ending](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#12-ge-an-shiranuis-ending)
 
 #### 1.  Haohmaru’s ending

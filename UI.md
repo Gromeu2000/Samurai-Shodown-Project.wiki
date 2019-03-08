@@ -1,6 +1,6 @@
 # Page content
 * [Game workflow](https://github.com/albertec1/Samurai-Shodown-Project/wiki/UI#game-workflow)
-* [HUD Analysis](https://github.com/albertec1/Samurai-Shodown-Project/wiki/UI/_edit#hud-analysis)
+* [HUD Analysis](https://github.com/albertec1/Samurai-Shodown-Project/wiki/UI#hud-analysis)
 # Game workflow
 
 ## Start and main menu

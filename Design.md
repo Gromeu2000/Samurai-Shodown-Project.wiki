@@ -131,7 +131,7 @@ Once Gen - An has defeat Amakusa a woman appears into the scene. It is Azami, Ge
 ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Endings/Gen%20An.gif)
 
 ## Level Analysis
-During all the game, there are 12 stages before the final boss. In each stage you fight against one of the 12 different playable characters in the game. This process is totally random, the stages don’t follow any order, except the level of difficulty. As you pass the levels, the AI will be smarter and more difficult to beat. Once you have reached to the final boss, there will be 2 more stages against him. So, from here on, there are 14 stages. Anyway, If you play with Kyoshiro, one of the characters, and you defeat the final boss, there is an extra stages. So counting all of these there are a total of 15 stages in the game.
+During all the game, there are 12 stages before the final boss. In each stage you fight against one of the 12 different playable characters in the game. This process is totally random, the stages don’t follow any order, except the level of difficulty. As you pass the levels, the AI will be smarter and more difficult to beat. Once you have reached to the final boss, there will be 2 more stages against him. So, from here on, there are 14 stages. Anyway, If you play with Kyoshiro, one of the characters, and you defeat the final boss, there is an extra stage. So counting all of these there are a total of 15 stages in the game.
 
 #### Stage 1 - Versailles
 ![](https://vignette.wikia.nocookie.net/snk/images/6/63/Sscharlottebg.gif/revision/latest?cb=20100721093831)
@@ -159,8 +159,8 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
-|Fat Chainsaw|1400|1850|
-|Fat Hound|1050|1400|
+|||Fat Chainsaw|1400|1850|
+|||Fat Hound|1050|1400|
 
 #### Stage 3 - San Francisco
 ![](https://vignette.wikia.nocookie.net/snk/images/2/24/Ssgalfordbg.gif/revision/latest?cb=20100721093744)
@@ -173,7 +173,7 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 **Enemy: Galford D. Weller**
 
-|Movements|Min Damage|Max damage|
+|Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
 |||Plasma Blade|700|950|
 |||Head Strike|700|1100|
@@ -192,16 +192,20 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
-|||Splash Fount|650|1200|
-|||Power Gradiation|250|550|
+|||Poison Cloud Puff|1250|1350|
+|||Slaughterhouse Tumble|1250|1400|
 
 #### Stage 5 - Yamagata
 ![](https://vignette.wikia.nocookie.net/snk/images/b/b3/Sshanzobg.gif/revision/latest?cb=20100721093702)
 
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
-|||Splash Fount|650|1200|
-|||Power Gradiation|250|550|
+|||Flying Spikeball|600|800|
+|||Ninja Shrike Dash|1250|1400|
+|||Ninja Exploding Dragon|1200|1450|
+|||Ninja Shadow Replicates|None|None|
+|||Gashing Ninja Cicada Larva|1400|1600|
+|||Falling Ninja Cicada Larva|None|None|
 
 #### Stage 6 - Gariryu Isle
 ![](https://vignette.wikia.nocookie.net/snk/images/3/37/Sshaohmarubg.gif/revision/latest?cb=20100721093648)![](https://vignette.wikia.nocookie.net/snk/images/5/52/Ssukyobg.gif/revision/latest?cb=20100721093524)

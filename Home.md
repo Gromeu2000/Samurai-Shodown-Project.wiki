@@ -37,4 +37,6 @@ The history of the game is set in the feudal-era Japan, it drives us into a batt
 #### - [Art](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Art)
 
 # References
-(TO DO)
+
+https://www.mikesarcade.com/cgi-bin/spies.cgi?action=url&type=info&page=samurai.txt
+

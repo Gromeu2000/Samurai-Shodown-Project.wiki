@@ -149,13 +149,15 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
-|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Splash%20Fount%20Charlotte%20(1).gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/PlasmaBladeC.PNG)|Splash Fount|650|1200|
-|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Splash%20Fount%20Charlotte%20(1).gif)||Power Gradiation|250|550|
+|||Splash Fount|650|1200|
+|||Power Gradiation|250|550|
 
 #### Stage 2 - Texas
 ![](https://vignette.wikia.nocookie.net/snk/images/b/b8/Ssearthquakebg.gif/revision/latest?cb=20100721093805)
 
 **Enemy: Earthquake**
+
+(gif)
 
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
@@ -173,6 +175,8 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 **Enemy: Galford D. Weller**
 
+(gif)
+
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
 |||Plasma Blade|700|950|
@@ -186,9 +190,15 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 #### Stage 4 - Onigami Isle
 ![](https://vignette.wikia.nocookie.net/snk/images/a/a4/Ssgenanbg.gif/revision/latest?cb=20100721093718)
 
+**Objects**
+
 |Sprites|Name|Damage|Description|
 |---|---|---|---|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Objects%20gif/Bonfire%20Gen%20An.gif)|Bonefire|None|Lighted bonefires (two on each side). When they are hit by a Slash attack they are destroyed and the fire goes out, leaving smoke from the ashes.|
+
+**Enemy: Gen-An Shiranui**
+
+(gif)
 
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
@@ -197,6 +207,10 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 #### Stage 5 - Yamagata
 ![](https://vignette.wikia.nocookie.net/snk/images/b/b3/Sshanzobg.gif/revision/latest?cb=20100721093702)
+
+**Enemy: Hanzo Hattori**
+
+(gif)
 
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
@@ -210,10 +224,18 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 #### Stage 6 - Gariryu Isle
 ![](https://vignette.wikia.nocookie.net/snk/images/3/37/Sshaohmarubg.gif/revision/latest?cb=20100721093648)![](https://vignette.wikia.nocookie.net/snk/images/5/52/Ssukyobg.gif/revision/latest?cb=20100721093524)
 
+**Enemy: Haohmaru**
+
+(gif)
+
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
 |||Cyclone Slash|650|1650|
 |||Crescent Moon Slash|1650|2550|
+
+**Enemy: Ukyo Tachibana**
+
+(gif)
 
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
@@ -223,9 +245,15 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 #### Stage 7 - Kochi
 ![](https://vignette.wikia.nocookie.net/snk/images/c/cf/Ssjubeibg.gif/revision/latest?cb=20100721093622)
 
+**Objects**
+
 |Sprites|Name|Damage|Description|
 |---|---|---|---|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Objects%20gif/Bamboo%20Jubei.gif)|Bamboo|None|Bamboo tree (one on each side and one at the middle). Interactive, can be cut with Slash attacks.|
+
+**Enemy: Jubei Yagyu**
+
+(gif)
 
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
@@ -235,6 +263,10 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 #### Stage 8 - Tokyo
 ![](https://vignette.wikia.nocookie.net/snk/images/5/50/Sskyoshirobg.gif/revision/latest?cb=20100721093609)
+
+**Enemy: Kyoshiro Senryo**
+
+(gif)
 
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
@@ -247,30 +279,49 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 #### Stage 9 - Hokkaido
 ![](https://vignette.wikia.nocookie.net/snk/images/0/01/Ssnakorurubg.gif/revision/latest?cb=20100721093555)
 
+**Enemy: Nakoruru**
+
+(gif)
+
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
-|||Splash Fount|650|1200|
-|||Power Gradiation|250|550|
+|||Annu Mutsube|1200|1650|
+|||Amube Yatoro|900|950|
+|||Mamahaha Flight|None|None|
+|||Kamui Mutsube|1400|1950|
+|||Yatoru Poku|1200|1350|
 
 #### Stage 10 - Green Hell
 ![](https://vignette.wikia.nocookie.net/snk/images/4/4d/Sstamtambg.gif/revision/latest?cb=20100721093540)
+
+**Objects**
 
 |Sprites|Name|Damage|Description|
 |---|---|---|---|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Objects%20gif/Totem%20Tam%20Tam.gif)|Totem|None|Three-faced totems (two on each side), which are interactive and can be destroyed with Slash attacks.|
 
+**Enemy: Tam Tam**
+
+(gif)
+
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
-|||Splash Fount|650|1200|
-|||Power Gradiation|250|550|
+|||Moora Gaboora|500|850|
+|||Paguna Paguna|500|700|
+|||Ahoh Gaboor|1450|2250|
+|||Paguna Dios|1750|1900|
 
 #### Stage 11 - Seian
 ![](https://vignette.wikia.nocookie.net/snk/images/a/ae/Sswanfubg.gif/revision/latest?cb=20100721093509)
 
+**Enemy: Wan-Fu**
+
+(gif)
+
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
-|||Splash Fount|650|1200|
-|||Power Gradiation|250|550|
+|||Conficius Thunder Bomb|1150|1650|
+|||Conficius Whirlwing|1200|1550|
 
 #### Stage 12 - Shimbara
 ![](https://vignette.wikia.nocookie.net/snk/images/f/f1/Ssamakusa1bg.gif/revision/latest?cb=20100721093453)
@@ -281,18 +332,16 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 *After Amakusa loses one round*   
    
-|Sprites|Movements|Combo|Min Damage|Max damage|
-|---|:---:|:---:|:---:|:---:|
-|||Splash Fount|650|1200|
-|||Power Gradiation|250|550|
+**Enemy: Amakusa Shiro Tokisada**
+
+(gif)
 
 #### Stage 12.5 - Shimabara(Kyoshiro's ending)
 ![](https://vignette.wikia.nocookie.net/snk/images/0/0e/Ssamakusa3bg.gif/revision/latest?cb=20100721093424)
 
-|Sprites|Movements|Combo|Min Damage|Max damage|
-|---|:---:|:---:|:---:|:---:|
-|||Splash Fount|650|1200|
-|||Power Gradiation|250|550|
+**Enemy: Amakusa Shiro Tokisada**
+
+(gif)
 
 ## Gameplay
 1. Description

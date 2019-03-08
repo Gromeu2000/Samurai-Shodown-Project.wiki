@@ -131,7 +131,7 @@ Once Gen - An has defeat Amakusa a woman appears into the scene. It is Azami, Ge
 ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Endings/Gen%20An.gif)
 
 ## Level & Characters Analysis
-During all the game, there are 12 stages before the final boss. In each stage you fight against one of the 12 different playable characters in the game. This process is totally random, the stages don’t follow any order, except the level of difficulty. As you pass the levels, the AI will be smarter and more difficult to beat. Once you have reached to the final boss, there will be 2 more stages against him. So, from here on, there are 14 stages. Anyway, If you play with Kyoshiro, one of the characters, and you defeat the final boss, there is an extra stage. So counting all of these there are a total of 15 stages in the game.
+During all the game, there are 13 stages before the final boss. In each stage you fight against one of the 12 different playable characters in the game. This process is totally random, the stages don’t follow any order, except the level of difficulty. As you pass the levels, the AI will be smarter and more difficult to beat. Once you have reached to the final boss, there will be 2 more stages against him. So, from here on, there are 14 stages. Anyway, If you play with Kyoshiro, one of the characters, and you defeat the final boss, there is an extra stage. So counting all of these there are a total of 15 stages in the game.
 
 #### Stage 1 - Versailles
 ![](https://vignette.wikia.nocookie.net/snk/images/6/63/Sscharlottebg.gif/revision/latest?cb=20100721093831)
@@ -233,6 +233,7 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 |||Cyclone Slash|650|1650|
 |||Crescent Moon Slash|1650|2550|
 
+#### Stage 7 - Gariryu Isle
 ![](https://vignette.wikia.nocookie.net/snk/images/5/52/Ssukyobg.gif/revision/latest?cb=20100721093524)
 
 **Enemy: Ukyo Tachibana**
@@ -244,7 +245,7 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 |||Snowfall Slash|1750|2000|
 |||Swallaow Swipe|1200|1500|
 
-#### Stage 7 - Kochi
+#### Stage 8 - Kochi
 ![](https://vignette.wikia.nocookie.net/snk/images/c/cf/Ssjubeibg.gif/revision/latest?cb=20100721093622)
 
 **Objects**
@@ -263,7 +264,7 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 |||Geyser Thrust|900|1100|
 |||Tsunami Sabre|200|450|
 
-#### Stage 8 - Tokyo
+#### Stage 9 - Tokyo
 ![](https://vignette.wikia.nocookie.net/snk/images/5/50/Sskyoshirobg.gif/revision/latest?cb=20100721093609)
 
 **Enemy: Kyoshiro Senryo**
@@ -278,7 +279,7 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 |||Whirl Win Fan|700|850|
 |||Wheel of Blood Smoke|1200|1400|
 
-#### Stage 9 - Hokkaido
+#### Stage 10 - Hokkaido
 ![](https://vignette.wikia.nocookie.net/snk/images/0/01/Ssnakorurubg.gif/revision/latest?cb=20100721093555)
 
 **Enemy: Nakoruru**
@@ -293,7 +294,7 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 |||Kamui Mutsube|1400|1950|
 |||Yatoru Poku|1200|1350|
 
-#### Stage 10 - Green Hell
+#### Stage 11 - Green Hell
 ![](https://vignette.wikia.nocookie.net/snk/images/4/4d/Sstamtambg.gif/revision/latest?cb=20100721093540)
 
 **Objects**
@@ -313,7 +314,7 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 |||Ahoh Gaboor|1450|2250|
 |||Paguna Dios|1750|1900|
 
-#### Stage 11 - Seian
+#### Stage 12 - Seian
 ![](https://vignette.wikia.nocookie.net/snk/images/a/ae/Sswanfubg.gif/revision/latest?cb=20100721093509)
 
 **Enemy: Wan-Fu**
@@ -325,7 +326,7 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 |||Conficius Thunder Bomb|1150|1650|
 |||Conficius Whirlwing|1200|1550|
 
-#### Stage 12 - Shimbara
+#### Stage 13 - Shimbara
 ![](https://vignette.wikia.nocookie.net/snk/images/f/f1/Ssamakusa1bg.gif/revision/latest?cb=20100721093453)
 
 *Starting state* 
@@ -338,7 +339,7 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 (gif)
 
-#### Stage 12.5 - Shimabara(Kyoshiro's ending)
+#### Stage 13.5 - Shimabara(Kyoshiro's ending)
 ![](https://vignette.wikia.nocookie.net/snk/images/0/0e/Ssamakusa3bg.gif/revision/latest?cb=20100721093424)
 
 **Enemy: Amakusa Shiro Tokisada**

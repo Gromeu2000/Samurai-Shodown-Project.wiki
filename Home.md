@@ -47,9 +47,6 @@ The history of the game is set in the feudal-era Japan, it drives us into a batt
 * https://www.fightersgeneration.com/games/ss.html
 * https://www.culturaneogeo.com/personajes2/haohmaru
 * http://fightabase.com/charSelect.aspx
-* https://snk.fandom.com/wiki/Category:Samurai_Shodown_Characters
-* https://snk.fandom.com/wiki/Shiro_Tokisada_Amakusa
-* http://www.fightersgeneration.com/characters2/kuroko-fix.gif
 
 
 

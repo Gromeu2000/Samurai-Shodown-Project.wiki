@@ -355,11 +355,16 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 (gif)
 
 ## Gameplay
-1. Description
+
+1. 
+2. 
+3. 
+
+###Description
 
 Samurai Shodown is a competitive 2D fighting game with weapons. It has the same style as most of arcade fighting games as Street Fighter II or fatal Fury among others. There are a total of 12 playable characters and 14 stages where all the fights take part. As all fighting games, Samurai Shodown is not an exception so, all its characters have their own special movements and combos. Besides all this, there are a bunch of items that appear randomly during the fight.
 
-2. Items
+###Items
 
 During the fight, Hyhyiaku, known as the Edo Express Delivery Man, drops random items that can either benefit the character or not. There are a total of 3 items:
 
@@ -369,7 +374,7 @@ During the fight, Hyhyiaku, known as the Edo Express Delivery Man, drops random 
 ||Cash Box|Collecting this item grants the player bonus points.|
 ||Explosive|Characters inside it's explosion radius will suffer an amount of damage, it can be reduced by blocking in time.|
 
-3. Character Stats
+###Character Stats
 
 Something that is curious about Samurai Shodown is that there is a POW meter. A bar under the character that increases every time the character is hitted by the opponent. Although SS includes a POW system, this is not used for special movements as we can think initially: instead, it increases the strength of the basic attacks of our character, although this will be accompanied by a decrease on his defense. Something that has to be mentioned is that if you block constantly the attack of your rival without attacking there is a possibility that your weapon breaks down and there will be no way to recover until the end of the Round.
 

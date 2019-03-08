@@ -89,3 +89,63 @@ Arcade storage
 * Removable memory card: 68-pin. Cartridge is composed of 2 PCBs.
 
 # History of the game
+
+### Release & Creators
+
+Samurai Shodown was developed and published by SNK, a Japanese video game hardware and software Company. The programming team for the game consisted of a combination of veteran SNK programmers and former Capcom employees, charachters were designed by Eiji Shiroi and the soundtrack was composed by Tate Norio.
+
+The game was first released on July 7th in 1993 for the Neo Geo arcade and home versions. Later on it was released in different platforms that we specify below (see versions).
+
+### Versions
+
+**Arcade**
+* JP: July 07, 1993
+* NA: 1993
+
+**Neo Geo**
+* WW: August 11, 1993
+
+**Neo-Geo CD**
+* WW: September 9, 1994
+**Neo Geo Pocket Color**
+
+* JP: December 25, 1998
+* EU: 1998
+
+**Game Boy**
+* JP: June 30, 1994
+
+**Super NES**
+* JP: September 22, 1994
+* NA: November 1994
+
+**Genesis**
+* JP: November 19, 1994
+* NA: 1994
+* EU: 1994
+
+**Game Gear**
+* JP: December 9, 1994
+* NA: 1994
+
+**Sega CD**
+* NA: 1995
+* EU: June 1995
+
+**3DO**
+* JP: February 10, 1995
+* NA: 1995
+
+**FM Towns**
+* JP: September 1995
+
+
+There are a few differences in between versions, the majority of them are minimal changes due to the platform it was made to. Some examples would be:
+
+The Genesis and Sega CD versions omits the character Earthquake and his stage. Both versions lack the camera zoom, that is locked in a close zoom. This gives better detail to the characters, but the fighting area is smaller. In addition, some attacks were altered or removed entirely from the Mega Drive/Genesis version of the game.
+
+Another change would be that the final boss is playable in two-player mode without the use of a cheat-code. The Mega Drive/Genesis version lacks the arcade introduction, displaying instead the arcade version's text with no background graphics or speech. Also, the character artwork shown after beating an opponent is missing, and portions of some characters' endings are missing. The announcer no longer says the names of the characters before a fight or after winning a fight. The Sega CD version retains the arcade introduction and is only missing portions of some characters' endings. The Sega CD version also includes the attacks that were removed or altered in the Mega Drive/Genesis version, and the music remained the same as the arcade version.
+
+The SNES version has the character line-up intact, but has the game zoomed-out, which makes the character sprites smaller compared to the other ports. This version has all of the stages from the arcade version, and they are less restricted compared to the Mega Drive/Genesis and Sega CD ports. This version also supports Dolby Surround sound. The SNES version includes the arcade intro sequence, although the voice accompanying the text is missing, the character artwork shown after beating an opponent is present, as are the arcade endings. The announcer, like the Sega CD version, says the names of the characters before a fight and after winning a fight. Additionally, an exclusive mode, count down, is included in this port. Players can also use the final boss in two-player mode this time with a secret code.
+
+The Game Boy version includes all the characters, stages, and most of the special moves, but has no combos, fatalities, or voices. All the music tracks are included, albeit in scaled-down form.

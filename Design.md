@@ -404,4 +404,4 @@ Something that is curious about Samurai Shodown is that there is a POW meter. A 
 
 
 
-4. Controls
+## Controls

@@ -157,8 +157,8 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 **Enemy: Earthquake**
 
-|Movements|Min Damage|Max damage|
-|:---:|:---:|:---:|
+|Sprites|Movements|Combo|Min Damage|Max damage|
+|---|:---:|:---:|:---:|:---:|
 |Fat Chainsaw|1400|1850|
 |Fat Hound|1050|1400|
 
@@ -174,14 +174,14 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 **Enemy: Galford D. Weller**
 
 |Movements|Min Damage|Max damage|
-|:---:|:---:|:---:|
-|Plasma Blade|700|950|
-|Head Strike|700|1100|
-|Ninja Teleportation|None|None|
-|Rear Replica Attack|1600|1850|
-|Rush Dog|1400|1500|
-|Machine Gun Dog|1600|1650|
-|Divine Dog|1650|1800|
+|---|:---:|:---:|:---:|:---:|
+|||Plasma Blade|700|950|
+|||Head Strike|700|1100|
+|||Ninja Teleportation|None|None|
+|||Rear Replica Attack|1600|1850|
+|||Rush Dog|1400|1500|
+|||Machine Gun Dog|1600|1650|
+|||Divine Dog|1650|1800|
 
 #### Stage 4 - Onigami Isle
 ![](https://vignette.wikia.nocookie.net/snk/images/a/a4/Ssgenanbg.gif/revision/latest?cb=20100721093718)
@@ -191,17 +191,17 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Objects%20gif/Bonfire%20Gen%20An.gif)|Bonefire|None|Lighted bonefires (two on each side). When they are hit by a Slash attack they are destroyed and the fire goes out, leaving smoke from the ashes.|
 
 |Movements|Min Damage|Max damage|
-|:---:|:---:|:---:|
-|Splash Fount|650|1200|
-|Power Gradiation|250|550|
+|---|:---:|:---:|:---:|:---:|
+|||Splash Fount|650|1200|
+|||Power Gradiation|250|550|
 
 #### Stage 5 - Yamagata
 ![](https://vignette.wikia.nocookie.net/snk/images/b/b3/Sshanzobg.gif/revision/latest?cb=20100721093702)
 
-|Movements|Min Damage|Max damage|
-|:---:|:---:|:---:|
-|Splash Fount|650|1200|
-|Power Gradiation|250|550|
+|||Movements|Min Damage|Max damage|
+|---|:---:|:---:|:---:|:---:|
+|||Splash Fount|650|1200|
+|||Power Gradiation|250|550|
 
 #### Stage 6 - Gariryu Isle
 ![](https://vignette.wikia.nocookie.net/snk/images/3/37/Sshaohmarubg.gif/revision/latest?cb=20100721093648)![](https://vignette.wikia.nocookie.net/snk/images/5/52/Ssukyobg.gif/revision/latest?cb=20100721093524)

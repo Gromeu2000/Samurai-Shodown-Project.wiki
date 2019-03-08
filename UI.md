@@ -59,12 +59,12 @@ When the player enters to the game, the first screen that can see is the Neo-Geo
 ![](https://vignette.wikia.nocookie.net/snk/images/2/2c/Ssamakusa2bg.gif/revision/latest?cb=20100721093440)
 ![](https://vignette.wikia.nocookie.net/snk/images/0/0e/Ssamakusa3bg.gif/revision/latest?cb=20100721093424)
 
-# BATTLE FINISHED
+# Battle finished
 
 ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/audio%20_%20ui/highscore.png)
 ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/audio%20_%20ui/afterbattle.png)
 
-# BACK TO THE MAIN MENU
+# Back to the main menu
 
 ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/audio%20_%20ui/anotherplayrequestcontinue.png)
 ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/audio%20_%20ui/gameover.png)

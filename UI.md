@@ -49,7 +49,7 @@ When the player enters to the game, the first screen that can see is the Neo-Geo
 ![](https://vignette.wikia.nocookie.net/snk/images/0/01/Ssnakorurubg.gif/revision/latest?cb=20100721093555)
 
 ### Tam Tam's stage
-https://vignette.wikia.nocookie.net/snk/images/4/4d/Sstamtambg.gif/revision/latest?cb=20100721093540
+![](https://vignette.wikia.nocookie.net/snk/images/4/4d/Sstamtambg.gif/revision/latest?cb=20100721093540)
 
 ### Wan Fu's stage
 ![](https://vignette.wikia.nocookie.net/snk/images/a/ae/Sswanfubg.gif/revision/latest?cb=20100721093509)

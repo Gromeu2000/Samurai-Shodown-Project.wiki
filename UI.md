@@ -4,26 +4,36 @@
 # Game workflow
 
 ## Start and main menu
-When the player enters to the game, the first screen that can see is the Neo-Geo’s title which is the console used to play this game. After that screen, the player can see the Samurai Shodown title where the player can enter some credits to play the game. When the player insert the credit and start the game, it appears a screen which is a little tutorial to know the buttons that are used to fight and how to use them.
+When the player enters to the game, the first screen that can see is the Neo-Geo’s title which is the console used to play this game.
 
 ### Neo-geo's title
 ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/audio%20_%20ui/neogeo.png)
 
+After that screen, the player can see the Samurai Shodown title where the player can enter some credits to play the game.
+
 ### Samurai shodown's title
 ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/audio%20_%20ui/title.png)
+
+When the player insert the credit and start the game, it appears a screen which is a little tutorial to know the buttons that are used to fight and how to use them.
 
 ### Tutorial buttons
 ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/audio%20_%20ui/tutorial.png)
 
 # In game screens
 
+There is a menu for all the characters and the player can choose whoever he wants to play with. There are 12 characters and each one has a different stage.
+
 ### Character selecting
 ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/audio%20_%20ui/characterselecting1.png)
+
+Before the battle starts, there is a screen with a dialogue between the two characters who have to battle each other.
 
 ### Before battle starts
 ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/audio%20_%20ui/beforebattlestarts1.png)
 
 ## Different stages
+
+There are 12 characters, so there are 12 stages, but some of them have different form depending on the daytime or the round of the battle.
 
 ### Charlotte's stage
 ![](https://vignette.wikia.nocookie.net/snk/images/6/63/Sscharlottebg.gif/revision/latest?cb=20100721093831)
@@ -66,13 +76,23 @@ When the player enters to the game, the first screen that can see is the Neo-Geo
 
 ## Battle finished
 
+When the battle has finished, it appears the score of the player and later it appears a screen with a little dialogue between the two characters. 
+
 ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/audio%20_%20ui/highscore.png)
 ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/audio%20_%20ui/afterbattle.png)
 
 ## Back to the main menu
 
+If the player loses, the game asks if the player wants to fight another time or not.
+
 ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/audio%20_%20ui/anotherplayrequestcontinue.png)
+
+If the player doesn't want to fight another time, it appears the screen of the game over.
+
 ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/audio%20_%20ui/gameover.png)
+
+After that, it redirects the player to the title screen.
+
 ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/audio%20_%20ui/title.png)
 
 # HUD Analysis

@@ -136,45 +136,108 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 #### Stage 1 - Versailles
 ![](https://vignette.wikia.nocookie.net/snk/images/6/63/Sscharlottebg.gif/revision/latest?cb=20100721093831)
 
+**Objects**
+
+|Sprites|Name|Damage|Description|
+|:---:|:---:|:---:|:---:|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Objects%20gif/Candelabro%20Charlotte.gif)|Candlestick|None|Gold candlesticks with four burning candles respectively. Each one is destructible during a battle with a Slash attack|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Objects%20gif/Lampara%20Charlotte.gif)|Chandelier|None|Gold ceiling chandeliers adorned with jewelry and burning candles located in the height. Also Destructible.|
+
+**Enemy**
+
+|Sprites|Name|Movements|Min Damage|Max damage|
+|:---:|.---:|:---:|:---:|:---:|
+|   |   |   |   ||
 
 #### Stage 2 - Texas
 ![](https://vignette.wikia.nocookie.net/snk/images/b/b8/Ssearthquakebg.gif/revision/latest?cb=20100721093805)
 
+|Sprites|Name|Movements|Min Damage|Max damage|
+|:---:|.---:|:---:|:---:|:---:|
+|   |   |   |   ||
 
 #### Stage 3 - San Francisco
 ![](https://vignette.wikia.nocookie.net/snk/images/2/24/Ssgalfordbg.gif/revision/latest?cb=20100721093744)
 
+|Sprites|Name|Damage|Description|
+|---|---|---|---|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Objects%20gif/Barril%20Galford.gif)|Barrel|None|Wooden barrel which is interactive; with Slash attack it can be cut. In doing so, there are red apples that fall off.|
+
+|Sprites|Name|Movements|Min Damage|Max damage|
+|:---:|.---:|:---:|:---:|:---:|
+|   |   |   |   ||
 
 #### Stage 4 - Onigami Isle
 ![](https://vignette.wikia.nocookie.net/snk/images/a/a4/Ssgenanbg.gif/revision/latest?cb=20100721093718)
 
+|Sprites|Name|Damage|Description|
+|---|---|---|---|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Objects%20gif/Bonfire%20Gen%20An.gif)|Bonefire|None|Lighted bonefires (two on each side). When they are hit by a Slash attack they are destroyed and the fire goes out, leaving smoke from the ashes.|
+
+|Sprites|Name|Movements|Min Damage|Max damage|
+|:---:|.---:|:---:|:---:|:---:|
+|   |   |   |   ||
 
 #### Stage 5 - Yamagata
 ![](https://vignette.wikia.nocookie.net/snk/images/b/b3/Sshanzobg.gif/revision/latest?cb=20100721093702)
 
+|Sprites|Name|Movements|Min Damage|Max damage|
+|:---:|.---:|:---:|:---:|:---:|
+|   |   |   |   ||
 
 #### Stage 6 - Gariryu Isle
 ![](https://vignette.wikia.nocookie.net/snk/images/3/37/Sshaohmarubg.gif/revision/latest?cb=20100721093648)![](https://vignette.wikia.nocookie.net/snk/images/5/52/Ssukyobg.gif/revision/latest?cb=20100721093524)
 
+|Sprites|Name|Movements|Min Damage|Max damage|
+|:---:|.---:|:---:|:---:|:---:|
+|   |   |   |   ||
+
+|Sprites|Name|Movements|Min Damage|Max damage|
+|:---:|.---:|:---:|:---:|:---:|
+|   |   |   |   ||
 
 #### Stage 7 - Kochi
 ![](https://vignette.wikia.nocookie.net/snk/images/c/cf/Ssjubeibg.gif/revision/latest?cb=20100721093622)
 
+|Sprites|Name|Damage|Description|
+|---|---|---|---|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Objects%20gif/Bamboo%20Jubei.gif)|Bamboo|None|Bamboo tree (one on each side and one at the middle). Interactive, can be cut with Slash attacks.|
+
+|Sprites|Name|Movements|Min Damage|Max damage|
+|:---:|.---:|:---:|:---:|:---:|
+|   |   |   |   ||
+
 #### Stage 8 - Tokyo
 ![](https://vignette.wikia.nocookie.net/snk/images/5/50/Sskyoshirobg.gif/revision/latest?cb=20100721093609)
 
+|Sprites|Name|Movements|Min Damage|Max damage|
+|:---:|.---:|:---:|:---:|:---:|
+|   |   |   |   ||
 
 #### Stage 9 - Hokkaido
 ![](https://vignette.wikia.nocookie.net/snk/images/0/01/Ssnakorurubg.gif/revision/latest?cb=20100721093555)
 
+|Sprites|Name|Movements|Min Damage|Max damage|
+|:---:|.---:|:---:|:---:|:---:|
+|   |   |   |   ||
 
 #### Stage 10 - Green Hell
 ![](https://vignette.wikia.nocookie.net/snk/images/4/4d/Sstamtambg.gif/revision/latest?cb=20100721093540)
 
+|Sprites|Name|Damage|Description|
+|---|---|---|---|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Objects%20gif/Totem%20Tam%20Tam.gif)|Totem|None|Three-faced totems (two on each side), which are interactive and can be destroyed with Slash attacks.|
+
+|Sprites|Name|Movements|Min Damage|Max damage|
+|:---:|.---:|:---:|:---:|:---:|
+|   |   |   |   ||
 
 #### Stage 11 - Seian
 ![](https://vignette.wikia.nocookie.net/snk/images/a/ae/Sswanfubg.gif/revision/latest?cb=20100721093509)
 
+|Sprites|Name|Movements|Min Damage|Max damage|
+|:---:|.---:|:---:|:---:|:---:|
+|   |   |   |   ||
 
 #### Stage 12 - Shimbara
 ![](https://vignette.wikia.nocookie.net/snk/images/f/f1/Ssamakusa1bg.gif/revision/latest?cb=20100721093453)
@@ -185,11 +248,16 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 *After Amakusa loses one round*   
    
-
+|Sprites|Name|Movements|Min Damage|Max damage|
+|:---:|.---:|:---:|:---:|:---:|
+|   |   |   |   ||
 
 #### Stage 12.5 - Shimabara(Kyoshiro's ending)
 ![](https://vignette.wikia.nocookie.net/snk/images/0/0e/Ssamakusa3bg.gif/revision/latest?cb=20100721093424)
 
+|Sprites|Name|Movements|Min Damage|Max damage|
+|:---:|.---:|:---:|:---:|:---:|
+|   |   |   |   ||
 
 ## Gameplay
 1. Description

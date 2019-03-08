@@ -1,4 +1,4 @@
-# Page content
+# User interface (UI)
 * [Game workflow](https://github.com/albertec1/Samurai-Shodown-Project/wiki/UI#game-workflow)
 * [HUD Analysis](https://github.com/albertec1/Samurai-Shodown-Project/wiki/UI#hud-analysis)
 # Game workflow

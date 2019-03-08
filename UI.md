@@ -76,3 +76,9 @@ When the player enters to the game, the first screen that can see is the Neo-Geo
 ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/audio%20_%20ui/title.png)
 
 # HUD Analysis
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/audio%20_%20ui/hud.png)
+
+* Red color: Lifebar of the player, which can be decreased by hits from the opponent.
+* Green color: Timer of the round, when it arrives to 0 and any of the player has been knocked, the winner is the player with more life in the lifebar. Each battle has 3 rounds and the player who wins 2 of them, win the battle.
+* Blue color: The POW bar can be increased when the opponent hits the player. When this bar is full, the player's hits are more powerful. After a few seconds this effect disappears.
+* Yellow color: Amount of credits left.

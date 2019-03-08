@@ -348,18 +348,4 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 ## Gameplay
 1. Description
 2. Items
-3. Playable Characters combos
-* 
-  * Haohmaru
-  * Nakaroru
-  * Ukyo Tachibana
-  * Galford D.Weller
-  * Hanzo Hattori
-  * Jubei Yagyu
-  * Charlotte Christine de Colde
-  * Wan-f
-  * Tam Tam
-  * Kyoshiro Senryo
-  * Earthquake
-  * Ge-An Shiranui
-4. Game's Stats
+3. Game's Stats

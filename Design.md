@@ -190,7 +190,7 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 |---|---|---|---|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Objects%20gif/Bonfire%20Gen%20An.gif)|Bonefire|None|Lighted bonefires (two on each side). When they are hit by a Slash attack they are destroyed and the fire goes out, leaving smoke from the ashes.|
 
-|Movements|Min Damage|Max damage|
+|Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
 |||Splash Fount|650|1200|
 |||Power Gradiation|250|550|
@@ -198,7 +198,7 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 #### Stage 5 - Yamagata
 ![](https://vignette.wikia.nocookie.net/snk/images/b/b3/Sshanzobg.gif/revision/latest?cb=20100721093702)
 
-|||Movements|Min Damage|Max damage|
+|Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
 |||Splash Fount|650|1200|
 |||Power Gradiation|250|550|
@@ -206,15 +206,15 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 #### Stage 6 - Gariryu Isle
 ![](https://vignette.wikia.nocookie.net/snk/images/3/37/Sshaohmarubg.gif/revision/latest?cb=20100721093648)![](https://vignette.wikia.nocookie.net/snk/images/5/52/Ssukyobg.gif/revision/latest?cb=20100721093524)
 
-|Movements|Min Damage|Max damage|
-|:---:|:---:|:---:|
-|Splash Fount|650|1200|
-|Power Gradiation|250|550|
+|Sprites|Movements|Combo|Min Damage|Max damage|
+|---|:---:|:---:|:---:|:---:|
+|||Splash Fount|650|1200|
+|||Power Gradiation|250|550|
 
-|Movements|Min Damage|Max damage|
-|:---:|:---:|:---:|
-|Splash Fount|650|1200|
-|Power Gradiation|250|550|
+|Sprites|Movements|Combo|Min Damage|Max damage|
+|---|:---:|:---:|:---:|:---:|
+|||Splash Fount|650|1200|
+|||Power Gradiation|250|550|
 
 #### Stage 7 - Kochi
 ![](https://vignette.wikia.nocookie.net/snk/images/c/cf/Ssjubeibg.gif/revision/latest?cb=20100721093622)
@@ -223,26 +223,26 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 |---|---|---|---|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Objects%20gif/Bamboo%20Jubei.gif)|Bamboo|None|Bamboo tree (one on each side and one at the middle). Interactive, can be cut with Slash attacks.|
 
-|Movements|Min Damage|Max damage|
-|:---:|:---:|:---:|
-|Splash Fount|650|1200|
-|Power Gradiation|250|550|
+|Sprites|Movements|Combo|Min Damage|Max damage|
+|---|:---:|:---:|:---:|:---:|
+|||Splash Fount|650|1200|
+|||Power Gradiation|250|550|
 
 #### Stage 8 - Tokyo
 ![](https://vignette.wikia.nocookie.net/snk/images/5/50/Sskyoshirobg.gif/revision/latest?cb=20100721093609)
 
-|Movements|Min Damage|Max damage|
-|:---:|:---:|:---:|
-|Splash Fount|650|1200|
-|Power Gradiation|250|550|
+|Sprites|Movements|Combo|Min Damage|Max damage|
+|---|:---:|:---:|:---:|:---:|
+|||Splash Fount|650|1200|
+|||Power Gradiation|250|550|
 
 #### Stage 9 - Hokkaido
 ![](https://vignette.wikia.nocookie.net/snk/images/0/01/Ssnakorurubg.gif/revision/latest?cb=20100721093555)
 
-|Movements|Min Damage|Max damage|
-|:---:|:---:|:---:|
-|Splash Fount|650|1200|
-|Power Gradiation|250|550|
+|Sprites|Movements|Combo|Min Damage|Max damage|
+|---|:---:|:---:|:---:|:---:|
+|||Splash Fount|650|1200|
+|||Power Gradiation|250|550|
 
 #### Stage 10 - Green Hell
 ![](https://vignette.wikia.nocookie.net/snk/images/4/4d/Sstamtambg.gif/revision/latest?cb=20100721093540)
@@ -251,10 +251,10 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 |---|---|---|---|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Objects%20gif/Totem%20Tam%20Tam.gif)|Totem|None|Three-faced totems (two on each side), which are interactive and can be destroyed with Slash attacks.|
 
-|Movements|Min Damage|Max damage|
-|:---:|:---:|:---:|
-|Splash Fount|650|1200|
-|Power Gradiation|250|550|
+|Sprites|Movements|Combo|Min Damage|Max damage|
+|---|:---:|:---:|:---:|:---:|
+|||Splash Fount|650|1200|
+|||Power Gradiation|250|550|
 
 #### Stage 11 - Seian
 ![](https://vignette.wikia.nocookie.net/snk/images/a/ae/Sswanfubg.gif/revision/latest?cb=20100721093509)

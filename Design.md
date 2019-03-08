@@ -339,13 +339,6 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 (gif)
 
-#### Stage 13.5 - Shimabara(Kyoshiro's ending)
-![](https://vignette.wikia.nocookie.net/snk/images/0/0e/Ssamakusa3bg.gif/revision/latest?cb=20100721093424)
-
-**Enemy: Amakusa Shiro Tokisada**
-
-(gif)
-
 ## Gameplay
 1. Description
 

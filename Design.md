@@ -360,9 +360,48 @@ During the fight, Hyhyiaku, known as the Edo Express Delivery Man, drops random 
 ||Cash Box|Collecting this item grants the player bonus points.|
 ||Explosive|Characters inside it's explosion radius will suffer an amount of damage, it can be reduced by blocking in time.|
 
-3. Game's Stats
+3. Character Stats
+
+Something that is curious about Samurai Shodown is that there is a POW meter. A bar under the character that increases every time the character is hitted by the opponent. Although SS includes a POW system, this is not used for special movements as we can think initially: instead, it increases the strength of the basic attacks of our character, although this will be accompanied by a decrease on his defense. Something that has to be mentioned is that if you block constantly the attack of your rival without attacking there is a possibility that your weapon breaks down and there will be no way to recover until the end of the Round.
+
+**Legend:**
+* AL - Attack Level when rage meter full
+* MT - Time rage meter stays full
+* MF - Speed at which rage meter fills up
+* SC - Sword-catching ability
+* WD - Weapon durability
+* RS - Running speed
+* HS - Hopping back speed
+* JD - Jump distance (horizontal)
+* SL    - Skill when swords lock
+* WS(F) - Walking speed (forwards)
+* WS(B) - Walking speed (backwards)
+* JH    - Jump height
+* HT    - Hang time
+
+|  |AL|MT|MF|SC|WD|RS|HS|FD|SL|WS(F)|WS(B)|JH|HT|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|Haohmaru|7|7|4|7|6|7|6|7|8|6|5|7|4|4|
+|Nakoruru|7|6|4|6|3|10|9|10|3|10|5|7|3|
+|Ukyo|9|6|1|8|3|9|8|2|5|4|5|4|8|
+|Galford|5|6|2|6|5|7|10|9|4|8|9|7|6|
+|Hanzo|2|8|2|5|5|5|10|9|8|8|9|7|6|
+|Jubei|8|3|2|10|7|5|7|7|8|5|7|4|5|
+|Charlotte|2|8|6|1|6|5|6|3|2|7|7|5|1|
+|Wan-Fu|4|10|7|2|8|3|3|4|8|4|3|3|7|
+|Tam Tam|4|8|6|3|5|5|2|5|7|7|2|9|9|
+|Kyoshiro|7|4|3|3|4|8|3|1|1|6|4|9|10|
+|Earthquake|3|10|3|8|5|3|1|6|2|3|4|8|2|
+|Gen An|5|8|4|3|6|7|5|6|4|5|5|6|5|
 
 
 
 
 
+
+
+
+
+
+
+4. Controls

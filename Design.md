@@ -181,7 +181,7 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 |||Rear Replica Attack|1600|1850|
 |||Rush Dog|1400|1500|
 |||Machine Gun Dog|1600|1650|
-|||Divine Dog|1650|1800|
+|||Diving Dog|1650|1800|
 
 #### Stage 4 - Onigami Isle
 ![](https://vignette.wikia.nocookie.net/snk/images/a/a4/Ssgenanbg.gif/revision/latest?cb=20100721093718)
@@ -212,13 +212,13 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
-|||Splash Fount|650|1200|
-|||Power Gradiation|250|550|
+|||Cyclone Slash|650|1650|
+|||Crescent Moon Slash|1650|2550|
 
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
-|||Splash Fount|650|1200|
-|||Power Gradiation|250|550|
+|||Snowfall Slash|1750|2000|
+|||Swallaow Swipe|1200|1500|
 
 #### Stage 7 - Kochi
 ![](https://vignette.wikia.nocookie.net/snk/images/c/cf/Ssjubeibg.gif/revision/latest?cb=20100721093622)
@@ -229,16 +229,20 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
-|||Splash Fount|650|1200|
-|||Power Gradiation|250|550|
+|||Sabe Trash|1950|2100|
+|||Geyser Thrust|900|1100|
+|||Tsunami Sabre|200|450|
 
 #### Stage 8 - Tokyo
 ![](https://vignette.wikia.nocookie.net/snk/images/5/50/Sskyoshirobg.gif/revision/latest?cb=20100721093609)
 
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
-|||Splash Fount|650|1200|
-|||Power Gradiation|250|550|
+|||Jumping Lion|1700|2350|
+|||Kabuki Cruch Dance|1000|1250|
+|||Twirling Flame|1450|1650|
+|||Whirl Win Fan|700|850|
+|||Wheel of Blood Smoke|1200|1400|
 
 #### Stage 9 - Hokkaido
 ![](https://vignette.wikia.nocookie.net/snk/images/0/01/Ssnakorurubg.gif/revision/latest?cb=20100721093555)

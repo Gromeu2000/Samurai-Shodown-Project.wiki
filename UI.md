@@ -77,7 +77,9 @@ There are 12 characters, so there are 12 stages, but some of them have different
 ## Battle finished
 
 When the battle has finished, it appears the score of the player and later it appears a screen with a little dialogue that has the character that has won previously the battle.
+
 ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/audio%20_%20ui/highscore.png)
+
 ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/audio%20_%20ui/afterbattle.png)
 
 ## Back to the main menu
@@ -98,6 +100,6 @@ After that, it redirects the player to the title screen.
 ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/audio%20_%20ui/hud.png)
 
 * Red color: Lifebar of the player, which can be decreased by hits from the opponent, and the score done in the battle.
-* Green color: Timer of the round, when it arrives to 0 and any of the player has been knocked, the winner is the player with more life in the lifebar. Each battle has 3 rounds and the player who wins 2 of them, win the battle.
+* Green color: Timer of the round, when it arrives to 0 and any of the player has been knocked, the winner is the player with more life in the lifebar. Each battle has 3 rounds and the player who wins 2 of them, wins the battle.
 * Blue color: The POW bar can be increased when the opponent hits the player. When this bar is full, the player's hits are more powerful. After a few seconds this effect disappears.
 * Yellow color: Amount of credits left.

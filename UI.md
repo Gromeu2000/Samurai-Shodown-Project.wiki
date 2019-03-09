@@ -9,12 +9,12 @@ When the player enters to the game, the first screen that can see is the Neo-Geo
 ### Neo-geo's title
 ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/audio%20_%20ui/neogeo.png)
 
-After that screen, the player can see the Samurai Shodown title where the player can enter some credits to play the game.
+After that screen, the player sees the Samurai Shodown main title where the player can enter some credits to play the game. Here are the option to play one or two players.
 
 ### Samurai shodown's title
 ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/audio%20_%20ui/title.png)
 
-When the player insert the credit and start the game, it appears a screen which is a little tutorial to know the buttons that are used to fight and how to use them.
+When the player inserts the credit and starts the game, it appears a screen which is a little tutorial to know the buttons that are used to fight and how to use them.
 
 ### Tutorial buttons
 ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/audio%20_%20ui/tutorial.png)
@@ -26,7 +26,7 @@ There is a menu for all the characters and the player can choose whoever he want
 ### Character selecting
 ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/audio%20_%20ui/characterselecting1.png)
 
-Before the battle starts, there is a screen with a dialogue between the two characters who have to battle each other.
+Before the battle starts, there is a screen with a dialogue between the two characters who have to battle between each other.
 
 ### Before battle starts
 ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/audio%20_%20ui/beforebattlestarts1.png)

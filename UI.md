@@ -76,18 +76,17 @@ There are 12 characters, so there are 12 stages, but some of them have different
 
 ## Battle finished
 
-When the battle has finished, it appears the score of the player and later it appears a screen with a little dialogue between the two characters. 
-
+When the battle has finished, it appears the score of the player and later it appears a screen with a little dialogue that has the character that has won previously the battle.
 ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/audio%20_%20ui/highscore.png)
 ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/audio%20_%20ui/afterbattle.png)
 
 ## Back to the main menu
 
-If the player loses, the game asks if the player wants to fight another time or not.
+If the player loses, the game asks if the player wants to fight another time or not. While the countdown, above the character appears a square with a combo of that certain warrior, as this is a kind of advise to maybe win the next battle.
 
 ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/audio%20_%20ui/anotherplayrequestcontinue.png)
 
-If the player doesn't want to fight another time, it appears the screen of the game over.
+If the player doesn't want to fight another time, it appears game over's screen.
 
 ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/audio%20_%20ui/gameover.png)
 

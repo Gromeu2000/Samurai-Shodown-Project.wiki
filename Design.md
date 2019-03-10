@@ -164,8 +164,8 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
-|||Splash Fount|650|1200|
-|||Power Gradiation|250|550|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Charlotte/Splash%20Fount/Splash%20Fount%20Charlotte.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Charlotte/Splash%20Fount/Splash%20Fount.PNG)|Splash Fount|650|1200|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Charlotte/Power%20Gradation/Power%20Gradation%20Charlotte.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Charlotte/Power%20Gradation/Power%20Gradation.PNG)|Power Gradiation|250|550|
 
 #### Stage 2 - Texas
 ![](https://vignette.wikia.nocookie.net/snk/images/b/b8/Ssearthquakebg.gif/revision/latest?cb=20100721093805)
@@ -176,8 +176,8 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
-|||Fat Chainsaw|1400|1850|
-|||Fat Hound|1050|1400|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Earthquake/Fat%20Chainsaw/Fat%20Earthquake.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Earthquake/Fat%20Chainsaw/Fat%20Chainsaw.PNG)|Fat Chainsaw|1400|1850|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Earthquake/Fat%20Hound/Fat%20Hound%20Earthqueake.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Earthquake/Fat%20Hound/Fat%20Hound.PNG)|Fat Hound|1050|1400|
 
 #### Stage 3 - San Francisco
 ![](https://vignette.wikia.nocookie.net/snk/images/2/24/Ssgalfordbg.gif/revision/latest?cb=20100721093744)
@@ -194,14 +194,14 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
-|||Plasma Blade|700|950|
-|||Head Strike|700|1100|
-|||Ninja Teleportation|None|None|
-|||Rear Replica Attack|1600|1850|
-|||Rush Dog|1400|1500|
-|||Machine Gun Dog|1600|1650|
-|||Diving Dog|1650|1800|
-|||Head Replica Attack|1400|1600|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Galford/Plasma%20Blade/plasma%20blade.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Galford/Plasma%20Blade/Plasma.PNG)|Plasma Blade|700|950|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Galford/Head%20Strike/Head%20Strike.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Galford/Head%20Strike/Head%20Strike.PNG)|Head Strike|700|1100|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Galford/Ninja%20Teleportation/Galford%20Copies.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Galford/Ninja%20Teleportation/Ninja%20Teleportation.PNG)|Ninja Teleportation|None|None|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Galford/Rear%20Replica%20Attack/rear%20replica%20attack.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Galford/Rear%20Replica%20Attack/Rear%20Replica%20Attack.PNG)|Rear Replica Attack|1600|1850|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Galford/Rush%20Dog/rush%20dog.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Galford/Rush%20Dog/Rush%20Dog.PNG)|Rush Dog|1400|1500|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Galford/Machine%20Gun%20Dog/Machine-gun-dog.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Galford/Machine%20Gun%20Dog/Machine%20Gun%20Dog.PNG)|Machine Gun Dog|1600|1650|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Galford/Diving%20Dog/Diving%20dog.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Galford/Diving%20Dog/Diving%20Dog.PNG)|Diving Dog|1650|1800|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Galford/Head%20Replica%20Attack/head%20replica%20attack.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Galford/Head%20Replica%20Attack/Head%20Replica%20Attack.PNG)|Head Replica Attack|1400|1600|
 
 #### Stage 4 - Onigami Isle
 ![](https://vignette.wikia.nocookie.net/snk/images/a/a4/Ssgenanbg.gif/revision/latest?cb=20100721093718)
@@ -218,8 +218,8 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
-|||Poison Cloud Puff|1250|1350|
-|||Slaughterhouse Tumble|1250|1400|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Gen%20-%20An/Poison%20Cloud%20Puff/ezgif.com-gif-maker.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Gen%20-%20An/Poison%20Cloud%20Puff/Poison%20Cloud%20Puff.PNG)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Gen%20-%20An/Poison%20Cloud%20Puff/Poison%20Cloud%20Puff.PNG)Poison Cloud Puff|1250|1350|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Gen%20-%20An/Slaughterhouse%20Tumble/Slaughter%20Gen%20An.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Gen%20-%20An/Slaughterhouse%20Tumble/Slaughterhouse%20Tumble.PNG)|Slaughterhouse Tumble|1250|1400|
 
 #### Stage 5 - Yamagata
 ![](https://vignette.wikia.nocookie.net/snk/images/b/b3/Sshanzobg.gif/revision/latest?cb=20100721093702)
@@ -230,12 +230,12 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
-|||Flying Spikeball|600|800|
-|||Ninja Shrike Dash|1250|1400|
-|||Ninja Exploding Dragon|1200|1450|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Hanzo/Flying%20Spikeball/flying%20spikeball.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Hanzo/Flying%20Spikeball/Flying%20Spikeball.PNG)|Flying Spikeball|600|800|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Hanzo/Ninja%20Shrike%20Dash/ninja%20strike%20dash.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Hanzo/Ninja%20Shrike%20Dash/Shrike%20Dash.PNG)|Ninja Shrike Dash|1250|1400|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Hanzo/Ninja%20Exploding%20Dragon/ninja%20exploding%20drgon.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Hanzo/Ninja%20Exploding%20Dragon/Exploding%20Dragon.PNG)|Ninja Exploding Dragon|1200|1450|
 |||Ninja Shadow Replicates|None|None|
-|||Gashing Ninja Cicada Larva|1400|1600|
-|||Falling Ninja Cicada Larva|None|None|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Hanzo/Gashing%20Ninja%20Cicada%20Larva/Gashing%20Cicada%20ninja.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Hanzo/Gashing%20Ninja%20Cicada%20Larva/Gashing%20Cicada%20Larva.PNG)|Gashing Ninja Cicada Larva|1400|1600|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Hanzo/Falling%20Ninja%20Cicada%20Larva/falling%20ninja%20cicada%20larva.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Hanzo/Falling%20Ninja%20Cicada%20Larva/Fallin%20Cicada%20Larva.PNG)|Falling Ninja Cicada Larva|None|None|
 
 #### Stage 6 - Gariryu Isle
 ![](https://vignette.wikia.nocookie.net/snk/images/3/37/Sshaohmarubg.gif/revision/latest?cb=20100721093648)

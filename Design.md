@@ -201,7 +201,7 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 |||Rush Dog|1400|1500|
 |||Machine Gun Dog|1600|1650|
 |||Diving Dog|1650|1800|
-||Head Replica Attack|1400|1600
+|||Head Replica Attack|1400|1600|
 
 #### Stage 4 - Onigami Isle
 ![](https://vignette.wikia.nocookie.net/snk/images/a/a4/Ssgenanbg.gif/revision/latest?cb=20100721093718)

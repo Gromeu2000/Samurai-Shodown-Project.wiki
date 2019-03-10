@@ -304,11 +304,11 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
-|||Annu Mutsube|1200|1650|
-|||Amube Yatoro|900|950|
-|||Mamahaha Flight|None|None|
-|||Kamui Mutsube|1400|1950|
-|||Yatoru Poku|1200|1350|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Nakoruru/Annu%20Mutsube/Annu%20mutsube.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Nakoruru/Annu%20Mutsube/Annu%20Mutsube.PNG)|Annu Mutsube|1200|1650|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Nakoruru/Amube%20Yotoro/Amube%20Yatoro.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Nakoruru/Amube%20Yotoro/Amube%20Yatoro.PNG)|Amube Yatoro|900|950|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Nakoruru/Mamahaha%20Flight/mamahaha-flight.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Nakoruru/Mamahaha%20Flight/Mamahaha%20Flight.PNG)|Mamahaha Flight|None|None|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Nakoruru/Kamui%20Mutsube/Kamui%20%20Mutsube%20Nakoruru.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Nakoruru/Kamui%20Mutsube/Kamui%20Mutsube.PNG)|Kamui Mutsube|1400|1950|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Nakoruru/Yatoru%20Poku/Yotaro-Poku-photoshop.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Nakoruru/Yatoru%20Poku/Yatoru%20Poku.PNG)|Yatoru Poku|1200|1350|
 
 #### Stage 11 - Green Hell
 ![](https://vignette.wikia.nocookie.net/snk/images/4/4d/Sstamtambg.gif/revision/latest?cb=20100721093540)
@@ -325,10 +325,10 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
-|||Moora Gaboora|500|850|
-|||Paguna Paguna|500|700|
-|||Ahoh Gaboor|1450|2250|
-|||Paguna Dios|1750|1900|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Tam%20Tam/Moora%20Gaboora/mora%20gabora.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Tam%20Tam/Moora%20Gaboora/Moora%20Gaboora.PNG)|Moora Gaboora|500|850|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Tam%20Tam/Paguna%20Paguna/PagunaPaguna.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Tam%20Tam/Paguna%20Paguna/Paguna%20Paguna.PNG)|Paguna Paguna|500|700|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Tam%20Tam/Ahoh%20Gaboor/ahow-gaboor.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Tam%20Tam/Ahoh%20Gaboor/Ahoh%20Gaboor.PNG)|Ahoh Gaboor|1450|2250|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Tam%20Tam/Paguna%20Dios/Paguna-Dios.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Tam%20Tam/Paguna%20Dios/Paguna%20Dios.PNG)|Paguna Dios|1750|1900|
 
 #### Stage 12 - Seian
 ![](https://vignette.wikia.nocookie.net/snk/images/a/ae/Sswanfubg.gif/revision/latest?cb=20100721093509)
@@ -339,8 +339,8 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
-||Confucious-thunder-bomb.gif)||Conficius Thunder Bomb|1150|1650|
-||Confucious-Whirling.gif)||Conficius Whirlwing|1200|1550|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Wan%20Fu/Conficus%20Thunder%20Bomb/Confucious-thunder-bomb.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Wan%20Fu/Conficus%20Thunder%20Bomb/Conficus%20Thunder%20Bomb.PNG)|Confucious-thunder-bomb.gif)||Conficius Thunder Bomb|1150|1650|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Wan%20Fu/Conficius%20Whirlwing/Confucious-Whirling.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Wan%20Fu/Conficius%20Whirlwing/Conficius%20Whirlwing.PNG)|Confucious-Whirling.gif)||Conficius Whirlwing|1200|1550|
 
 #### Stage 13 - Shimbara
 ![](https://vignette.wikia.nocookie.net/snk/images/f/f1/Ssamakusa1bg.gif/revision/latest?cb=20100721093453)

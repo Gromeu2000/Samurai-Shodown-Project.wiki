@@ -327,19 +327,19 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combos(gifs)/mora%20gabora.gif)||Moora Gaboora|500|850|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combos(gifs)/PagunaPaguna.gif)||Paguna Paguna|500|700|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combos(gifs)/ahow-gaboor.gif)||Ahoh Gaboor|1450|2250|
-|||Paguna Dios|1750|1900|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combos(gifs)/Paguna-Dios.gif)||Paguna Dios|1750|1900|
 
 #### Stage 12 - Seian
 ![](https://vignette.wikia.nocookie.net/snk/images/a/ae/Sswanfubg.gif/revision/latest?cb=20100721093509)
 
 **Enemy: Wan-Fu**
 
-(gif)
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Character%20Sprites/Wanfuss.gif)
 
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
-|||Conficius Thunder Bomb|1150|1650|
-|||Conficius Whirlwing|1200|1550|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combos(gifs)/Confucious-thunder-bomb.gif)||Conficius Thunder Bomb|1150|1650|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combos(gifs)/Confucious-Whirling.gif)||Conficius Whirlwing|1200|1550|
 
 #### Stage 13 - Shimbara
 ![](https://vignette.wikia.nocookie.net/snk/images/f/f1/Ssamakusa1bg.gif/revision/latest?cb=20100721093453)
@@ -352,7 +352,7 @@ During all the game, there are 12 stages before the final boss. In each stage yo
    
 **Enemy: Amakusa Shiro Tokisada**
 
-(gif)
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Character%20Sprites/amakusa-ss1-stnd.gif)
 
 ## Gameplay
 

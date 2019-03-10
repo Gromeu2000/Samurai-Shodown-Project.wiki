@@ -26,7 +26,7 @@ Amakusa’s malefic plan consists on using the spiritual energy of “Palenque�
 ### Playable Characters
 
 |  Sprites  |  Name  |  Birthplace  |  Weapon  |  Information  |
-|---	|---	|---	|---	|---	|
+|:---:|:---:|:---:|:---:|:---:|
 |![](http://www.arcade-fighter.com/images/samurai-shodown-gifs/ss-haohmaru.gif)|Haohmaru|Jōkamachi, Musashi Province, Japan|“Fugudoku”, a Katana|A Samurai that, in the past, was defeated by Jubei because of his youth. While travelling through Japan to improve his technique, he knows the facts that guide him to Amakusa to fight against him.|
 |![](http://www.arcade-fighter.com/images/samurai-shodown-gifs/ss-nakoruru.gif)|Nakoruru|Ainu Moshiri, Kamui Kotan, Japan|Chichi - ushi, her short sword|Priestess Ainu linked to nature, trying to discover what are the causes of disorder in the cycle of nature. She fights with Mamahaha, a hawk.|
 |![](http://www.arcade-fighter.com/images/samurai-shodown-gifs/ss-ukyo.gif)|Ukyo Tachibana|Umasugi Village, Ōmi Province, Japan|“Narcis”, a self-made sword|Affected by tuberculosis, Ukyo's body loses strength progressively. His main goal is to find the most beautiful flower for his lover Kei Odagiri and get her love.|
@@ -43,7 +43,7 @@ Amakusa’s malefic plan consists on using the spiritual energy of “Palenque�
 ### Non-Playable Characters
 
 | Sprites  | Name  | Birthplace  |  Weapon | Information  |
-|---|---|---|---|---|
+|:---:|:---:|:---:|:---:|:---:|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Character%20Sprites/Nakorurussbird.gif)|Mamahaha|Unknown|None|One of Nakoruru's animal companions. Mamahaha is always looking out for Nakoruru. It is Mamahaha who first tells Nakoruru of her father's disappearance|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Character%20Sprites/Poppyss.gif)|Poppy|Unknown|None|Poppy is a dog Galford adopted before he departed for Japan. She grew up during Galford's training and became his constant companion.|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Character%20Sprites/kuroko-fix.gif)|“Kuroko” Sukihiro|Kawachi, Japan|Two flags|Not much is known about him or from where he comes from. He was forced to judge matches as a servant of Amakusa in Samurai Shodown|
@@ -185,7 +185,7 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 **Objects**
 
 |Sprites|Name|Damage|Description|
-|---|---|---|---|
+|:---:|:---:|:---:|:---:|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Objects%20gif/Barril%20Galford.gif)|Barrel|None|Wooden barrel which is interactive; with Slash attack it can be cut. In doing so, there are red apples that fall off.|
 
 **Enemy: Galford D. Weller**
@@ -208,7 +208,7 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 **Objects**
 
 |Sprites|Name|Damage|Description|
-|---|---|---|---|
+|---|:---:|:---:|:---:|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Objects%20gif/Bonfire%20Gen%20An.gif)|Bonefire|None|Lighted bonefires (two on each side). When they are hit by a Slash attack they are destroyed and the fire goes out, leaving smoke from the ashes.|
 
 **Enemy: Gen-An Shiranui**
@@ -266,7 +266,7 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 **Objects**
 
 |Sprites|Name|Damage|Description|
-|---|---|---|---|
+|---|:---:|:---:|:---:|
 ||Bamboo|None|Bamboo tree (one on each side and one at the middle). Interactive, can be cut with Slash attacks.|
 
 **Enemy: Jubei Yagyu**
@@ -315,7 +315,7 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 **Objects**
 
 |Sprites|Name|Damage|Description|
-|---|---|---|---|
+|---|:---:|:---:|:---:|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Objects%20gif/Totem%20Tam%20Tam.gif)|Totem|None|Three-faced totems (two on each side), which are interactive and can be destroyed with Slash attacks.|
 
 **Enemy: Tam Tam**

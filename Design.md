@@ -246,8 +246,8 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
-|||Cyclone Slash|650|1650|
-|||Crescent Moon Slash|1650|2550|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Haohmaru/Cyclone%20Slash/le%20tornado.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Haohmaru/Cyclone%20Slash/Cyclone%20Slash.PNG)|Cyclone Slash|650|1650|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Haohmaru/Crescent%20Moon%20Slash/Moon%20Slash%20Haohmaru.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Haohmaru/Crescent%20Moon%20Slash/Moon%20Slash.PNG)|Crescent Moon Slash|1650|2550|
 
 #### Stage 7 - Gariryu Isle
 ![](https://vignette.wikia.nocookie.net/snk/images/5/52/Ssukyobg.gif/revision/latest?cb=20100721093524)
@@ -258,8 +258,8 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
-|||Snowfall Slash|1750|2000|
-|||Swallaow Swipe|1200|1500|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Ukyo/Snowfall%20Slash/Snowfall-Slash.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Ukyo/Snowfall%20Slash/Snowfall%20Slash.PNG)|Snowfall Slash|1750|2000|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Ukyo/Swallow%20Swipe/Swallow-Swipe.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Ukyo/Swallow%20Swipe/Swallow%20Swipe.PNG)|Swallaow Swipe|1200|1500|
 
 #### Stage 8 - Kochi
 ![](https://vignette.wikia.nocookie.net/snk/images/c/cf/Ssjubeibg.gif/revision/latest?cb=20100721093622)
@@ -276,9 +276,9 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
-|||Sabe Trash|1950|2100|
-|||Geyser Thrust|900|1100|
-|||Tsunami Sabre|200|450|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Jubei/Sabre%20Trash/Sabre-thrash.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Jubei/Sabre%20Trash/Sabre%20Trash.PNG)|Sabre Trash|1950|2100|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Jubei/Geyser%20Thrust/Geyser%20Thrust.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Jubei/Geyser%20Thrust/Geyser%20Thrust.PNG)|Geyser Thrust|900|1100|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Jubei/Tsunami%20Sabre/Tsunami-Sabre.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Jubei/Tsunami%20Sabre/Tsunami%20Sabre.PNG)|Tsunami Sabre|200|450|
 
 #### Stage 9 - Tokyo
 ![](https://vignette.wikia.nocookie.net/snk/images/5/50/Sskyoshirobg.gif/revision/latest?cb=20100721093609)
@@ -289,11 +289,11 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
-|||Jumping Lion|1700|2350|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Kyoshiro/Jumping%20Lion/jumping%20lion.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Kyoshiro/Jumping%20Lion/Jumping%20Lion.PNG)|Jumping Lion|1700|2350|
 |||Kabuki Cruch Dance|1000|1250|
-|||Twirling Flame|1450|1650|
-|||Whirl Win Fan|700|850|
-|||Wheel of Blood Smoke|1200|1400|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Kyoshiro/Twirling%20Flame/Twirling%20flame.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Kyoshiro/Twirling%20Flame/Twirling%20Flame.PNG)|Twirling Flame|1450|1650|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Kyoshiro/Whirl%20Win%20Fan/whirl%20win%20fan.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Kyoshiro/Whirl%20Win%20Fan/Whirl%20Win%20Fan.PNG)|Whirl Win Fan|700|850|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Kyoshiro/Wheel%20of%20Blood%20Smoke/Wheel-of-blood-smoke.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Kyoshiro/Wheel%20of%20Blood%20Smoke/Wheel%20of%20Blood%20Smoke.PNG)|Wheel of Blood Smoke|1200|1400|
 
 #### Stage 10 - Hokkaido
 ![](https://vignette.wikia.nocookie.net/snk/images/0/01/Ssnakorurubg.gif/revision/latest?cb=20100721093555)

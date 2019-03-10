@@ -268,7 +268,7 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 |Sprites|Name|Damage|Description|
 |---|:---:|:---:|:---:|
-||Bamboo|None|Bamboo tree (one on each side and one at the middle). Interactive, can be cut with Slash attacks.|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Objects%20gif/Bamboo%20Jubei.gif)|Bamboo|None|Bamboo tree (one on each side and one at the middle). Interactive, can be cut with Slash attacks.|
 
 **Enemy: Jubei Yagyu**
 
@@ -371,9 +371,9 @@ During the fight, Hyhyiaku, known as the Edo Express Delivery Man, drops random 
 
 |Sprites|Name|Info|
 |---|:---:|:---:|
-||Meat|This item heals you based on the size of the portion.|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Sprites%20Items/POLLETE.gif)|Meat|This item heals you based on the size of the portion.|
 ||Cash Box|Collecting this item grants the player bonus points.|
-||Explosive|Characters inside it's explosion radius will suffer an amount of damage, it can be reduced by blocking in time.|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Sprites%20Items/bomba.gif)|Explosive|Characters inside it's explosion radius will suffer an amount of damage, it can be reduced by blocking in time.|
 
 ### Character Stats
 

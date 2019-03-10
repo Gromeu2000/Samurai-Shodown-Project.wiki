@@ -164,7 +164,7 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
-|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combos(gifs)/Splash%20Fount%20Charlotte.gif)||Splash Fount|650|1200|
+|||Splash Fount|650|1200|
 |||Power Gradiation|250|550|
 
 #### Stage 2 - Texas

@@ -164,12 +164,12 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
-|||Light Attack|||
-|||Medium Attack|||
-|||Strong Attack|||
-|||Light Kick|||
-|||Medium Kick|||
-|||Strong Kick|||
+|||Light Attack|400|500|
+|||Medium Attack|950|1100|
+|||Strong Attack|1400|1650|
+|||Light Kick|450|550|
+|||Medium Kick|700|850|
+|||Strong Kick|800|1000|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Charlotte/Splash%20Fount/Splash%20Fount%20Charlotte.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Charlotte/Splash%20Fount/Splash%20Fount.PNG)|Splash Fount|650|1200|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Charlotte/Power%20Gradation/Power%20Gradation%20Charlotte.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Charlotte/Power%20Gradation/Power%20Gradation.PNG)|Power Gradiation|250|550|
 
@@ -276,12 +276,12 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
-|||Light Attack|||
-|||Medium Attack|||
-|||Strong Attack|||
-|||Light Kick|||
-|||Medium Kick|||
-|||Strong Kick|||
+|||Light Attack|600|800|
+|||Medium Attack|1050|1350|
+|||Strong Attack|1450|2200|
+|||Light Kick|350|450|
+|||Medium Kick|550|950|
+|||Strong Kick|900|1400|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Haohmaru/Cyclone%20Slash/le%20tornado.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Haohmaru/Cyclone%20Slash/Cyclone%20Slash.PNG)|Cyclone Slash|650|1650|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Haohmaru/Crescent%20Moon%20Slash/Moon%20Slash%20Haohmaru.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Haohmaru/Crescent%20Moon%20Slash/Moon%20Slash.PNG)|Crescent Moon Slash|1650|2550|
 

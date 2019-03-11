@@ -182,12 +182,12 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
-|||Light Attack|||
-|||Medium Attack|||
-|||Strong Attack|||
-|||Light Kick|||
-|||Medium Kick|||
-|||Strong Kick|||
+|||Light Attack|800|1200|
+|||Medium Attack|950|1250|
+|||Strong Attack|1200|1800|
+|||Light Kick|550|750|
+|||Medium Kick|750|1050|
+|||Strong Kick|800|1150|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Earthquake/Fat%20Chainsaw/Fat%20Earthquake.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Earthquake/Fat%20Chainsaw/Fat%20Chainsaw.PNG)|Fat Chainsaw|1400|1850|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Earthquake/Fat%20Hound/Fat%20Hound%20Earthqueake.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Earthquake/Fat%20Hound/Fat%20Hound.PNG)|Fat Hound|1050|1400|
 

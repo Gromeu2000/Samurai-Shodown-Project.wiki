@@ -293,12 +293,12 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
-|||Light Attack|||
-|||Medium Attack|||
-|||Strong Attack|||
-|||Light Kick|||
-|||Medium Kick|||
-|||Strong Kick|||
+|||Light Attack|400|650|
+|||Medium Attack|900|1200|
+|||Strong Attack|1750|2000|
+|||Light Kick|350|50|
+|||Medium Kick|400|600|
+|||Strong Kick|1000|1200|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Ukyo/Snowfall%20Slash/Snowfall-Slash.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Ukyo/Snowfall%20Slash/Snowfall%20Slash.PNG)|Snowfall Slash|1750|2000|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Ukyo/Swallow%20Swipe/Swallow-Swipe.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Ukyo/Swallow%20Swipe/Swallow%20Swipe.PNG)|Swallaow Swipe|1200|1500|
 

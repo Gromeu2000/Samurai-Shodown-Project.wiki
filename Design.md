@@ -206,12 +206,12 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
-|||Light Attack|||
-|||Medium Attack|||
-|||Strong Attack|||
-|||Light Kick|||
-|||Medium Kick|||
-|||Strong Kick|||
+|800|1200|Light Attack|||
+|1050|1650|Medium Attack|||
+|1350|1850|Strong Attack|||
+|350|550|Light Kick|||
+|400|650|Medium Kick|||
+|500|700|Strong Kick|||
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Galford/Plasma%20Blade/plasma%20blade.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Galford/Plasma%20Blade/Plasma.PNG)|Plasma Blade|700|950|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Galford/Head%20Strike/Head%20Strike.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Galford/Head%20Strike/Head%20Strike.PNG)|Head Strike|700|1100|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Galford/Ninja%20Teleportation/Galford%20Copies.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Galford/Ninja%20Teleportation/Ninja%20Teleportation.PNG)|Ninja Teleportation|None|None|

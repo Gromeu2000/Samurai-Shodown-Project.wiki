@@ -241,7 +241,7 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 |||Light Kick|||
 |||Medium Kick|||
 |||Strong Kick|||
-|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Gen%20-%20An/Poison%20Cloud%20Puff/ezgif.com-gif-maker.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Gen%20-%20An/Poison%20Cloud%20Puff/Poison%20Cloud%20Puff.PNG)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Gen%20-%20An/Poison%20Cloud%20Puff/Poison%20Cloud%20Puff.PNG)Poison Cloud Puff|1250|1350|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Gen%20-%20An/Poison%20Cloud%20Puff/ezgif.com-gif-maker.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Gen%20-%20An/Poison%20Cloud%20Puff/Poison%20Cloud%20Puff.PNG)|Poison Cloud Puff|1250|1350|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Gen%20-%20An/Slaughterhouse%20Tumble/Slaughter%20Gen%20An.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Gen%20-%20An/Slaughterhouse%20Tumble/Slaughterhouse%20Tumble.PNG)|Slaughterhouse Tumble|1250|1400|
 
 #### Stage 5 - Yamagata

@@ -206,13 +206,13 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
-|800|1200|Light Attack|||
-|1050|1650|Medium Attack|||
-|1350|1850|Strong Attack|||
-|350|550|Light Kick|||
-|400|650|Medium Kick|||
-|500|700|Strong Kick|||
-|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Galford/Plasma%20Blade/plasma%20blade.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Galford/Plasma%20Blade/Plasma.PNG)|Plasma Blade|700|950|
+|||Light Attack|800|1200|
+|||Medium Attack|1050|1650|
+|||Strong Attack|1350|1850|
+|||Light Kick|350|550|
+|||Medium Kick|400|650|
+|||Strong Kick|500|700|
+|![]|(https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Galford/Plasma%20Blade/plasma%20blade.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Galford/Plasma%20Blade/Plasma.PNG)|Plasma Blade|700|950|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Galford/Head%20Strike/Head%20Strike.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Galford/Head%20Strike/Head%20Strike.PNG)|Head Strike|700|1100|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Galford/Ninja%20Teleportation/Galford%20Copies.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Galford/Ninja%20Teleportation/Ninja%20Teleportation.PNG)|Ninja Teleportation|None|None|
 ||![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Galford/Rear%20Replica%20Attack/Rear%20Replica%20Attack.PNG)|Rear Replica Attack|1600|1850|

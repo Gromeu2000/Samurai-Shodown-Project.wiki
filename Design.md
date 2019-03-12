@@ -253,12 +253,12 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
-|||Light Attack|||
-|||Medium Attack|||
-|||Strong Attack|||
-|||Light Kick|||
-|||Medium Kick|||
-|||Strong Kick|||
+|||Light Attack|800|1050|
+|||Medium Attack|1000|1450|
+|||Strong Attack|1450|2000|
+|||Light Kick|350|500|
+|||Medium Kick|550|800|
+|||Strong Kick|750|950|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Hanzo/Flying%20Spikeball/flying%20spikeball.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Hanzo/Flying%20Spikeball/Flying%20Spikeball.PNG)|Flying Spikeball|600|800|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Hanzo/Ninja%20Shrike%20Dash/ninja%20strike%20dash.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Hanzo/Ninja%20Shrike%20Dash/Shrike%20Dash.PNG)|Ninja Shrike Dash|1250|1400|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Hanzo/Ninja%20Exploding%20Dragon/ninja%20exploding%20drgon.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Hanzo/Ninja%20Exploding%20Dragon/Exploding%20Dragon.PNG)|Ninja Exploding Dragon|1200|1450|

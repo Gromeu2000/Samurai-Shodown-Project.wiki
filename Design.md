@@ -145,6 +145,7 @@ Once Gen - An has defeat Amakusa a woman appears into the scene. It is Azami, Ge
 11. [Stage 11](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#stage-11---green-hell)
 12. [Stage 12](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#stage-12---seian)
 13. [Stage 13](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#stage-13---shimbara)
+14. [Collision Layout](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#collision-layout)
 
 During all the game, there are 12 stages before the final boss. In each stage you fight against one of the 12 different playable characters in the game. This process is totally random, the stages don’t follow any order, except the level of difficulty. As you pass the levels, the AI will be smarter and more difficult to beat. Once you have reached to the final boss, there will be 2 more stages against him. So, from here on, there are 14 stages. Anyway, If you play with Kyoshiro, one of the characters, and you defeat the final boss, there is an extra stage. So counting all of these there are a total of 15 stages in the game. The last stage (Kyoshiro's one), is not included here because any fight occurs in it, but it shall be mentioned.
 

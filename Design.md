@@ -411,8 +411,8 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 |||Light Kick|250|400|
 |||Medium Kick|300|500|
 |||Strong Kick|1300|1950|
-|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Wan%20Fu/Conficus%20Thunder%20Bomb/Confucious-thunder-bomb.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Wan%20Fu/Conficus%20Thunder%20Bomb/Conficus%20Thunder%20Bomb.PNG)|Confucious-thunder-bomb.gif)||Conficius Thunder Bomb|1150|1650|
-|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Wan%20Fu/Conficius%20Whirlwing/Confucious-Whirling.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Wan%20Fu/Conficius%20Whirlwing/Conficius%20Whirlwing.PNG)|Confucious-Whirling.gif)||Conficius Whirlwing|1200|1550|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Wan%20Fu/Conficus%20Thunder%20Bomb/Confucious-thunder-bomb.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Wan%20Fu/Conficus%20Thunder%20Bomb/Conficus%20Thunder%20Bomb.PNG)|Conficius Thunder Bomb|1150|1650|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Wan%20Fu/Conficius%20Whirlwing/Confucious-Whirling.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Wan%20Fu/Conficius%20Whirlwing/Conficius%20Whirlwing.PNG)|Conficius Whirlwing|1200|1550|
 
 #### Stage 13 - Shimbara
 ![](https://vignette.wikia.nocookie.net/snk/images/f/f1/Ssamakusa1bg.gif/revision/latest?cb=20100721093453)

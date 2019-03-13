@@ -433,7 +433,7 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 3. [Galford](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#galford)
 4. [Gen-An](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#gen-an)
 5. [Hanzo](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#haohmaru)
-6. [Haohmaru](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#haohmaru)
+6. [Hanzo](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#hanzo)
 7. [Ukyo](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#ukyo)
 8. [Jubei](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#jubei)
 9. [Kyoshiro](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#kyoshiro)

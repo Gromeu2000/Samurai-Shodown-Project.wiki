@@ -317,12 +317,12 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
-|||Light Attack|||
-|||Medium Attack|||
-|||Strong Attack|||
-|||Light Kick|||
-|||Medium Kick|||
-|||Strong Kick|||
+|||Light Attack|600|1050|
+|||Medium Attack|1000|1500|
+|||Strong Attack|1850|3000|
+|||Light Kick|400|750|
+|||Medium Kick|550|950|
+|||Strong Kick|900|1150|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Jubei/Sabre%20Trash/Sabre-thrash.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Jubei/Sabre%20Trash/Sabre%20Trash.PNG)|Sabre Trash|1950|2100|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Jubei/Geyser%20Thrust/Geyser%20Thrust.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Jubei/Geyser%20Thrust/Geyser%20Thrust.PNG)|Geyser Thrust|900|1100|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Jubei/Tsunami%20Sabre/Tsunami-Sabre.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Jubei/Tsunami%20Sabre/Tsunami%20Sabre.PNG)|Tsunami Sabre|200|450|

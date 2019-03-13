@@ -343,7 +343,7 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 |||Medium Kick|||
 |||Strong Kick|||
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Kyoshiro/Jumping%20Lion/jumping%20lion.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Kyoshiro/Jumping%20Lion/Jumping%20Lion.PNG)|Jumping Lion|1700|2350|
-|||Kabuki Cruch Dance|1000|1250|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Kyoshiro/Kabuki%20Crunch%20Dance/ezgif.com-gif-maker.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Kyoshiro/Kabuki%20Crunch%20Dance/Kabuki%20Crunch%20Dance.PNG)|Kabuki Cruch Dance|1000|1250|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Kyoshiro/Twirling%20Flame/Twirling%20flame.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Kyoshiro/Twirling%20Flame/Twirling%20Flame.PNG)|Twirling Flame|1450|1650|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Kyoshiro/Whirl%20Win%20Fan/whirl%20win%20fan.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Kyoshiro/Whirl%20Win%20Fan/Whirl%20Win%20Fan.PNG)|Whirl Win Fan|700|850|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Kyoshiro/Wheel%20of%20Blood%20Smoke/Wheel-of-blood-smoke.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Kyoshiro/Wheel%20of%20Blood%20Smoke/Wheel%20of%20Blood%20Smoke.PNG)|Wheel of Blood Smoke|1200|1400|

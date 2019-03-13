@@ -428,18 +428,18 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Character%20Sprites/amakusa-ss1-stnd.gif)
 
 ### Collision Layout
-1.
-2.
-3.
-4.
-5.
-6.
-7.
-8.
-9.
-10.
-11.
-12.
+1. [Charlotte](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#charlotte)
+2. [Earthquake](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#earthquake)
+3. [Galford](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#galford)
+4. [Gen-An](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#gen-an)
+5. [Hanzo](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#haohmaru)
+6. [Haohmaru](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#haohmaru)
+7. [Ukyo](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#ukyo)
+8. [Jubei](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#jubei)
+9. [Kyoshiro](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#kyoshiro)
+10. [Nakoruru](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#nakoruru)
+11. [Tam Tam](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#tam-tam)
+12. [Wan-Fu](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#wan-fu)
 
 #### Charlotte
 #### Earthquake

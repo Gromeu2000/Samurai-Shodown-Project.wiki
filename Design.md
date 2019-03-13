@@ -236,12 +236,12 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
-|||Light Attack|||
-|||Medium Attack|||
-|||Strong Attack|||
-|||Light Kick|||
-|||Medium Kick|||
-|||Strong Kick|||
+|||Light Attack|550|700|
+|||Medium Attack|700|1250|
+|||Strong Attack|1700|2100|
+|||Light Kick|450|700|
+|||Medium Kick|600|800|
+|||Strong Kick|850|1000|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Gen%20-%20An/Poison%20Cloud%20Puff/ezgif.com-gif-maker.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Gen%20-%20An/Poison%20Cloud%20Puff/Poison%20Cloud%20Puff.PNG)|Poison Cloud Puff|1250|1350|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Gen%20-%20An/Slaughterhouse%20Tumble/Slaughter%20Gen%20An.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Gen%20-%20An/Slaughterhouse%20Tumble/Slaughterhouse%20Tumble.PNG)|Slaughterhouse Tumble|1250|1400|
 
@@ -358,12 +358,12 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
-|||Light Attack|||
-|||Medium Attack|||
-|||Strong Attack|||
-|||Light Kick|||
-|||Medium Kick|||
-|||Strong Kick|||
+|||Light Attack|500|700|
+|||Medium Attack|800|950|
+|||Strong Attack|1150|1400|
+|||Light Kick|450|600|
+|||Medium Kick|700|950|
+|||Strong Kick|900|1200|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Nakoruru/Annu%20Mutsube/Annu%20mutsube.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Nakoruru/Annu%20Mutsube/Annu%20Mutsube.PNG)|Annu Mutsube|1200|1650|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Nakoruru/Amube%20Yotoro/Amube%20Yatoro.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Nakoruru/Amube%20Yotoro/Amube%20Yatoro.PNG)|Amube Yatoro|900|950|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Nakoruru/Mamahaha%20Flight/mamahaha-flight.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Nakoruru/Mamahaha%20Flight/Mamahaha%20Flight.PNG)|Mamahaha Flight|None|None|

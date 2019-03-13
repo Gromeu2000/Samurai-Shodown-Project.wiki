@@ -431,6 +431,7 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 1. [Description](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#description)
 2. [Items](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#items)
 3. [Character Stats](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#character-stats)
+4. 
 
 ### Description
 
@@ -479,6 +480,8 @@ Something that is curious about Samurai Shodown is that there is a POW meter. A 
 |Kyoshiro|7|4|3|3|4|8|3|1|1|6|4|9|10|
 |Earthquake|3|10|3|8|5|3|1|6|2|3|4|8|2|
 |Gen An|5|8|4|3|6|7|5|6|4|5|5|6|5|
+
+### Collision Layout
 
 ## Controls
 

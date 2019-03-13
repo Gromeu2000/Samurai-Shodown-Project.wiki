@@ -336,12 +336,12 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
-|||Light Attack|||
-|||Medium Attack|||
-|||Strong Attack|||
-|||Light Kick|||
-|||Medium Kick|||
-|||Strong Kick|||
+|||Light Attack|400|600|
+|||Medium Attack|900|1750|
+|||Strong Attack|1600|2150|
+|||Light Kick|300|550|
+|||Medium Kick|450|750|
+|||Strong Kick|750|1200|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Kyoshiro/Jumping%20Lion/jumping%20lion.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Kyoshiro/Jumping%20Lion/Jumping%20Lion.PNG)|Jumping Lion|1700|2350|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Kyoshiro/Kabuki%20Crunch%20Dance/ezgif.com-gif-maker.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Kyoshiro/Kabuki%20Crunch%20Dance/Kabuki%20Crunch%20Dance.PNG)|Kabuki Cruch Dance|1000|1250|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Kyoshiro/Twirling%20Flame/Twirling%20flame.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Kyoshiro/Twirling%20Flame/Twirling%20Flame.PNG)|Twirling Flame|1450|1650|

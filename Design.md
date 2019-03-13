@@ -405,12 +405,12 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
-||![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Light%20Attack.PNG)|Light Attack|800|1000|
-||![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Medium%20Attack.PNG)|Medium Attack|900|1050|
-||![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Strong%20Attack.PNG)|Strong Attack|1600|2500|
-||![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Light%20Kick.PNG)|Light Kick|250|400|
-||![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Medium%20Kick.PNG)|Medium Kick|300|500|
-||![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Strong%20Kick.PNG)|Strong Kick|1300|1950|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Wan%20Fu/1.%20Light%20Attack/Light%20Attack.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Light%20Attack.PNG)|Light Attack|800|1000|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Wan%20Fu/2.%20Medium%20Attack/Medium%20Attack.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Medium%20Attack.PNG)|Medium Attack|900|1050|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Wan%20Fu/3.%20Strong%20Attack/Strong%20Attack.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Strong%20Attack.PNG)|Strong Attack|1600|2500|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Wan%20Fu/4.%20Light%20Kick/Light%20Kick.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Light%20Kick.PNG)|Light Kick|250|400|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Wan%20Fu/5.%20Medium%20Kick/Medium%20Kick.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Medium%20Kick.PNG)|Medium Kick|300|500|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Wan%20Fu/6.%20Strong%20Kick/Strong%20Kick.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Strong%20Kick.PNG)|Strong Kick|1300|1950|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Wan%20Fu/Conficus%20Thunder%20Bomb/Confucious-thunder-bomb.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Wan%20Fu/Conficus%20Thunder%20Bomb/Conficus%20Thunder%20Bomb.PNG)|Conficius Thunder Bomb|1150|1650|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Wan%20Fu/Conficius%20Whirlwing/Confucious-Whirling.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Wan%20Fu/Conficius%20Whirlwing/Conficius%20Whirlwing.PNG)|Conficius Whirlwing|1200|1550|
 

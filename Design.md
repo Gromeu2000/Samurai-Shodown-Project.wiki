@@ -385,12 +385,12 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
-|||Light Attack|||
-|||Medium Attack|||
-|||Strong Attack|||
-|||Light Kick|||
-|||Medium Kick|||
-|||Strong Kick|||
+|||Light Attack|400|500|
+|||Medium Attack|900|1050|
+|||Strong Attack|1400|1850|
+|||Light Kick|500|700|
+|||Medium Kick|850|950|
+|||Strong Kick|1000|1350|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Tam%20Tam/Moora%20Gaboora/mora%20gabora.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Tam%20Tam/Moora%20Gaboora/Moora%20Gaboora.PNG)|Moora Gaboora|500|850|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Tam%20Tam/Paguna%20Paguna/PagunaPaguna.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Tam%20Tam/Paguna%20Paguna/Paguna%20Paguna.PNG)|Paguna Paguna|500|700|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Tam%20Tam/Ahoh%20Gaboor/ahow-gaboor.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Tam%20Tam/Ahoh%20Gaboor/Ahoh%20Gaboor.PNG)|Ahoh Gaboor|1450|2250|

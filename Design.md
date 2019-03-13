@@ -207,12 +207,12 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
-||![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Light%20Attack.PNG)|Light Attack|800|1200|
-||![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Medium%20Attack.PNG)|Medium Attack|1050|1650|
-||![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Strong%20Attack.PNG)|Strong Attack|1350|1850|
-||![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Light%20Kick.PNG)|Light Kick|350|550|
-||![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Medium%20Kick.PNG)|Medium Kick|400|650|
-||![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Strong%20Kick.PNG)|Strong Kick|500|700|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Galford/1.%20Light%20Attack/Light%20Attack.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Light%20Attack.PNG)|Light Attack|800|1200|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Galford/2.%20Medium%20Attack/Medium%20Attack.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Medium%20Attack.PNG)|Medium Attack|1050|1650|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Galford/3.%20Strong%20Attack/Strong%20Attack.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Strong%20Attack.PNG)|Strong Attack|1350|1850|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Galford/4.%20Light%20Kick/Light%20Kick.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Light%20Kick.PNG)|Light Kick|350|550|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Galford/5.%20Medium%20Kick/Medium%20Kick.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Medium%20Kick.PNG)|Medium Kick|400|650|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Galford/6.%20Strong%20Kick/Strong%20Kick.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Strong%20Kick.PNG)|Strong Kick|500|700|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Galford/Plasma%20Blade/plasma%20blade.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Galford/Plasma%20Blade/Plasma.PNG)|Plasma Blade|700|950|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Galford/Head%20Strike/Head%20Strike.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Galford/Head%20Strike/Head%20Strike.PNG)|Head Strike|700|1100|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Galford/Ninja%20Teleportation/Galford%20Copies.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Galford/Ninja%20Teleportation/Ninja%20Teleportation.PNG)|Ninja Teleportation|None|None|
@@ -236,12 +236,12 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
-||![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Light%20Attack.PNG)|Light Attack|550|700|
-||![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Medium%20Attack.PNG)|Medium Attack|700|1250|
-||![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Strong%20Attack.PNG)|Strong Attack|1700|2100|
-||![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Light%20Kick.PNG)|Light Kick|450|700|
-||![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Medium%20Kick.PNG)|Medium Kick|600|800|
-||![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Strong%20Kick.PNG)|Strong Kick|850|1000|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Gen%20-%20An/1.%20Light%20Attack/Light%20Attack.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Light%20Attack.PNG)|Light Attack|550|700|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Gen%20-%20An/2.%20Medium%20Attack/Medium%20Attack.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Medium%20Attack.PNG)|Medium Attack|700|1250|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Gen%20-%20An/3.%20Strong%20Attack/Strong%20Attack.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Strong%20Attack.PNG)|Strong Attack|1700|2100|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Gen%20-%20An/4.%20Light%20Kick/Ligth%20Kick.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Light%20Kick.PNG)|Light Kick|450|700|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Gen%20-%20An/5.%20Medium%20Kick/Medium%20Kick.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Medium%20Kick.PNG)|Medium Kick|600|800|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Gen%20-%20An/6.%20Strong%20Kick/Strong%20Kick.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Strong%20Kick.PNG)|Strong Kick|850|1000|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Gen%20-%20An/Poison%20Cloud%20Puff/ezgif.com-gif-maker.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Gen%20-%20An/Poison%20Cloud%20Puff/Poison%20Cloud%20Puff.PNG)|Poison Cloud Puff|1250|1350|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Gen%20-%20An/Slaughterhouse%20Tumble/Slaughter%20Gen%20An.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Gen%20-%20An/Slaughterhouse%20Tumble/Slaughterhouse%20Tumble.PNG)|Slaughterhouse Tumble|1250|1400|
 

@@ -254,12 +254,12 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 
 |Sprites|Movements|Combo|Min Damage|Max damage|
 |---|:---:|:---:|:---:|:---:|
-||![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Light%20Attack.PNG)|Light Attack|800|1050|
-||![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Medium%20Attack.PNG)|Medium Attack|1000|1450|
-||![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Strong%20Attack.PNG)|Strong Attack|1450|2000|
-||![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Light%20Kick.PNG)|Light Kick|350|500|
-||![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Medium%20Kick.PNG)|Medium Kick|550|800|
-||![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Strong%20Kick.PNG)|Strong Kick|750|950|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Hanzo/1.%20Light%20Attack/Light%20Attack.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Light%20Attack.PNG)|Light Attack|800|1050|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Hanzo/2.%20Medium%20Attack/Medium%20Attack.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Medium%20Attack.PNG)|Medium Attack|1000|1450|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Hanzo/3.%20Strong%20Attack/Strong%20Attack.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Strong%20Attack.PNG)|Strong Attack|1450|2000|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Hanzo/4.%20Light%20Kick/Light%20Kick.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Light%20Kick.PNG)|Light Kick|350|500|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Hanzo/5.%20Medium%20Kick/Medium%20Kick.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Medium%20Kick.PNG)|Medium Kick|550|800|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Hanzo/6.%20Strong%20Kick/Strong%20Kick.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Strong%20Kick.PNG)|Strong Kick|750|950|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Hanzo/Flying%20Spikeball/flying%20spikeball.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Hanzo/Flying%20Spikeball/Flying%20Spikeball.PNG)|Flying Spikeball|600|800|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Hanzo/Ninja%20Shrike%20Dash/ninja%20strike%20dash.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Hanzo/Ninja%20Shrike%20Dash/Shrike%20Dash.PNG)|Ninja Shrike Dash|1250|1400|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Hanzo/Ninja%20Exploding%20Dragon/ninja%20exploding%20drgon.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Hanzo/Ninja%20Exploding%20Dragon/Exploding%20Dragon.PNG)|Ninja Exploding Dragon|1200|1450|

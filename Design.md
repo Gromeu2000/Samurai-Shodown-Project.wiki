@@ -428,6 +428,31 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Character%20Sprites/amakusa-ss1-stnd.gif)
 
 ### Collision Layout
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+
+#### Charlotte
+#### Earthquake
+#### Galford
+#### Gen-An
+#### Hanzo
+#### Haohmaru
+#### Ukyo
+#### Jubei
+#### Kyoshiro
+#### Nakoruru
+#### Tam Tam
+#### Wan-fu
 
 ## Gameplay
 

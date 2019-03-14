@@ -173,7 +173,7 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Charlotte/6.%20Strong%20Kick/Strong%20Kick.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Strong%20Kick.PNG)|Strong Kick|800|1000|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Charlotte/Splash%20Fount/Splash%20Fount%20Charlotte.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Charlotte/Splash%20Fount/Splash%20Fount.PNG)|Splash Fount|650|1200|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Charlotte/Power%20Gradation/Power%20Gradation%20Charlotte.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Charlotte/Power%20Gradation/Power%20Gradation.PNG)|Power Gradiation|250|550|
-||||1200|1550|
+|||Lance de Lion|1200|1550|
 
 #### Stage 2 - Texas
 ![](https://vignette.wikia.nocookie.net/snk/images/b/b8/Ssearthquakebg.gif/revision/latest?cb=20100721093805)
@@ -192,8 +192,8 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Earthquake/6.%20Strong%20Kick/Strong%20Kick.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Strong%20Kick.PNG)|Strong Kick|800|1150|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Earthquake/Fat%20Chainsaw/Fat%20Earthquake.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Earthquake/Fat%20Chainsaw/Fat%20Chainsaw.PNG)|Fat Chainsaw|1400|1850|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Earthquake/Fat%20Hound/Fat%20Hound%20Earthqueake.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Earthquake/Fat%20Hound/Fat%20Hound.PNG)|Fat Hound|1050|1400|
-||||||
-||||||
+|||Death Throw|1200|1450|
+|||SkunkBurst|1750|2150|
 
 #### Stage 3 - San Francisco
 ![](https://vignette.wikia.nocookie.net/snk/images/2/24/Ssgalfordbg.gif/revision/latest?cb=20100721093744)
@@ -223,9 +223,9 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Galford/Head%20Replica%20Attack/head%20replica%20attack.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Galford/Head%20Replica%20Attack/Head%20Replica%20Attack.PNG)|Head Reaplica Attack|1400|1500|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Galford/Machine%20Gun%20Dog/Machine-gun-dog.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Galford/Machine%20Gun%20Dog/Machine%20Gun%20Dog.PNG)|Machine Gun Dog|1600|1650|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Galford/Diving%20Dog/Diving%20dog.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Galford/Diving%20Dog/Diving%20Dog.PNG)|Diving Dog|1650|1800|
-||||1200|1450|
-||||1550|1850|
-||||850|1050|
+|||Rolling Drop|1200|1450|
+|||Executioner Slash|1550|1850|
+|||Stardust Drop|850|1050|
 
 #### Stage 4 - Onigami Isle
 ![](https://vignette.wikia.nocookie.net/snk/images/a/a4/Ssgenanbg.gif/revision/latest?cb=20100721093718)
@@ -250,8 +250,8 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Gen%20-%20An/6.%20Strong%20Kick/Strong%20Kick.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Strong%20Kick.PNG)|Strong Kick|850|1000|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Gen%20-%20An/Poison%20Cloud%20Puff/ezgif.com-gif-maker.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Gen%20-%20An/Poison%20Cloud%20Puff/Poison%20Cloud%20Puff.PNG)|Poison Cloud Puff|1250|1350|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Gen%20-%20An/Slaughterhouse%20Tumble/Slaughter%20Gen%20An.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Gen%20-%20An/Slaughterhouse%20Tumble/Slaughterhouse%20Tumble.PNG)|Slaughterhouse Tumble|1250|1400|
-||||1200|1500|
-||||650|900|
+|||Gen-An Deadly Claw|1200|1500|
+|||Knee Kick|650|900|
 
 #### Stage 5 - Yamagata
 ![](https://vignette.wikia.nocookie.net/snk/images/b/b3/Sshanzobg.gif/revision/latest?cb=20100721093702)
@@ -274,9 +274,9 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 |||Ninja Shadow Replicates|None|None|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Hanzo/Gashing%20Ninja%20Cicada%20Larva/Gashing%20Cicada%20ninja.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Hanzo/Gashing%20Ninja%20Cicada%20Larva/Gashing%20Cicada%20Larva.PNG)|Gashing Ninja Cicada Larva|1400|1600|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Hanzo/Falling%20Ninja%20Cicada%20Larva/falling%20ninja%20cicada%20larva.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Hanzo/Falling%20Ninja%20Cicada%20Larva/Fallin%20Cicada%20Larva.PNG)|Falling Ninja Cicada Larva|None|None|
-||||900|1200|
-||||1400|1650|
-||||850|1150|
+|||Sky Willing Throw|900|1200|
+|||Head Throw Slash|1400|1650|
+|||Rolling Aerial Attack|850|1150|
 
 #### Stage 6 - Gariryu Isle
 ![](https://vignette.wikia.nocookie.net/snk/images/3/37/Sshaohmarubg.gif/revision/latest?cb=20100721093648)
@@ -295,8 +295,8 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Haohmaru/6.%20Strong%20Kick/Strong%20Kick.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Strong%20Kick.PNG)|Strong Kick|900|1400|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Haohmaru/Cyclone%20Slash/le%20tornado.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Haohmaru/Cyclone%20Slash/Cyclone%20Slash.PNG)|Cyclone Slash|650|1650|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Haohmaru/Crescent%20Moon%20Slash/Moon%20Slash%20Haohmaru.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Haohmaru/Crescent%20Moon%20Slash/Moon%20Slash.PNG)|Crescent Moon Slash|1650|2550|
-||||1000|1350|
-||||1650|1900|
+|||Side Throw|1000|1350|
+|||Vacuum Overhead Throw|1650|1900|
 
 #### Stage 7 - Gariryu Isle
 ![](https://vignette.wikia.nocookie.net/snk/images/5/52/Ssukyobg.gif/revision/latest?cb=20100721093524)
@@ -315,9 +315,9 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Ukyo/6.%20Strong%20Kick/Strong%20Kick.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Strong%20Kick.PNG)|Strong Kick|1000|1200|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Ukyo/Snowfall%20Slash/Snowfall-Slash.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Ukyo/Snowfall%20Slash/Snowfall%20Slash.PNG)|Snowfall Slash|1750|2000|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Ukyo/Swallow%20Swipe/Swallow-Swipe.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Ukyo/Swallow%20Swipe/Swallow%20Swipe.PNG)|Swallaow Swipe|1200|1500|
-||||1200|1450|
-||||1650|1950|
-||||1550|1850|
+|||Destroy Slash|1200|1450|
+|||Sky Drop Throw Slash|1650|1950|
+|||Fall Reprobacy|1550|1850|
 
 #### Stage 8 - Kochi
 ![](https://vignette.wikia.nocookie.net/snk/images/c/cf/Ssjubeibg.gif/revision/latest?cb=20100721093622)
@@ -343,8 +343,8 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Jubei/Sabre%20Trash/Sabre-thrash.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Jubei/Sabre%20Trash/Sabre%20Trash.PNG)|Sabre Trash|1950|2100|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Jubei/Geyser%20Thrust/Geyser%20Thrust.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Jubei/Geyser%20Thrust/Geyser%20Thrust.PNG)|Geyser Thrust|900|1100|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Jubei/Tsunami%20Sabre/Tsunami-Sabre.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Jubei/Tsunami%20Sabre/Tsunami%20Sabre.PNG)|Tsunami Sabre|200|450|
-||||850|1000|
-||||700|950|
+|||Shoulder Throw|850|1000|
+|||Pinwheel Throw|700|950|
 
 #### Stage 9 - Tokyo
 ![](https://vignette.wikia.nocookie.net/snk/images/5/50/Sskyoshirobg.gif/revision/latest?cb=20100721093609)
@@ -366,9 +366,9 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Kyoshiro/Twirling%20Flame/Twirling%20flame.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Kyoshiro/Twirling%20Flame/Twirling%20Flame.PNG)|Twirling Flame|1450|1650|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Kyoshiro/Whirl%20Win%20Fan/whirl%20win%20fan.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Kyoshiro/Whirl%20Win%20Fan/Whirl%20Win%20Fan.PNG)|Whirl Win Fan|700|850|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Kyoshiro/Wheel%20of%20Blood%20Smoke/Wheel-of-blood-smoke.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Kyoshiro/Wheel%20of%20Blood%20Smoke/Wheel%20of%20Blood%20Smoke.PNG)|Wheel of Blood Smoke|1200|1400|
-||||1200|1450|
-||||1100|1350|
-||||1050|1300|
+|||Lance Throw Fandango|1200|1450|
+|||Whiling Throw|1100|1350|
+|||Hair Strangle Fandango|1050|1300|
 
 #### Stage 10 - Hokkaido
 ![](https://vignette.wikia.nocookie.net/snk/images/0/01/Ssnakorurubg.gif/revision/latest?cb=20100721093555)
@@ -390,9 +390,9 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Nakoruru/Mamahaha%20Flight/mamahaha-flight.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Nakoruru/Mamahaha%20Flight/Mamahaha%20Flight.PNG)|Mamahaha Flight|None|None|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Nakoruru/Kamui%20Mutsube/Kamui%20%20Mutsube%20Nakoruru.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Nakoruru/Kamui%20Mutsube/Kamui%20Mutsube.PNG)|Kamui Mutsube|1400|1950|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Nakoruru/Yatoru%20Poku/Yotaro-Poku-photoshop.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Nakoruru/Yatoru%20Poku/Yatoru%20Poku.PNG)|Yatoru Poku|1200|1350|
-||||1450|1800|
-||||1150|1450|
-||||1200|1500|
+|||Cut Sky Throw|1450|1800|
+|||Whiling Breast Blade|1150|1450|
+|||Triple Kick|1200|1500|
 
 #### Stage 11 - Green Hell
 ![](https://vignette.wikia.nocookie.net/snk/images/4/4d/Sstamtambg.gif/revision/latest?cb=20100721093540)
@@ -419,8 +419,8 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Tam%20Tam/Paguna%20Paguna/PagunaPaguna.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Tam%20Tam/Paguna%20Paguna/Paguna%20Paguna.PNG)|Paguna Paguna|500|700|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Tam%20Tam/Ahoh%20Gaboor/ahow-gaboor.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Tam%20Tam/Ahoh%20Gaboor/Ahoh%20Gaboor.PNG)|Ahoh Gaboor|1450|2250|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Tam%20Tam/Paguna%20Dios/Paguna-Dios.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Tam%20Tam/Paguna%20Dios/Paguna%20Dios.PNG)|Paguna Dios|1750|1900|
-||||700|950|
-||||500|850|
+|||Multa Kaput Inclusio|700|950|
+|||Multa Gradius Inclusio|500|850|
 
 #### Stage 12 - Seian
 ![](https://vignette.wikia.nocookie.net/snk/images/a/ae/Sswanfubg.gif/revision/latest?cb=20100721093509)
@@ -439,9 +439,9 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Wan%20Fu/6.%20Strong%20Kick/Strong%20Kick.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Basic%20Attacks%20Sprites/Strong%20Kick.PNG)|Strong Kick|1300|1950|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Wan%20Fu/Conficus%20Thunder%20Bomb/Confucious-thunder-bomb.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Wan%20Fu/Conficus%20Thunder%20Bomb/Conficus%20Thunder%20Bomb.PNG)|Conficius Thunder Bomb|1150|1650|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Wan%20Fu/Conficius%20Whirlwing/Confucious-Whirling.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Wan%20Fu/Conficius%20Whirlwing/Conficius%20Whirlwing.PNG)|Conficius Whirlwing|1200|1550|
-||||1250|1450|
-||||1450|1950|
-||||1200|1650|
+|||Heavy Slash|1250|1450|
+|||Swordplay Blade|1450|1950|
+|||Tail Crusher|1200|1650|
 
 #### Stage 13 - Shimbara
 ![](https://vignette.wikia.nocookie.net/snk/images/f/f1/Ssamakusa1bg.gif/revision/latest?cb=20100721093453)

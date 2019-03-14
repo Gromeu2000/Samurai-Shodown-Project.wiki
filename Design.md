@@ -193,7 +193,7 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Earthquake/Fat%20Chainsaw/Fat%20Earthquake.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Earthquake/Fat%20Chainsaw/Fat%20Chainsaw.PNG)|Fat Chainsaw|1400|1850|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Earthquake/Fat%20Hound/Fat%20Hound%20Earthqueake.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Earthquake/Fat%20Hound/Fat%20Hound.PNG)|Fat Hound|1050|1400|
 ||![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Holds%20Sprites/Earthquake/Death%20Throw/Death%20Throw.PNG)|Death Throw|1200|1450|
-||![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Holds%20Sprites/Earthquake/Skunk%20Burst/Skunk%20Burst.PNG)|SkunkBurst|1750|2150|
+||![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Holds%20Sprites/Earthquake/Skunk%20Burst/Skunk%20Burst.PNG)|Skunk Burst|1750|2150|
 
 #### Stage 3 - San Francisco
 ![](https://vignette.wikia.nocookie.net/snk/images/2/24/Ssgalfordbg.gif/revision/latest?cb=20100721093744)

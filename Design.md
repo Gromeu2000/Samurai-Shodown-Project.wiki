@@ -392,7 +392,7 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Nakoruru/Yatoru%20Poku/Yotaro-Poku-photoshop.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Nakoruru/Yatoru%20Poku/Yatoru%20Poku.PNG)|Yatoru Poku|1200|1350|
 ||![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Holds%20Sprites/Nakoruru/Cut%20Sky%20Throw/Cut%20Sky%20Throw.PNG)|Cut Sky Throw|1450|1800|
 ||![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Holds%20Sprites/Nakoruru/Whiling%20Breast%20Blade/Whiling%20Breast%20Blade.PNG)|Whiling Breast Blade|1150|1450|
-||![](https://github.com/albertec1/Samurai-Shodown-Project/tree/master/Design/Holds%20Sprites/Nakoruru/Triple%20Kick)|Triple Kick|1200|1500|
+||![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Holds%20Sprites/Nakoruru/Triple%20Kick/Triple%20Kick.PNG)|Triple Kick|1200|1500|
 
 #### Stage 11 - Green Hell
 ![](https://vignette.wikia.nocookie.net/snk/images/4/4d/Sstamtambg.gif/revision/latest?cb=20100721093540)
@@ -441,7 +441,7 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Wan%20Fu/Conficius%20Whirlwing/Confucious-Whirling.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Wan%20Fu/Conficius%20Whirlwing/Conficius%20Whirlwing.PNG)|Conficius Whirlwing|1200|1550|
 ||![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Holds%20Sprites/Wan-Fu/Heavy%20Slash/Heavy%20Slash.PNG)|Heavy Slash|1250|1450|
 ||![](https://github.com/albertec1/Samurai-Shodown-Project/tree/master/Design/Holds%20Sprites/Wan-Fu/Swordplay%20Blade)|Swordplay Blade|1450|1950|
-||![](https://github.com/albertec1/Samurai-Shodown-Project/tree/master/Design/Holds%20Sprites/Wan-Fu/Tail%20Crusher)|Tail Crusher|1200|1650|
+||![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Holds%20Sprites/Wan-Fu/Tail%20Crusher/Tail%20Crusher.PNG)|Tail Crusher|1200|1650|
 
 #### Stage 13 - Shimbara
 ![](https://vignette.wikia.nocookie.net/snk/images/f/f1/Ssamakusa1bg.gif/revision/latest?cb=20100721093453)

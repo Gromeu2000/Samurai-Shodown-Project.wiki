@@ -440,7 +440,7 @@ During all the game, there are 12 stages before the final boss. In each stage yo
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Wan%20Fu/Conficus%20Thunder%20Bomb/Confucious-thunder-bomb.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Wan%20Fu/Conficus%20Thunder%20Bomb/Conficus%20Thunder%20Bomb.PNG)|Conficius Thunder Bomb|1150|1650|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Wan%20Fu/Conficius%20Whirlwing/Confucious-Whirling.gif)|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Combo%20Sprites/Wan%20Fu/Conficius%20Whirlwing/Conficius%20Whirlwing.PNG)|Conficius Whirlwing|1200|1550|
 ||![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Holds%20Sprites/Wan-Fu/Heavy%20Slash/Heavy%20Slash.PNG)|Heavy Slash|1250|1450|
-||![](https://github.com/albertec1/Samurai-Shodown-Project/tree/master/Design/Holds%20Sprites/Wan-Fu/Swordplay%20Blade)|Swordplay Blade|1450|1950|
+||![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Holds%20Sprites/Wan-Fu/Swordplay%20Blade/Swordplay%20Blade.PNG)|Swordplay Blade|1450|1950|
 ||![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Holds%20Sprites/Wan-Fu/Tail%20Crusher/Tail%20Crusher.PNG)|Tail Crusher|1200|1650|
 
 #### Stage 13 - Shimbara

@@ -2,7 +2,7 @@
 * [Game workflow](https://github.com/albertec1/Samurai-Shodown-Project/wiki/UI#game-workflow)
 * [HUD Analysis](https://github.com/albertec1/Samurai-Shodown-Project/wiki/UI#hud-analysis)
 # Game workflow
-
+f
 ## Start and main menu
 When the player enters to the game, the first screen that can see is the Neo-Geo’s title which is the console used to play this game.
 

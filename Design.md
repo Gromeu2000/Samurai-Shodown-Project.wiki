@@ -1,7 +1,5 @@
 # Design
 
-Anotnio
-
 1. [Narrative Structure](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#narrative-structure)
 2. [Level & Character Analysis](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#level--characters-analysis)
 3. [Gameplay](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Design#gameplay)

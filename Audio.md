@@ -1,6 +1,6 @@
 # Page content
 * [Game music](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Audio#game-music)
-
+* [FX](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Audio/_edit#fx)
 # Game music
 |Level|Music|Image when music is played|
 |---|---|---|
@@ -25,3 +25,5 @@
 | After battle  | [Masaru Battle Win Demo](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/Soundtrack/afterbattle.ogg)  | ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/Images/afterbattle.png)  |
 | Another play request continue  |[Another Play Request Continue](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/Soundtrack/anotherplayrequest.ogg)   | ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/Images/anotherplayrequestcontinue.png)  |
 | Game over  | [End Of Performance Game Over](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/Soundtrack/gameover.ogg)  | ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/Images/gameover.png)  |
+
+# FX

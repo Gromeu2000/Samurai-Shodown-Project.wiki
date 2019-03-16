@@ -27,3 +27,42 @@
 | Game over  | [End Of Performance Game Over](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/Soundtrack/gameover.ogg)  | ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/Images/gameover.png)  |
 
 # FX
+## Characters
+### Charlotte
+* [Introduction (by Kuroko)](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Charlotte/CL_intro.wav)
+* [Hit 1](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Charlotte/CL_hit_01.wav)
+* [Hit 2](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Charlotte/CL_hit_02.wav)
+* [Hit 3](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Charlotte/CL_hit_03.wav)
+* [Hit 4](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Charlotte/CL_hit_04.wav)
+* [When Charlotte is hitted 1](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Charlotte/CL_get_hitted_01.wav)
+* [When Charlotte is hitted 2](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Charlotte/CL_get_hitted_02.wav)
+* [When Charlotte is hitted 3](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Charlotte/CL_get_hitted_03.wav)
+* [When Charlotte is hitted 4](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Charlotte/CL_get_hitted_04.wav)
+* [When Charlotte is hitted 5](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Charlotte/CL_get_hitted_05.wav)
+* [When Charlotte is hitted 6](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Charlotte/CL_get_hitted_06.wav)
+* [Power Gradiation](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Charlotte/CL_power_gradiation.wav)
+* [Splash Fount](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Charlotte/CL_splash_fount.wav)
+* [1st round win](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Charlotte/CL_win_1_round.wav)
+* [2nd round win](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Charlotte/CL_win_2_round.wav)
+* [When Charlotte dies (KO)](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Charlotte/CL_ko.wav)
+### Earthquake
+
+### Galford
+
+### Gen An
+
+### Hanzo
+
+### Haohmaru
+
+### Ukyo
+
+### Jubei
+
+### Kyoshiro
+
+### Nakoruru
+
+### Tam Tam
+
+### Wan-Fu

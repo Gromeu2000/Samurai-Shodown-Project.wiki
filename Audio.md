@@ -1,6 +1,8 @@
 # Page content
 * [Game music](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Audio#game-music)
 * [FX](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Audio#fx)
+  * [Characters](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Audio#characters)
+    * [Charlotte](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Audio#charlotte)
 
 # Game music
 |Level|Music|Image when music is played|

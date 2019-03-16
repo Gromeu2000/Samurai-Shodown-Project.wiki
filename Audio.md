@@ -29,7 +29,7 @@
 
 # FX
 ## Characters
-### Charlotte
+### **Charlotte**
 * [Introduction (by Kuroko)](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Charlotte/CL_intro.wav)
 #### Hits
 * [Hit 1](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Charlotte/CL_hit_01.wav)
@@ -50,10 +50,39 @@
 * [1st round win](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Charlotte/CL_win_1_round.wav)
 * [2nd round win](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Charlotte/CL_win_2_round.wav)
 * [When Charlotte dies (KO)](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Charlotte/CL_ko.wav)
+
 ### Earthquake
-* 
+* [Introduction (by Kuroko)](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Earthquake/EQ_intro.wav)
+#### Hits
+* [Hit 1](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Earthquake/EQ_hit_01.wav)
+#### When Earthquake is hitted
+* [Hitted 1](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Earthquake/EQ_get_hitted_01.wav)
+* [Hitted 2](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Earthquake/EQ_get_hitted_02.wav)
+* [Hitted 3](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Earthquake/EQ_get_hitted_03.wav)
+* [Hitted 4](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Earthquake/EQ_get_hitted_04.wav)
+* [Hitted 5](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Earthquake/EQ_get_hitted_05.wav)
+* [Hitted 6](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Earthquake/EQ_get_hitted_06.wav)
+* [Hitted 7](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Earthquake/EQ_get_hitted_07.wav)
+#### Round won/lost
+* [1st round win](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Earthquake/EQ_win_1_round.wav)
+* [2nd round win](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Earthquake/EQ_win_2_round.wav)
+* [When Earthquake dies (KO)](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Earthquake/EQ_ko.wav)
 
 ### Galford
+* [Introduction (by Kuroko)](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Galford/GF_intro.wav)
+#### Hits
+* [Hit 1](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Galford/GF_hit_01.wav)
+* [Hit 2](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Galford/GF_hit_02.wav)
+#### When Galford is hitted
+* [Hitted 1](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Galford/GF_get_hitted_01.wav)
+* [Hitted 2](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Galford/GF_get_hitted_02.wav)
+* [Hitted 3](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Galford/GF_get_hitted_03.wav)
+* [Hitted 4](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Galford/GF_get_hitted_04.wav)
+* [Hitted 5](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Galford/GF_get_hitted_05.wav)
+* [Hitted 6](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Galford/GF_get_hitted_06.wav)
+#### Combos
+* [Diving Dog & Rush Dog](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Galford/GF_diving_dog___rush_dog.wav)
+* [Head Replica Attack](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Galford/GF_head_replica_attack.wav)
 
 ### Gen An
 

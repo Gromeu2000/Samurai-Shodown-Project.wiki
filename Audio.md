@@ -46,11 +46,12 @@
 #### Combos
 * [Power Gradiation](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Charlotte/CL_power_gradiation.wav)
 * [Splash Fount](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Charlotte/CL_splash_fount.wav)
-#### Round winned/lost
+#### Round won/lost
 * [1st round win](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Charlotte/CL_win_1_round.wav)
 * [2nd round win](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Charlotte/CL_win_2_round.wav)
 * [When Charlotte dies (KO)](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Charlotte/CL_ko.wav)
 ### Earthquake
+* 
 
 ### Galford
 

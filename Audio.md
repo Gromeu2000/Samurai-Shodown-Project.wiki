@@ -3,6 +3,17 @@
 * [FX](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Audio#fx)
   * [Characters](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Audio#characters)
     * [Charlotte](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Audio#charlotte)
+    * [Earthquake](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Audio#earthquake)
+    * [Galford](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Audio#galford)
+    * [Gen An](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Audio#gen-an)
+    * [Hanzo](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Audio#hanzo)
+    * [Haohmaru](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Audio#haohmaru)
+    * [Ukyo](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Audio#ukyo)
+    * [Jubei](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Audio#jubei)
+    * [Kyoshiro](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Audio#kyoshiro)
+    * [Nakoruru](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Audio#nakoruru)
+    * [Tam Tam](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Audio#tam-tam)
+    * [Wan-Fu](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Audio#wan-fu)
 
 # Game music
 |Level|Music|Image when music is played|

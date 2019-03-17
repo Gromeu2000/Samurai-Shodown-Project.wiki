@@ -93,7 +93,7 @@ Click [here](https://github.com/albertec1/Samurai-Shodown-Project/tree/master/Ar
 
 ### Kyoshiro
 
-Click here to see Kypshiro's spritesheet.
+Click [here](https://github.com/albertec1/Samurai-Shodown-Project/tree/master/Art/Spritesheets/Character%20Spritesheets/Kyoshiro) to see Kypshiro's spritesheet.
 
 ### Nakoruru
 

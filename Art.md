@@ -65,7 +65,7 @@ The following concept arts belong to the Samurai Shodown’s handbook, to ensure
 
 ### Charlotte
 
-Click here to see Charlotte's spritesheet.
+Click [here](https://github.com/albertec1/Samurai-Shodown-Project/tree/master/Art/Spritesheets/Character%20Spritesheets/Charlotte) to see Charlotte's spritesheet.
 
 ### Earthquake
 

@@ -21,10 +21,14 @@ After that screen, the player sees the Samurai Shodown main title where the play
 ### Samurai shodown's title
 ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/Images/title.png)
 
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/UI/Videos/intro.gif)
+
 When the player inserts the credit and starts the game, it appears a screen which is a little tutorial to know the buttons that are used to fight and how to use them.
 
 ### Tutorial buttons
 ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/Images/tutorial.png)
+
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/UI/Videos/tutorial.gif)
 
 # In game screens
 
@@ -37,6 +41,8 @@ Before the battle starts, there is a screen with a dialogue between the two char
 
 ### Before battle starts
 ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/Images/beforebattlestarts1.png)
+
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/UI/Videos/beforebattle.gif)
 
 ## Different stages
 
@@ -88,6 +94,8 @@ When the battle has finished, it appears the score of the player and later it ap
 ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/Images/highscore.png)
 
 ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/Images/afterbattle.png)
+
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/UI/Videos/afterbattle.gif)
 
 ## Back to the main menu
 

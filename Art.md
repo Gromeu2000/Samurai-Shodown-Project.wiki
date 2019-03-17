@@ -2,6 +2,7 @@
 * [Mood analysis and concept art](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Art#mood-analysis-and-concept-art)
    * [Mood analysis](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Art#mood-analysis)
    * [Concept art](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Art#concept-art)
+* [Spritesheets](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Art#spritesheets)
 * [Level art](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Art#level-art)
    * [Stage 1- Versailles](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Art#stage-1--versailles)
    * [Stage 2- Texas](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Art#stage-2--texas)

@@ -240,5 +240,33 @@
    * [When Nakoruru dies (KO)](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Nakoruru/NR_ko.wav)
 
 ### Tam Tam
+* [Introduction (by Kuroko)](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Tam%20Tam/TT_intro.wav)
+* When Tam Tam is hitted
+   * [Hitted 1](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Tam%20Tam/TT_get_hitted_01.wav)
+   * [Hitted 2](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Tam%20Tam/TT_get_hitted_02.wav)
+   * [Hitted 3](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Tam%20Tam/TT_get_hitted_03.wav)
+   * [Hitted 4](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Tam%20Tam/TT_get_hitted_04.wav)
+   * [Hitted 5](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Tam%20Tam/TT_get_hitted_05.wav)
+   * [Hitted 6](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Tam%20Tam/TT_get_hitted_06.wav)
+* Combos
+   * [Paguna Paguna](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Tam%20Tam/TT_paguna_paguna.wav)
+* Round won/lost
+   * [Round won](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Tam%20Tam/TT_win_round.wav)
+   * [When Tam Tam dies (KO)](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Tam%20Tam/TT_ko.wav)
 
 ### Wan-Fu
+* [Introduction (by Kuroko)](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Wan%20Fu/WF_intro.wav)
+* Hits
+   * [Hit 1](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Wan%20Fu/WF_hit_01.wav)
+* When Wan-Fu is hitted
+   * [Hitted 1](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Wan%20Fu/WF_get_hitted_01.wav)
+   * [Hitted 2](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Wan%20Fu/WF_get_hitted_02.wav)
+   * [Hitted 3](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Wan%20Fu/WF_get_hitted_03.wav)
+   * [Hitted 4](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Wan%20Fu/WF_get_hitted_04.wav)
+   * [Hitted 5](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Wan%20Fu/WF_get_hitted_05.wav)
+* Combos
+   * [Conficius Thunder Bomb](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Wan%20Fu/WF_conficius_thunder_bomb.wav)
+* Round won/lost
+   * [1st round win](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Wan%20Fu/WF_win_1_round.wav)
+   * [2nd round win](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Wan%20Fu/WF_win_2_round.wav)
+   * [When Wan-Fu dies (KO)](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Wan%20Fu/WF_ko.wav)

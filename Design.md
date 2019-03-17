@@ -537,7 +537,7 @@ During the fight, Hyhyiaku, known as the Edo Express Delivery Man, drops random 
 |Sprites|Name|Info|
 |---|:---:|:---:|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Sprites%20Items/POLLETE.gif)|Meat|This item heals you based on the size of the portion.|
-||Cash Box|Collecting this item grants the player bonus points.|
+|![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Sprites%20Items/Coins.gif)|Cash Box|Collecting this item grants the player bonus points.|
 |![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Design/Sprites%20Items/bomba.gif)|Explosive|Characters inside it's explosion radius will suffer an amount of damage, it can be reduced by blocking in time.|
 
 ### Character Stats

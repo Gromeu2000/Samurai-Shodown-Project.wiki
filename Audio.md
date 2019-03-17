@@ -15,6 +15,7 @@
     * [Tam Tam](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Audio#tam-tam)
     * [Wan-Fu](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Audio#wan-fu)
     * [Kuroko](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Audio#kuroko)
+    * [General FX Sounds](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Audio#general-fx-sounds)
 
 # Game music
 |Level|Music|Image when music is played|
@@ -289,7 +290,7 @@
 * [Kuroko 14](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Kuroko/kuroko_14.wav)
 * [Kuroko 15](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Kuroko/kuroko_15.wav)
 
-### General FX sounds
+### General FX Sounds
 * [A Click 1](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/General/a_click_01.wav)
 * [A Click 2](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/General/a_click_02.wav)
 * [A Click 3](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/General/a_click_03.wav)

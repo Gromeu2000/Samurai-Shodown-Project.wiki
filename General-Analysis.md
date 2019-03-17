@@ -1,5 +1,6 @@
 # Page Content
 * [Genre](https://github.com/albertec1/Samurai-Shodown-Project/wiki/General-Analysis#genre)
+* [Market Positioning](https://github.com/albertec1/Samurai-Shodown-Project/wiki/General-Analysis#market-Positioning)
 * [Technical Profile](https://github.com/albertec1/Samurai-Shodown-Project/wiki/General-Analysis#technical-profile)
 * [History of the Game](https://github.com/albertec1/Samurai-Shodown-Project/wiki/General-Analysis#history-of-the-game)
 
@@ -12,7 +13,7 @@ These games were one of the most popular genres in the arcade
 consoles, Street Fighter II, Fatal Fury and Mortal Kombat would be
 some other games of this genre.
 
-# Market positioning
+# Market Positioning
 In the year 1990 SNK started its own game creation line linked to the Neo Geo arcade hardware. At first, their games were only available by rent, because SNK thought people would not be able to get the Neo Geo due to its high cost and their arcades were only available in commercial sites like hotel chains, bars, restaurants...
 
 Despite the popularity of the Neo Geo, Capcom became the headliner of the renaissance of the arcade games when it released Street Fighter II the year 1991 for the arcade CP System I, the game that popularized competitive fighting games and raised the arcade to a similar level in which they were at their best,the golden age of video games between late 70’s and early 80’s.

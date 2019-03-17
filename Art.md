@@ -64,6 +64,9 @@ The following concept arts belong to the Samurai Shodown’s handbook, to ensure
 ## Characters
 
 ### Charlotte
+
+Click here to see Charlotte's spritesheet.
+
 ### Earthquake
 
 Click [here](https://github.com/albertec1/Samurai-Shodown-Project/tree/master/Art/Spritesheets/Character%20Spritesheets/Earthquake) to see Earthquake's spritesheet.
@@ -90,7 +93,7 @@ Click [here](https://github.com/albertec1/Samurai-Shodown-Project/tree/master/Ar
 
 ### Kyoshiro
 
-
+Click here to see Kypshiro's spritesheet.
 
 ### Nakoruru
 

@@ -21,7 +21,7 @@ After that screen, the player sees the Samurai Shodown main title where the play
 ### Samurai shodown's title
 ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/Images/title.png)
 
-![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/UI/Videos/intro.gif)
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/UI/Videos/introgood.gif)
 
 When the player inserts the credit and starts the game, it appears a screen which is a little tutorial to know the buttons that are used to fight and how to use them.
 

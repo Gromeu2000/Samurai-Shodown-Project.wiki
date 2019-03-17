@@ -12,6 +12,19 @@ These games were one of the most popular genres in the arcade
 consoles, Street Fighter II, Fatal Fury and Mortal Kombat would be
 some other games of this genre.
 
+# Market positioning
+In the year 1990 SNK started its own game creation line linked to the Neo Geo arcade hardware. At first, their games were only available by rent, because SNK thought people would not be able to get the Neo Geo due to its high cost and their arcades were only available in commercial sites like hotel chains, bars, restaurants...
+
+Despite the popularity of the Neo Geo, Capcom became the headliner of the renaissance of the arcade games when it released Street Fighter II the year 1991 for the arcade CP System I, the game that popularized competitive fighting games and raised the arcade to a similar level in which they were at their best,the golden age of video games between late 70’s and early 80’s.
+The years 1992-1993 were the best years of the Neo Geo system, in which appeared games like Fatal Fury, Art of Fighting and Samurai Shodown that took advantage of the Neo Geo hardware in playability and graphics in comparison with the first games of the console.
+
+However, the competence for the Neo Geo didn’t stop at the CP System I. At 1993, Capcom released the CP System II that made minimal changes from his predecessor but implied encryption on the program ROM’s to prevent software piracy. Moreover, the success of the arcade games didn’t last long in due to the fifth generation of consoles appeared. Consoles like Sega Saturn, Play Station and Nintendo 64 began to offer 3D graphics, better 2D graphics and sound quality, more RAM,etc. which started the arcade systems fall. Neo Geo decided to release a new edition of their console with a CD format, the Neo Geo CD, in 1994. Even though, it didn’t succeed among the other consoles because it was still too expensive despite only offering 2D graphics.
+
+Neo Geo never evolved nor released a better console, unlike the rest of the industry, the hardware stopped being produced in 1990's, their software in 2004 and hardware maintenance at official sites in 2007.
+
+Samurai Shodown as a game made a great impact at the time. It was awarded as the best game of the year and the best fighting game in 1993 by the Gamest magazine in Japan. It was also awarded with the best album and direction; moreover got second place in best graphics. Furthermore, Samurai Shodown got priced with several awards from the Electronic Gaming Monthly including the best Neo Geo game and fighting game. One year later, it got awarded with the Game of the Year at the European at the European Computer Trade Show.
+
+
 ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/General/Screenshot_GAn.jpg)
 
 # Technical Profile

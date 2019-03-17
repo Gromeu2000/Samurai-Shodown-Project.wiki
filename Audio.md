@@ -331,3 +331,7 @@
 
 ## Story
 * [Initial Credits](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Story/initial_credits.wav)
+
+# List of Game Music and FX
+[Here](https://github.com/albertec1/Samurai-Shodown-Project/tree/master/UI%20%26%20Audio/Soundtrack) is the list of all tracks from Game Music.
+[Here](https://github.com/albertec1/Samurai-Shodown-Project/tree/master/UI%20%26%20Audio/FX) is the list of all FX.

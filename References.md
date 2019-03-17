@@ -21,10 +21,3 @@
 * https://www.snk-corp.co.jp/us/profile/
 * https://seesaawiki.jp/kakugesouko/d/%BD%E9%A5%B5%A5%E0/%A5%E1%A5%E2
 * http://www.arcade-fighter.com/af/guias/samurai-shodown/movimientos-ss-pagina-1.php#haohmaru
-* 
-* 
-* 
-* 
-* 
-* 
-* 

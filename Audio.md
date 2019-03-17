@@ -165,7 +165,25 @@
    * [When Haohmaru dies (KO)](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Haohmaru/HM_ko.wav)
 
 ### Ukyo
-
+* [Introduction (by Kuroko)](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Ukyo/UK_intro.wav)
+* Hits
+   * [Hit 1](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Ukyo/UK_hit_01.wav)
+   * [Hit 2](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Ukyo/UK_hit_02.wav)
+   * [Hit 3](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Ukyo/UK_hit_03.wav)
+* When Ukyo is hitted
+   * [Hitted 1](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Ukyo/UK_get_hitted_01.wav)
+   * [Hitted 2](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Ukyo/UK_get_hitted_02.wav)
+   * [Hitted 3](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Ukyo/UK_get_hitted_03.wav)
+   * [Hitted 4](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Ukyo/UK_get_hitted_04.wav)
+   * [Hitted 5](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Ukyo/UK_get_hitted_05.wav)
+   * [Hitted 6](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Ukyo/UK_get_hitted_06.wav)
+   * [Hitted 7](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Ukyo/UK_get_hitted_07.wav)
+* Combos
+   * [Swallaow Swipe](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Ukyo/UK_swallaow_swipe.wav)
+* Round won/lost
+   * [1st round win](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Ukyo/UK_win_1_round.wav)
+   * [2nd round win](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Ukyo/UK_win_2_round.wav)
+   * [When Haohmaru dies (KO)](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Ukyo/UK_ko.wav)
 
 ### Jubei
 

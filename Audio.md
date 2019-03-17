@@ -205,8 +205,39 @@
    * [When Jubei dies (KO)](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Jubei/JB_ko.wav)
 
 ### Kyoshiro
+* [Introduction (by Kuroko)](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Kyoshiro/KS_intro.wav)
+* When Kyoshiro is hitted
+   * [Hitted 1](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Kyoshiro/KS_get_hitted_01.wav)
+   * [Hitted 2](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Kyoshiro/KS_get_hitted_02.wav)
+   * [Hitted 3](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Kyoshiro/KS_get_hitted_03.wav)
+   * [Hitted 4](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Kyoshiro/KS_get_hitted_04.wav)
+* Combos
+   * [Jumping Lion](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Kyoshiro/KS_jumping_lion.wav)
+   * [Kabuki Cruch Dance](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Kyoshiro/KS_kabuki_cruch_dance.wav)
+   * [Whirl Win Fan](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Kyoshiro/KS_whirl_win_fan.wav)
+* Round won/lost
+   * [1st round win](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Kyoshiro/KS_win_1_round.wav)
+   * [2nd round win](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Kyoshiro/KS_win_2_round.wav)
+   * [When Kyoshiro dies (KO)](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Kyoshiro/KS_ko.wav)
 
 ### Nakoruru
+* [Introduction (by Kuroko)](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Nakoruru/NR_intro.wav)
+* Hits
+   * [Hit 1](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Nakoruru/NR_hit_01.wav)
+   * [Hit 2](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Nakoruru/NR_hit_02.wav)
+* When Nakoruru is hitted
+   * [Hitted 1](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Nakoruru/NR_get_hitted_01.wav)
+   * [Hitted 2](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Nakoruru/NR_get_hitted_02.wav)
+   * [Hitted 3](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Nakoruru/NR_get_hitted_03.wav)
+   * [Hitted 4](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Nakoruru/NR_get_hitted_04.wav)
+   * [Hitted 5](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Nakoruru/NR_get_hitted_05.wav)
+   * [Hitted 6](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Nakoruru/NR_get_hitted_06.wav)
+* Combos
+   * [Annu Mutsube](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Nakoruru/NR_annu_mutsube.wav)
+* Round won/lost
+   * [1st round win](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Nakoruru/NR_win_1_round.wav)
+   * [2nd round win](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Nakoruru/NR_win_2_round.wav)
+   * [When Nakoruru dies (KO)](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Nakoruru/NR_ko.wav)
 
 ### Tam Tam
 

@@ -112,6 +112,7 @@ After that, it redirects the player to the title screen.
 * Yellow color: Amount of credits left.
 
 # UI Spritesheets
+These are the spritesheets of all the lifebars, typographies... all UI elements.
 ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/UI/Spritesheets/Sprite_Sheet_UI_1.png)
 ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/UI/Spritesheets/Sprite_Sheet_UI_2.png)
 ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/UI/Spritesheets/Sprite_Sheet_UI_3.png)

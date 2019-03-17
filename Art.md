@@ -41,7 +41,43 @@ The following concept arts belong to the Samurai Shodown’s handbook, to ensure
 ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Art/Spritesheets/im%C3%A1genes%20samsho%20arte/wan%20fu.PNG)
 
 # Spritesheets
-Click here to access all the spritesheets.
+
+* 
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+
+*
+*
+
+## Characters
+
+### Charlotte
+### Earthquake
+### Galford
+### Gen - An
+### Hanzo
+### Haohmaru
+### Jubei
+### Kyoshiro
+### Nakoruru
+### Tam - Tam
+### Ukyo
+### Wan - Fu
+### Amakusa
+
+## Items
+
+## Objects
 
 # Level art
 ## Stage 1- Versailles

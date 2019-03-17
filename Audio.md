@@ -18,6 +18,7 @@
     * [General FX Sounds](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Audio#general-fx-sounds)
    * [Menu](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Audio#menu)
    * [Story](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Audio#story)
+* List of Game Music and FX
 
 # Game music
 |Level|Music|Image when music is played|

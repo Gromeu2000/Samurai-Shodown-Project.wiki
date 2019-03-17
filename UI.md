@@ -1,5 +1,11 @@
 # User interface (UI)
 * [Game workflow](https://github.com/albertec1/Samurai-Shodown-Project/wiki/UI#game-workflow)
+   * [Start and Main Menu](https://github.com/albertec1/Samurai-Shodown-Project/wiki/UI#start-and-main-menu)
+   * [In Game Screens](https://github.com/albertec1/Samurai-Shodown-Project/wiki/UI#in-game-screens)
+   * [Different stages](https://github.com/albertec1/Samurai-Shodown-Project/wiki/UI#different-stages)
+   * [Battle finished](https://github.com/albertec1/Samurai-Shodown-Project/wiki/UI#battle-finished)
+   * [Back to the Main Menu](https://github.com/albertec1/Samurai-Shodown-Project/wiki/UI#back-to-the-main-menu)
+
 * [HUD Analysis](https://github.com/albertec1/Samurai-Shodown-Project/wiki/UI#hud-analysis)
 # Game workflow
 

@@ -65,23 +65,63 @@ The following concept arts belong to the Samurai Shodown’s handbook, to ensure
 
 ### Charlotte
 ### Earthquake
+
+Click [here](https://github.com/albertec1/Samurai-Shodown-Project/tree/master/Art/Spritesheets/Character%20Spritesheets/Earthquake) to see Earthquake's spritesheet.
+
 ### Galford
+
+Click [here](https://github.com/albertec1/Samurai-Shodown-Project/tree/master/Art/Spritesheets/Character%20Spritesheets/Galford) to see Galford's spritesheet.
+
 ### Gen - An
+
+Click [here](https://github.com/albertec1/Samurai-Shodown-Project/tree/master/Art/Spritesheets/Character%20Spritesheets/Gen%20An) to see Gen An's spritesheet.
+
 ### Hanzo
+
+Click [here](https://github.com/albertec1/Samurai-Shodown-Project/tree/master/Art/Spritesheets/Character%20Spritesheets/Hanzo) to see Hanzo's spritesheet.
+
 ### Haohmaru
+
+Click [here](https://github.com/albertec1/Samurai-Shodown-Project/tree/master/Art/Spritesheets/Character%20Spritesheets/Haohmaru) to see Haohmaru's spritesheet.
+
 ### Jubei
+
+Click [here](https://github.com/albertec1/Samurai-Shodown-Project/tree/master/Art/Spritesheets/Character%20Spritesheets/Jubei) to see Haohmaru's spritesheet.
+
 ### Kyoshiro
+
+
+
 ### Nakoruru
+
+Click [here](https://github.com/albertec1/Samurai-Shodown-Project/tree/master/Art/Spritesheets/Character%20Spritesheets/Nakoruru) to see Nakoruru's spritesheet.
+
 ### Tam - Tam
+
+Click [here](https://github.com/albertec1/Samurai-Shodown-Project/tree/master/Art/Spritesheets/Character%20Spritesheets/Tam%20Tam) to see Tam - Tam's spritesheet.
+
 ### Ukyo
+
+Click[here](https://github.com/albertec1/Samurai-Shodown-Project/tree/master/Art/Spritesheets/Character%20Spritesheets/Ukyo) to see Ukyo's spritesheet.
+
 ### Wan - Fu
+
+Click [here](https://github.com/albertec1/Samurai-Shodown-Project/tree/master/Art/Spritesheets/Character%20Spritesheets/Wan%20Fu) to see Wan - Fu's spritesheet.
+
 ### Amakusa
+
+Click [here](https://github.com/albertec1/Samurai-Shodown-Project/tree/master/Art/Spritesheets/Character%20Spritesheets/Amakusa) to see Amakusa's spritesheet.
 
 ## Items
 
+Click [here](https://github.com/albertec1/Samurai-Shodown-Project/tree/master/Art/Spritesheets/Spritesheets%20Items) to see item's spritesheet.
+
 ## Objects
 
+Click [here](https://github.com/albertec1/Samurai-Shodown-Project/tree/master/Art/Spritesheets/Objects%20Spritesheets) to check objects' spritesheet.
+
 # Level art
+
 ## Stage 1- Versailles
 Versailles is the name of Charlotte’s battle stage. It is an elegant palace hall composed by a reflective, black and white marble floor and a pink carpet with golden embroidery on the borders, which is placed in the center of the room. There are two stone statues with the shape of an angel at both sides of the room and a huge painting of a mounted soldier at the bottom of the chamber right above a gold altar which is guarded by two soldiers.
 

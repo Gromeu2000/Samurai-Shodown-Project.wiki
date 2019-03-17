@@ -39,6 +39,9 @@ The following concept arts belong to the Samurai Shodown’s handbook, to ensure
 ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Art/Spritesheets/im%C3%A1genes%20samsho%20arte/tamtam.PNG)
 ![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/Art/Spritesheets/im%C3%A1genes%20samsho%20arte/wan%20fu.PNG)
 
+# Spritesheets
+Click here to access all the spritesheets.
+
 # Level art
 ## Stage 1- Versailles
 Versailles is the name of Charlotte’s battle stage. It is an elegant palace hall composed by a reflective, black and white marble floor and a pink carpet with golden embroidery on the borders, which is placed in the center of the room. There are two stone statues with the shape of an angel at both sides of the room and a huge painting of a mounted soldier at the bottom of the chamber right above a gold altar which is guarded by two soldiers.
@@ -131,3 +134,4 @@ If the player succeeds in beat Amakusa in one round, an earthquake occurs and th
 ![](https://vignette.wikia.nocookie.net/snk/images/2/2c/Ssamakusa2bg.gif/revision/latest?cb=20100721093440)
 
 There are no destructible objects in this stage.
+

@@ -102,7 +102,7 @@ Click [here](https://github.com/albertec1/Samurai-Shodown-Project/tree/master/Ar
 
 ### Ukyo
 
-Click[here](https://github.com/albertec1/Samurai-Shodown-Project/tree/master/Art/Spritesheets/Character%20Spritesheets/Ukyo) to see Ukyo's spritesheet.
+Click [here](https://github.com/albertec1/Samurai-Shodown-Project/tree/master/Art/Spritesheets/Character%20Spritesheets/Ukyo) to see Ukyo's spritesheet.
 
 ### Wan - Fu
 

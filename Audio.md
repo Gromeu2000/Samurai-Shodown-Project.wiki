@@ -103,6 +103,7 @@
    * [1st round win](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Galford/GF_win_1_round.wav)
    * [2nd round win](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Galford/GF_win_2_round.wav)
    * [When Galford dies (KO)](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Galford/GF_ko.wav)
+
 ### Gen An
 * [Introduction (by Kuroko)](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Gen%20An/GA_intro.wav)
 * Hits
@@ -119,11 +120,52 @@
    * [1st round win](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Gen%20An/GA_win_1_round.wav)
    * [2nd round win](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Gen%20An/GA_win_2_round.wav)
    * [When Gen An dies (KO)](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Gen%20An/GA_ko.wav)
+
 ### Hanzo
+* [Introduction (by Kuroko)](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Hanzo/HZ_intro.wav)
+* Hits
+   * [Hit 1](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Hanzo/HZ_hit_01.wav)
+* When Hanzo is hitted
+   * [Hitted 1](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Hanzo/HZ_get_hitted_01.wav)
+   * [Hitted 2](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Hanzo/HZ_get_hitted_02.wav)
+   * [Hitted 3](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Hanzo/HZ_get_hitted_03.wav)
+   * [Hitted 4](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Hanzo/HZ_get_hitted_04.wav)
+   * [Hitted 5](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Hanzo/HZ_get_hitted_05.wav)
+* Combos
+   * [Gashing Ninja Cicada Larva](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Hanzo/HZ_gashing_ninja_cicada_larva.wav)
+   * [Ninja Exploding Dragon](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Hanzo/HZ_ninja_exploding_dragon.wav)
+   * [Ninja Shadow Replicates](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Hanzo/HZ_ninja_shadow_replicates.wav)
+   * [Ninja Shrike Dash](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Hanzo/HZ_ninja_shrike_dash.wav)
+* Round won/lost
+   * [1st round win](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Hanzo/HZ_win_1_round.wav)
+   * [2nd round win](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Hanzo/HZ_win_2_round.wav)
+   * [When Hanzo dies (KO)](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Hanzo/HZ_ko.wav)
 
 ### Haohmaru
+* [Introduction (by Kuroko)](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Haohmaru/HM_intro.wav)
+* Hits
+   * [Hit 1](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Haohmaru/HM_hit_01.wav)
+   * [Hit 2](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Haohmaru/HM_hit_02.wav)
+   * [Hit 3](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Haohmaru/HM_hit_03.wav)
+   * [Hit 4](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Haohmaru/HM_hit_04.wav)
+   * [Hit 5](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Haohmaru/HM_hit_05.wav)
+* When Haohmaru is hitted
+   * [Hitted 1](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Haohmaru/HM_get_hitted_01.wav)
+   * [Hitted 2](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Haohmaru/HM_get_hitted_02.wav)
+   * [Hitted 3](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Haohmaru/HM_get_hitted_03.wav)
+   * [Hitted 4](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Haohmaru/HM_get_hitted_04.wav)
+   * [Hitted 5](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Haohmaru/HM_get_hitted_05.wav)
+   * [Hitted 6](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Haohmaru/HM_get_hitted_06.wav)
+   * [Hitted 7](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Haohmaru/HM_get_hitted_07.wav)
+   * [Hitted 8](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Haohmaru/HM_get_hitted_08.wav)
+   * [Hitted 9](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Haohmaru/HM_get_hitted_09.wav)
+* Round won/lost
+   * [1st round win](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Haohmaru/HM_win_1_round.wav)
+   * [2nd round win](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Haohmaru/HM_win_2_round.wav)
+   * [When Haohmaru dies (KO)](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/Haohmaru/HM_ko.wav)
 
 ### Ukyo
+
 
 ### Jubei
 

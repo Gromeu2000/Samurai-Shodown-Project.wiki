@@ -14,6 +14,7 @@
     * [Nakoruru](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Audio#nakoruru)
     * [Tam Tam](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Audio#tam-tam)
     * [Wan-Fu](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Audio#wan-fu)
+    * [Kuroko](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Audio#kuroko)
 
 # Game music
 |Level|Music|Image when music is played|

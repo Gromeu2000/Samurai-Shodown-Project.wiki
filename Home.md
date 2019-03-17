@@ -47,6 +47,9 @@ The history of the game is set in the feudal-era Japan, it drives us into a batt
 * https://www.fightersgeneration.com/games/ss.html
 * https://www.culturaneogeo.com/personajes2/haohmaru
 * http://fightabase.com/charSelect.aspx
+* https://www.youtube.com/watch?v=9FgRV5_f0VI
+* https://downloads.khinsider.com/game-soundtracks/album/samurai-showdown-neogeos-soundtrack-box
+* https://samurai-shodown.fandom.com/wiki/San_Francisco
 
 
 

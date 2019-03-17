@@ -1,20 +1,20 @@
 # Page content
 * [Mood analysis and concept art](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Art#mood-analysis-and-concept-art)
-   * Mood analysis
-   * Concept art
-* Level art
-   * Stage 1- Versailles
-   * Stage 2- Texas
-   * Stage 3- San Francisco
-   * Stage 4- Onigami Isle
-   * Stage 5- Yamagata
-   * Stage 6- Gairyu Isle
-   * Stage 7- Kochi
-   * Stage 8- Tokyo
-   * Stage 9- Hokkaido
-   * Stage 10- Green Hell
-   * Stage 11- Seian
-   * Stage 12- Shimabara
+   * [Mood analysis](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Art#mood-analysis)
+   * [Concept art](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Art#concept-art)
+* [Level art](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Art#level-art)
+   * [Stage 1- Versailles](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Art#stage-1--versailles)
+   * [Stage 2- Texas](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Art#stage-2--texas)
+   * [Stage 3- San Francisco](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Art#stage-3--san-francisco)
+   * [Stage 4- Onigami Isle](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Art#stage-4--onigame-isle)
+   * [Stage 5- Yamagata](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Art#stage-5--yamagata)
+   * [Stage 6- Gairyu Isle](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Art#stage-6--gairyu-isle)
+   * [Stage 7- Kochi](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Art#stage-7--kochi)
+   * [Stage 8- Tokyo](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Art#stage-8--tokyo)
+   * [Stage 9- Hokkaido](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Art#stage-9--hokkaido)
+   * [Stage 10- Green Hell](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Art#stage-10--green-hell)
+   * [Stage 11- Seian](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Art#stage-11--seian)
+   * [Stage 12- Shimabara](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Art#stage-12--shimabara)
 
 # Mood analysis and concept art
 ## Mood analysis

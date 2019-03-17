@@ -317,3 +317,14 @@
 * [Punch 1](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/General/punch_01.wav)
 * [Punch 2](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/General/punch_02.wav)
 * [Sword Draw](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Characters/General/sword_draw.wav)
+
+## Menu
+* [Character Selecting](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Menu/character_selecting.wav)
+* [Fight Score](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Menu/fight_score.wav)
+* [Life Decreasing](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Menu/life_decreasing.wav)
+* [Lost Match](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Menu/lost_match.wav)
+* [Selecting Character](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Menu/selecting_character.wav)
+* [Time Finished](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Menu/time_finished.wav)
+
+## Story
+* [Initial Credits](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/FX/Story/initial_credits.wav)

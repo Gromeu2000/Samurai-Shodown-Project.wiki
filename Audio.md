@@ -16,6 +16,8 @@
     * [Wan-Fu](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Audio#wan-fu)
     * [Kuroko](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Audio#kuroko)
     * [General FX Sounds](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Audio#general-fx-sounds)
+   * [Menu](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Audio#menu)
+   * [Story] (https://github.com/albertec1/Samurai-Shodown-Project/wiki/Audio#story)
 
 # Game music
 |Level|Music|Image when music is played|

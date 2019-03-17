@@ -1,5 +1,5 @@
 # Page content
-* Mood analysis and concept art
+* [Mood analysis and concept art](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Art#mood-analysis-and-concept-art)
    * Mood analysis
    * Concept art
 * Level art

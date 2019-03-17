@@ -42,22 +42,24 @@ The following concept arts belong to the Samurai Shodown’s handbook, to ensure
 
 # Spritesheets
 
-* 
-   *
-   *
-   *
-   *
-   *
-   *
-   *
-   *
-   *
-   *
-   *
-   *
+* [Characters ](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Art#characters)
 
-*
-*
+   * [Charlotte](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Art#charlotte)
+   * [Earthquake](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Art#earthquake)
+   * [Galford](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Art#galford)
+   * [Gen - An](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Art#gen---an)
+   * [Hanzo](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Art#hanzo)
+   * [Haohmaru](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Art#haohmaru)
+   * [Jubei](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Art#jubei)
+   * [Kyoshiro](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Art#kyoshiro)
+   * [Nakoruru](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Art#nakoruru)
+   * [Tam - Tam ](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Art#tam---tam)
+   * [Ukyo](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Art#ukyo)
+   * [Wan - Fu](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Art#wan---fu)
+   * [Amakusa](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Art#amakusa)
+
+* [Items](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Art#items)
+* [Objects](https://github.com/albertec1/Samurai-Shodown-Project/wiki/Art#objects)
 
 ## Characters
 

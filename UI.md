@@ -7,29 +7,29 @@
 When the player enters to the game, the first screen that can see is the Neo-Geo’s title which is the console used to play this game.
 
 ### Neo-geo's title
-![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/audio%20_%20ui/neogeo.png)
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/Images/neogeo.png)
 
 After that screen, the player sees the Samurai Shodown main title where the player can enter some credits to play the game. Here are the option to play one or two players.
 
 ### Samurai shodown's title
-![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/audio%20_%20ui/title.png)
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/Images/title.png)
 
 When the player inserts the credit and starts the game, it appears a screen which is a little tutorial to know the buttons that are used to fight and how to use them.
 
 ### Tutorial buttons
-![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/audio%20_%20ui/tutorial.png)
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/Images/tutorial.png)
 
 # In game screens
 
 There is a menu for all the characters and the player can choose whoever he wants to play with. There are 12 characters and each one has a different stage.
 
 ### Character selecting
-![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/audio%20_%20ui/characterselecting1.png)
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/Images/characterselecting1%20-%20copia.png)
 
 Before the battle starts, there is a screen with a dialogue between the two characters who have to battle between each other.
 
 ### Before battle starts
-![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/audio%20_%20ui/beforebattlestarts1.png)
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/Images/beforebattlestarts1.png)
 
 ## Different stages
 
@@ -78,26 +78,26 @@ There are 12 characters, so there are 12 stages, but some of them have different
 
 When the battle has finished, it appears the score of the player and later it appears a screen with a little dialogue that has the character that has won previously the battle.
 
-![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/audio%20_%20ui/highscore.png)
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/Images/highscore.png)
 
-![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/audio%20_%20ui/afterbattle.png)
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/Images/afterbattle.png)
 
 ## Back to the main menu
 
 If the player loses, the game asks if the player wants to fight another time or not. While the countdown, above the character appears a square with a combo of that certain warrior, as this is a kind of advise to maybe win the next battle.
 
-![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/audio%20_%20ui/anotherplayrequestcontinue.png)
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/Images/anotherplayrequestcontinue.png)
 
 If the player doesn't want to fight another time, it appears game over's screen.
 
-![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/audio%20_%20ui/gameover.png)
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/Images/gameover.png)
 
 After that, it redirects the player to the title screen.
 
-![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/audio%20_%20ui/title.png)
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/Images/title.png)
 
 # HUD Analysis
-![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/audio%20_%20ui/hud.png)
+![](https://github.com/albertec1/Samurai-Shodown-Project/blob/master/UI%20%26%20Audio/Images/hud.png)
 
 * Red color: Lifebar of the player, which can be decreased by hits from the opponent, and the score done in the battle.
 * Green color: Timer of the round, when it arrives to 0 and any of the player has been knocked, the winner is the player with more life in the lifebar. Each battle has 3 rounds and the player who wins 2 of them, wins the battle.
